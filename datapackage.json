@@ -250,6 +250,52 @@
       "domain": "historical"
     },
     {
+      "name": "predecessors",
+      "title": "Đơn vị cũ hợp thành xã, phường, đặc khu mới",
+      "path": "data/units/predecessors.csv",
+      "format": "csv",
+      "encoding": "utf-8",
+      "description": "Từ 34 Nghị quyết UBTVQH15 ngày 16/6/2025: mỗi xã, phường, đặc khu mới và các đơn vị cấp xã cũ hợp thành. share: whole (toàn bộ), part (một phần), remainder (phần còn lại), unchanged (không sắp xếp), renamed (chỉ đổi tên).",
+      "schema": {
+        "fields": [
+          {
+            "name": "unit_code",
+            "type": "string"
+          },
+          {
+            "name": "predecessor_name",
+            "type": "string"
+          },
+          {
+            "name": "predecessor_type",
+            "type": "string"
+          },
+          {
+            "name": "predecessor_district",
+            "type": "string"
+          },
+          {
+            "name": "share",
+            "type": "string"
+          },
+          {
+            "name": "source_id",
+            "type": "string"
+          }
+        ],
+        "foreignKeys": [
+          {
+            "fields": "source_id",
+            "reference": {
+              "resource": "sources",
+              "fields": "source_id"
+            }
+          }
+        ]
+      },
+      "domain": "historical"
+    },
+    {
       "name": "islands",
       "path": "data/units/islands.csv",
       "format": "csv",

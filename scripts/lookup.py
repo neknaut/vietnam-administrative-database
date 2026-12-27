@@ -3,12 +3,13 @@
     python scripts/lookup.py "Ba Đình"
     python scripts/lookup.py 00004
     python scripts/lookup.py "Hà Nội" --tinh
+    python scripts/lookup.py "Hàng Bạc" --cu       # tên xã, phường cũ nay thuộc đơn vị nào
 
-Đọc dist/offices.json và data/units/. Chạy scripts/build.py trước.
+Đọc dist/offices.json và data/units/. Chạy scripts/build.py trước (trừ --cu, chỉ cần data/units/).
 """
 import json
 import sys
-from common import DIST, OFFICE_TYPES, load_ref
+from common import DIST, OFFICE_TYPES, PREDECESSORS_CSV, load_ref, read_csv
 from vn_text import norm_name
 
 
@@ -22,6 +23,23 @@ def show(offices):
                 print(f"      {f}: {o[f]}")
         srcs = sorted({p["source_id"] for p in o["provenance"].values()})
         print(f"      nguồn: {', '.join(srcs)}")
+
+
+SHARE_TEXT = {"whole": "toàn bộ", "part": "một phần", "remainder": "phần còn lại",
+              "unchanged": "không sắp xếp", "renamed": "đổi tên"}
+
+
+def old_unit(q):
+    """Tra tên xã, phường, thị trấn cũ trong data/units/predecessors.csv."""
+    prov, units, _ = load_ref()
+    hits = [r for r in read_csv(PREDECESSORS_CSV) if norm_name(r["predecessor_name"]) == norm_name(q)]
+    for r in hits:
+        u = units[r["unit_code"]]
+        where = f" ({r['predecessor_district']})" if r["predecessor_district"] else ""
+        print(f"{r['predecessor_type']} {r['predecessor_name']}{where} -> {u['unit_full_name']}, "
+              f"{prov[u['province_code']]['province_full_name']} ({u['unit_code']}), {SHARE_TEXT[r['share']]}")
+    if not hits:
+        sys.exit("Không tìm thấy.")
 
 
 def main(q, province_level):
@@ -43,7 +61,10 @@ def main(q, province_level):
 
 
 if __name__ == "__main__":
-    args = [a for a in sys.argv[1:] if a != "--tinh"]
+    args = [a for a in sys.argv[1:] if a not in ("--tinh", "--cu")]
     if len(args) != 1:
         sys.exit(__doc__)
-    main(args[0], "--tinh" in sys.argv)
+    if "--cu" in sys.argv:
+        old_unit(args[0])
+    else:
+        main(args[0], "--tinh" in sys.argv)

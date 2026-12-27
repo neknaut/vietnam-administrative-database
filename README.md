@@ -75,6 +75,7 @@ Bảy gói hành chính dùng chung chín bảng; gói PostGIS chứa ranh giớ
 | [`data/units/communes.csv`](data/units/communes.csv) | 3.321 xã, phường, đặc khu, kèm mã bưu chính |
 | [`dist/offices.csv`](dist/offices.csv), [`dist/offices.json`](dist/offices.json) | Cơ quan nhà nước, có nguồn cho từng cột |
 | [`data/units/villages.csv`](data/units/villages.csv) | Tên thôn, tổ dân phố; [đối chiếu theo tỉnh](data/villages/audit.csv) |
+| [`data/units/predecessors.csv`](data/units/predecessors.csv) | Xã, phường, thị trấn cũ hợp thành từng xã, phường, đặc khu mới (34 Nghị quyết UBTVQH15); tra bằng `python scripts/lookup.py "Hàng Bạc" --cu` |
 | [`data/units/postal-codes.csv`](data/units/postal-codes.csv) | Mã bưu chính, ghép với danh mục xã bằng `unit_code` |
 | [`data/address_mapping/`](data/address_mapping/), [`data/demographics/`](data/demographics/) | 63 tên tỉnh cũ → 34 mã tỉnh; dân số, diện tích của 23 đơn vị hình thành theo [Nghị quyết 202/2025/QH15](https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/6/202qh.signed.pdf) |
 | [`boundaries/`](boundaries/README.md) | Ranh giới GeoJSON (OpenStreetMap, ODbL) |

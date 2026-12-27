@@ -1,10 +1,11 @@
-"""Kiểm tra data/sources.csv, data/units/village-counts.csv, villages.csv và mọi file data/offices/*.csv. Thoát với mã 1 nếu có lỗi.
+"""Kiểm tra data/sources.csv, data/units/predecessors.csv, village-counts.csv, villages.csv và mọi file data/offices/*.csv. Thoát với mã 1 nếu có lỗi.
 
     python scripts/validate.py
 """
 import sys
 from common import load_ref
 from offices import check_sources, read_rows, check_row, merge
+from validators.predecessors import check_predecessors
 from validators.villages import check_village_counts, check_villages, check_village_provinces
 
 
@@ -12,6 +13,7 @@ def run():
     errors = []
     prov, units, srcs = load_ref()
     check_sources(srcs, errors)
+    check_predecessors(units, srcs, errors)
     check_village_counts(units, srcs, errors)
     check_village_provinces(prov, units, srcs, errors)
     check_villages(units, srcs, errors)
