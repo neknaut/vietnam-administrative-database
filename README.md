@@ -25,6 +25,14 @@ if (!response.ok) throw new Error(response.status);
 console.table((await response.json()).communes);
 ```
 
+**Chọn cách dùng**
+
+| Bạn cần | Dùng | Bắt đầu |
+|---|---|---|
+| Danh sách chọn tỉnh, xã trong ứng dụng web | API JSON tĩnh | [mục API](#api) |
+| Nạp vào Excel, cơ sở dữ liệu hoặc phân tích | Gói tải sẵn (CSV, SQLite, PostgreSQL, Parquet...) | [mục Tải dữ liệu](#tải-dữ-liệu) |
+| Tra nhanh hoặc xem trang trên máy | `python scripts/lookup.py "Ba Đình"` | [Chạy trên máy](#chạy-trên-máy) |
+
 <details><summary>Xem nhanh các tính năng của website</summary>
 
 ![Minh họa tra cứu VietAdminData](docs/tour.gif)
