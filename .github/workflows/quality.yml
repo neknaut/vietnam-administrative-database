@@ -36,6 +36,9 @@ jobs:
     if: github.event_name == 'workflow_dispatch' || github.event.schedule == '47 20 * * 0'
     runs-on: ubuntu-latest
     timeout-minutes: 25
+    permissions:
+      contents: read
+      issues: write
     steps:
       - uses: actions/checkout@v7
         with:
@@ -50,3 +53,19 @@ jobs:
         with:
           name: review-sources
           path: review.json
+      - name: Mở hoặc cập nhật issue khi có nguồn lỗi
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          label="kiểm-tra-nguồn"
+          gh label create "$label" --color BFD4F2 --description "Nguồn trong data/sources.csv không truy cập được" 2>/dev/null || true
+          n=$(gh issue list --label "$label" --state open --json number --jq '.[0].number // empty')
+          if [ -f review.md ]; then
+            if [ -n "$n" ]; then
+              gh issue edit "$n" --body-file review.md
+            else
+              gh issue create --title "Nguồn không truy cập được (tự động, hằng tuần)" --label "$label" --body-file review.md
+            fi
+          elif [ -n "$n" ]; then
+            gh issue close "$n" --comment "Lần kiểm tra mới nhất: mọi URL nguồn trả 200."
+          fi
