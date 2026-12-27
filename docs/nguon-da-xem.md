@@ -49,6 +49,15 @@ Dữ liệu đang giữ địa chỉ theo văn bản; cần gọi điện hoặc
 | 17212 Quỳnh Phú | Thôn Thuận Phú, xã Quỳnh Phú (`trang-xa-40-2026`, trang của xã) | Thôn 6, xã Quỳnh Phú (`na-danhba-xa-2026`, nghean.gov.vn, 27/12/2026) |
 | 17791 Kim Bảng | Thôn Võ Liệt, Xã Kim Bảng (`trang-xa-40-2026`, trang của xã) | Thôn Hà Lương, xã Kim Bảng (`na-danhba-xa-2026`, nghean.gov.vn, 27/12/2026) |
 
+## Cổng dữ liệu mở, danh bạ và thông báo từng xã (rà 27/12/2026, lần 2)
+
+| Tỉnh | Nguồn | Kết quả |
+|---|---|---|
+| Thanh Hóa | Cổng dữ liệu mở `opendata.thanhhoa.gov.vn`, mục từng xã (ví dụ UBND xã Ngọc Trạo) | Chỉ có bộ dữ liệu đầu tư công, hộ nghèo, hợp tác xã...; không có trụ sở. Danh bạ nằm ở trang riêng từng xã (có cả số cán bộ), chưa có danh bạ chung của tỉnh |
+| Phú Thọ | Tệp "Thông tin liên hệ, số điện thoại 148 xã, phường" (`vieclam.phutho.gov.vn`, 24/1/2026) | Bảng tên và số điện thoại cán bộ; không có địa chỉ, không nạp (thông tin cá nhân) |
+| Lâm Đồng | Báo Lâm Đồng về Trung tâm Phục vụ hành chính công 124 xã; danh bạ riêng từng xã | Địa chỉ Trung tâm đã nạp; chưa có danh bạ chung ghi trụ sở UBND |
+| Hải Phòng | Thông báo công khai địa chỉ của từng xã, phường (PDF trên `cdn.haiphong.gov.vn`, ví dụ Hải An, Đông Hải, Hùng Thắng, Khúc Thừa Dụ, Tứ Kỳ, Kiến Minh) | Đã đối chiếu 6 đơn vị: 5 khớp địa chỉ UBND đang có; phường Đông Hải lệch (xem PR nạp, UBND ở Số 40 đường Nam Phong). Mỗi xã đăng riêng, chưa có chỉ mục để duyệt hết 114 xã, phường |
+
 ## Quảng Ngãi: Quyết định 439/QĐ-UBND, phụ lục trụ sở (rà 27/12/2026)
 
 Quyết định 439/QĐ-UBND ngày 23/6/2025 của UBND tỉnh phê duyệt trụ sở làm việc của cơ quan hành chính cấp tỉnh, cấp xã
