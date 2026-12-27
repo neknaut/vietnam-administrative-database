@@ -54,7 +54,8 @@ def render_review(current, ids):
     lines = [f"Kiểm tra tự động hằng tuần: {len(bad)} trên {len(current)} URL nguồn lỗi (404, 5xx hoặc không kết nối được).",
              "Mã " + ", ".join(f"{k}: {v}" for k, v in sorted(counts.items())) + ". "
              "Không tính chuyển hướng 3xx, 403 và 405 (trang chặn công cụ hoặc không hỗ trợ HEAD). "
-             "Chỉ gửi HTTP HEAD, nên cần mở bằng trình duyệt xem trước khi sửa `data/sources.csv`.", "", "| URL | source_id | Mã |", "|---|---|---|"]
+             "Chỉ gửi HTTP HEAD từ máy chủ GitHub ở nước ngoài: nhiều trang `.gov.vn` chặn IP nước ngoài nên báo URLError, "
+             "cần mở bằng trình duyệt trong nước xem trước khi sửa `data/sources.csv`.", "", "| URL | source_id | Mã |", "|---|---|---|"]
     for url in sorted(bad)[:MAX_ROWS]:
         lines.append(f"| {url} | {', '.join(sorted(ids[url]))} | {bad[url]['status']} |")
     if len(bad) > MAX_ROWS:
