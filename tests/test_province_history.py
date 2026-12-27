@@ -6,7 +6,7 @@ from unittest.mock import patch
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
 from common import DATA, read_csv, load_ref
 from province_history import snapshot
-from audit_villages import audit
+from audits.villages import audit
 
 
 class HistoryTest(unittest.TestCase):
@@ -34,4 +34,4 @@ class HistoryTest(unittest.TestCase):
     def test_audit(self):
         expected = [{k: str(v) for k, v in row.items()} for row in audit()]
         self.assertEqual(read_csv(DATA / "villages/audit.csv"), expected,
-                         "Chạy python scripts/audit_villages.py")
+                         "Chạy python scripts/audits/villages.py")

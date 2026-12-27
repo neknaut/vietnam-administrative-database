@@ -12,7 +12,7 @@ Kết quả ghi vào boundaries/sources/osm-islands.geojson (ODbL, © OpenStreet
 build_boundaries.py dùng tệp này cho đơn vị OSM chưa có hình. Chạy lại rồi dựng lớp tỉnh:
 
     python -m pip install "shapely>=2,<3"
-    python scripts/fetch_islands.py
+    python scripts/importers/islands.py
     python scripts/build_boundaries.py --from-communes
 """
 import json
@@ -22,7 +22,7 @@ import urllib.parse
 import urllib.request
 from pathlib import Path
 
-sys.path.insert(0, str(Path(__file__).resolve().parent))
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from common import ROOT  # noqa: E402
 
 SERVERS = ["https://overpass-api.de/api/interpreter",
@@ -102,7 +102,7 @@ def main():
                      f"dữ liệu OSM {stamp}",
            "attribution": "© OpenStreetMap contributors, ODbL 1.0",
            "osm_data_timestamp": stamp,
-           "note": "Hình phần đất các đảo trong khung bao từng quần đảo, xem scripts/fetch_islands.py. "
+           "note": "Hình phần đất các đảo trong khung bao từng quần đảo, xem scripts/importers/islands.py. "
                    "unit_code theo danh mục data/units/communes.csv.",
            "features": feats}
     OUT.parent.mkdir(parents=True, exist_ok=True)
