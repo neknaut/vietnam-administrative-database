@@ -7,3 +7,6 @@ preview-artifact/
 dist/api/
 
 /exports/
+
+.claude/
+AGENTS.md

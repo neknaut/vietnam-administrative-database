@@ -52,7 +52,7 @@ from common import (ROOT, DIST, OFFICE_TYPES, VALUE_FIELDS, VILLAGE_COUNTS_CSV, 
                     VILLAGE_TYPES, load_ref, read_csv)
 
 from domains.geography import export_boundaries
-from domains.villages import village_indexes, village_record
+from domains.villages import village_indexes
 
 from api.catalog import ROUTES, annotate, document, publish
 from core.dates import last_observation
