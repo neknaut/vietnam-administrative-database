@@ -38,6 +38,17 @@ class BuildApi(unittest.TestCase):
             for rel in it["links"].values():
                 self.assertTrue((self.root / rel).exists(), rel)
 
+    def test_verification_index(self):
+        """Mỗi cơ quan có `verification`; thư mục verification/ chia đủ, không thiếu không trùng."""
+        everything = self.load("offices.json")
+        split = {}
+        for status in ("checked", "transcribed", "stale_suspected"):
+            rows = self.load(f"verification/{status}/offices.json")
+            self.assertTrue(all(r["verification"] == status for r in rows))
+            split[status] = {r["id"] for r in rows}
+        self.assertEqual(sum(len(v) for v in split.values()), len(everything))
+        self.assertEqual(set().union(*split.values()), {r["id"] for r in everything})
+
     def test_province_commune_office_chain(self):
         provinces = self.load("provinces.json")
         self.assertEqual(len(provinces), 34)
