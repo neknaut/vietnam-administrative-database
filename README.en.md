@@ -66,7 +66,7 @@ Seven extracts share the same nine tables; PostGIS is a separate ODbL download. 
 
 [![Download center](docs/downloads.png)](https://neknaut.github.io/vietnam-administrative-database/#downloads)
 
-- **Fixed version:** [Releases](https://github.com/neknaut/vietnam-administrative-database/releases/latest), with `SHA256SUMS.txt`. The eight extracts above are attached from the release after `v2026.12.23`.
+- **Fixed version:** [Releases](https://github.com/neknaut/vietnam-administrative-database/releases/latest) ([changelog](CHANGELOG.md)), with `SHA256SUMS.txt`. The eight extracts above are attached from the release after `v2026.12.23`.
 - **Latest:** read files from `main`, e.g. `https://raw.githubusercontent.com/neknaut/vietnam-administrative-database/main/data/units/communes.csv`.
 
 | File | Contents |
