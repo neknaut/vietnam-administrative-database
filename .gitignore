@@ -10,3 +10,10 @@ dist/api/
 
 .claude/
 AGENTS.md
+
+# gói Python: dữ liệu sinh bởi scripts/exporters/pypackage.py
+packages/python/src/vietadmindata/data/
+packages/python/src/vietadmindata/DATA-LICENSE.md
+packages/python/build/
+packages/python/dist/
+packages/python/src/*.egg-info/
