@@ -25,6 +25,14 @@ if (!response.ok) throw new Error(response.status);
 console.table((await response.json()).communes);
 ```
 
+**Choose how to use it**
+
+| You need | Use | Start |
+|---|---|---|
+| Province and commune pickers in a web app | Static JSON API | [API](#api) |
+| Excel, a database or analysis | Ready-made packages (CSV, SQLite, PostgreSQL, Parquet...) | [Downloads](#downloads) |
+| Quick lookup or the viewer on your machine | `python scripts/lookup.py "Ba Đình"` | [Run locally](#run-locally) |
+
 <details><summary>Watch the website tour</summary>
 
 ![VietAdminData demo](docs/tour.gif)
