@@ -58,6 +58,14 @@ Dữ liệu đang giữ địa chỉ theo văn bản; cần gọi điện hoặc
 | Lâm Đồng | Báo Lâm Đồng về Trung tâm Phục vụ hành chính công 124 xã; danh bạ riêng từng xã | Địa chỉ Trung tâm đã nạp; chưa có danh bạ chung ghi trụ sở UBND |
 | Hải Phòng | Thông báo công khai địa chỉ của từng xã, phường (PDF trên `cdn.haiphong.gov.vn`, ví dụ Hải An, Đông Hải, Hùng Thắng, Khúc Thừa Dụ, Tứ Kỳ, Kiến Minh) | Đã đối chiếu 6 đơn vị: 5 khớp địa chỉ UBND đang có; phường Đông Hải lệch (xem PR nạp, UBND ở Số 40 đường Nam Phong). Mỗi xã đăng riêng, chưa có chỉ mục để duyệt hết 114 xã, phường |
 
+## Thông báo công khai địa chỉ ở Thanh Hóa, Tuyên Quang (rà 27/12/2026, lần 3)
+
+| Tỉnh | Nguồn | Kết quả |
+|---|---|---|
+| Thanh Hóa | `thanhhoa.gov.vn` (công khai địa chỉ, đường dây nóng Trung tâm Phục vụ hành chính công các cấp), `hcc.thanhhoa.gov.vn/dia-chi-va-duong-day-nong` | Chỉ địa chỉ Trung tâm Phục vụ hành chính công, đã nạp. Không có thông báo công khai trụ sở Đảng ủy, HĐND, UBND từng xã như mẫu của Hải Phòng |
+| Tuyên Quang | Thông báo của UBND xã (ví dụ 08/TB-UBND xã Hòa An, PDF trên `khodulieu.sohoa.tuyenquang.gov.vn`); mục hỏi đáp "địa chỉ 124 xã, phường" trên cổng tỉnh | Thông báo xã chỉ ghi trụ sở Trung tâm Phục vụ hành chính công và đường dây nóng; mục hỏi đáp trả lời "liên hệ chính quyền địa phương", không có danh sách |
+| Hải Phòng | Trang chủ `donghai.haiphong.gov.vn` | Không có lối vào chuyên mục thông báo công khai địa chỉ; thông báo chỉ tìm được qua tìm kiếm từng xã |
+
 ## Quảng Ngãi: Quyết định 439/QĐ-UBND, phụ lục trụ sở (rà 27/12/2026)
 
 Quyết định 439/QĐ-UBND ngày 23/6/2025 của UBND tỉnh phê duyệt trụ sở làm việc của cơ quan hành chính cấp tỉnh, cấp xã
