@@ -67088,7 +67088,7 @@
   "unit_name": "Đông Hải",
   "office_type": "ubnd",
   "name": "",
-  "address": "Số 433 đường Đông Hải, phường Đông Hải",
+  "address": "Số 40 đường Nam Phong, phường Đông Hải",
   "latitude": "",
   "longitude": "",
   "phone": "",
@@ -67098,26 +67098,26 @@
   "zalo": "",
   "working_hours": "",
   "reception_schedule": "",
-  "notes": "",
+  "notes": "Thông báo 217/TB-UBND ghi UBND phường tại Số 40 đường Nam Phong (trụ sở phường Nam Hải cũ) và Trung tâm Phục vụ hành chính công tại Số 433 đường Đông Hải; trang của phường ghi UBND ở Số 433 đường Đông Hải (trang-xa-31-2026); Lệch với Thông báo 217/TB-UBND (hp-donghai-tb217-2025): UBND ở Số 40 đường Nam Phong",
   "provenance": {
    "address": {
-    "source_id": "trang-xa-31-2026",
-    "checked_date": "2026-12-25",
-    "verification": "checked"
+    "source_id": "hp-donghai-tb217-2025",
+    "checked_date": "2026-12-27",
+    "verification": "transcribed"
    },
    "email": {
-    "source_id": "trang-xa-31-2026",
-    "checked_date": "2026-12-25",
-    "verification": "checked"
+    "source_id": "hp-donghai-tb217-2025",
+    "checked_date": "2026-12-27",
+    "verification": "transcribed"
    },
    "website": {
-    "source_id": "trang-xa-31-2026",
-    "checked_date": "2026-12-25",
-    "verification": "checked"
+    "source_id": "hp-donghai-tb217-2025",
+    "checked_date": "2026-12-27",
+    "verification": "transcribed"
    }
   },
   "province_name": "Hải Phòng",
-  "address_full": "Số 433 đường Đông Hải, phường Đông Hải, Thành phố Hải Phòng"
+  "address_full": "Số 40 đường Nam Phong, phường Đông Hải, Thành phố Hải Phòng"
  },
  {
   "office_id": "11413-cong_an-1",
