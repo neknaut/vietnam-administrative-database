@@ -15,6 +15,17 @@ Chưa đủ. Trên 3.321 xã, phường, đặc khu: UBND 2.280, Trung tâm Ph�
 
 Ba điểm có thể mở khóa nhanh nhất: (1) bản PDF Phụ lục II Thông báo 243/TB-UBND từ mạng Việt Nam (khoảng 100 TTPVHCC HCM); (2) danh sách TTPVHCC xã của Bắc Ninh, Hưng Yên, Ninh Bình, Hà Tĩnh nếu trang tỉnh mở lại; (3) văn bản trụ sở Công an cấp xã do Công an tỉnh ký.
 
+## Tọa độ và giờ làm việc (rà 27/12/2026 UTC)
+
+Chưa nạp được dòng nào. Cột `latitude`, `longitude` còn trống; `working_hours` chỉ có 3 dòng.
+
+| Thông tin | Nguồn đã thấy | Vì sao chưa nạp |
+|---|---|---|
+| Tọa độ | Cổng dữ liệu mở Sơn La, bộ "Dữ liệu xã phường" (`data.sonla.gov.vn/iframe/detail_data/du-lieu-xa-phuong`), 75 bản ghi có vĩ độ, kinh độ | Ghi tọa độ đại diện của xã, chưa chắc là trụ sở UBND; trang trả lỗi 500 ngày 27/12/2026 |
+| Tọa độ | Cổng dữ liệu mở Thanh Hóa (`opendata.thanhhoa.gov.vn`), mục từng xã (ví dụ UBND xã Ngọc Trạo) | Tọa độ của điểm Trung tâm Phục vụ hành chính công, không phải trụ sở UBND; chưa rà đủ 166 xã. Có thể nạp riêng cho `hcc` nếu rà đủ |
+| Tọa độ | Google Maps, OpenStreetMap | Không dùng theo quy tắc nguồn của repo |
+| Giờ làm việc | Thông báo làm việc sáng thứ Bảy của từng Trung tâm: Thuận Lợi (Đồng Nai), Hòa Xuân (Đà Nẵng), Bình Gia, Quý Hòa, Tam Thanh, Lương Văn Tri (Lạng Sơn), Nghi Dương (Hải Phòng) | Thông báo lẻ năm 2025, chưa có danh sách theo tỉnh; có thể đã đổi, nên cần đối chiếu từng trang xã |
+
 ## Đầu mối cụ thể
 
 | Tỉnh | Văn bản | Nội dung | Ghi chú |
