@@ -21,6 +21,7 @@
     GET village-types.json                  các loại thôn, tổ dân phố (thôn, tổ dân phố, ấp, khóm, bản...)
     GET offices/{office}.json               một cơ quan
     GET office-types/{type}/offices.json    mọi cơ quan một loại
+    GET verification/{status}/offices.json  mọi cơ quan theo mức xác nhận (checked, transcribed, stale_suspected)
     GET offices.json                        mọi cơ quan
     GET meta.json                           phiên bản, ngày cập nhật, số bản ghi
     GET sources.json                        nguồn (văn bản, trang nhà nước) mà dữ liệu dẫn tới
@@ -48,7 +49,7 @@ import unicodedata
 from collections import defaultdict
 from pathlib import Path
 
-from common import (ROOT, DIST, OFFICE_TYPES, VALUE_FIELDS, VILLAGE_COUNTS_CSV, VILLAGE_PROVINCE_CSV, VILLAGES_CSV,
+from common import (ROOT, DIST, OFFICE_TYPES, VALUE_FIELDS, VERIFICATION, VILLAGE_COUNTS_CSV, VILLAGE_PROVINCE_CSV, VILLAGES_CSV,
                     VILLAGE_TYPES, load_ref, read_csv)
 
 from domains.geography import export_boundaries
@@ -66,7 +67,8 @@ LINKS = {
     "province_offices": "provinces/{province}/offices.json", "communes": "communes.json",
     "commune": "communes/{commune}.json", "commune_offices": "communes/{commune}/offices.json",
     "offices": "offices.json", "office": "offices/{office}.json", "office_types": "office-types.json",
-    "offices_by_type": "office-types/{type}/offices.json", "sources": "sources.json", "changes": "changes.json",
+    "offices_by_type": "office-types/{type}/offices.json",
+    "offices_by_verification": "verification/{status}/offices.json", "sources": "sources.json", "changes": "changes.json",
     "search_index": "search-index.json", "export_units": "export/units.json",
     "export_units_csv": "export/units.csv", "export_units_tree": "export/units-tree.json",
     "export_offices": "export/offices.json", "export_offices_csv": "export/offices.csv",
@@ -99,6 +101,15 @@ def commune_links(c, pc):
             "villages": f"communes/{c}/villages.json", "province": f"provinces/{pc}.json"}
 
 
+def overall_verification(provenance):
+    """Mức xác nhận chung của một cơ quan: stale_suspected nếu có cột đáng ngờ, checked nếu mọi cột đã đối chiếu
+    lại, còn lại transcribed (chỉ chép từ nguồn)."""
+    levels = {pv["verification"] for pv in provenance.values()}
+    if "stale_suspected" in levels:
+        return "stale_suspected"
+    return "checked" if levels == {"checked"} else "transcribed"
+
+
 def office_record(o, srcs):
     out = {"id": o["office_id"], "level": LEVEL[o["level"]], "type": o["office_type"],
            "type_name": OFFICE_TYPES[o["office_type"]][0], "province_code": o["province_code"],
@@ -122,6 +133,7 @@ def office_record(o, srcs):
                         "checked_date": pv["checked_date"], "verification": pv["verification"]})
     out["sources"] = sources
     out["provenance"] = o["provenance"]
+    out["verification"] = overall_verification(o["provenance"])
     owner = f"communes/{o['unit_code']}.json" if o.get("unit_code") else f"provinces/{o['province_code']}.json"
     out["links"] = {"self": f"offices/{o['office_id']}.json", "owner": owner}
     return out
@@ -186,6 +198,8 @@ def openapi(counts):
                        **{k: ({"type": ["number", "null"]} if k in ("latitude", "longitude") else nn)
                           for k in VALUE_FIELDS},
                        "address_full": nn, "notes": nn,
+                       "verification": {"enum": list(VERIFICATION),
+                                        "description": "Mức xác nhận chung; từng cột xem provenance"},
                        "sources": {"type": "array", "items": {"$ref": "#/components/schemas/Source"}},
                        "links": links}, ["id", "level", "type", "province_code", "sources"]),
         "OfficeType": obj({"code": s, "name": s, "levels": {"type": "array", "items": s}, "count": n,
@@ -225,6 +239,11 @@ def openapi(counts):
         "/offices/{office}.json": {"get": {"summary": "Một cơ quan",
                                            "parameters": [param("office", "Mã cơ quan", "00004-cong_an-1")],
                                            "responses": resp("Office")}},
+        "/verification/{status}/offices.json": {"get": {
+            "summary": "Mọi cơ quan theo mức xác nhận (checked: đã đối chiếu lại; transcribed: chép từ nguồn; "
+                       "stale_suspected: nghi đã cũ)",
+            "parameters": [param("status", "Mức xác nhận", "checked", {"enum": list(VERIFICATION)})],
+            "responses": resp("Office", True)}},
         "/office-types.json": {"get": {"summary": "Các loại cơ quan", "responses": resp("OfficeType", True)}},
         "/office-types/{type}/offices.json": {"get": {
             "summary": "Mọi cơ quan một loại",
@@ -272,10 +291,11 @@ def build(out_dir):
     if root.exists():
         shutil.rmtree(root)
     recs = [office_record(o, srcs) for o in offices]
-    by_owner, by_type = defaultdict(list), defaultdict(list)
+    by_owner, by_type, by_verification = defaultdict(list), defaultdict(list), defaultdict(list)
     for r in recs:
         by_owner[r["commune_code"] or r["province_code"]].append(r)
         by_type[r["type"]].append(r)
+        by_verification[r["verification"]].append(r)
     units_by_prov = defaultdict(list)
     for _, u in sorted(units.items()):
         units_by_prov[u["province_code"]].append(u)
@@ -329,6 +349,8 @@ def build(out_dir):
         write(root / "offices" / f"{r['id']}.json", r)
     for t in OFFICE_TYPES:
         write(root / "office-types" / t / "offices.json", by_type.get(t, []))
+    for status in VERIFICATION:
+        write(root / "verification" / status / "offices.json", by_verification.get(status, []))
     write(root / "offices.json", recs)
 
     if (ROOT / "data/address_mapping/provinces-2025-07-01.csv").exists():

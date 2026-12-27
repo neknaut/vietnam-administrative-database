@@ -16,6 +16,7 @@ console.table(communes);
 |---|---|
 | `health.json` | Số bản ghi của lần dựng thành công. Không đo thời gian hoạt động của máy chủ. |
 | `coverage.json` | Số xã có địa chỉ, mã bưu chính và số cơ quan theo loại của từng tỉnh. |
+| `verification/{status}/offices.json` | Cơ quan theo mức xác nhận: `checked` (đã đối chiếu lại), `transcribed` (chép từ nguồn, chưa có người thứ hai đối chiếu), `stale_suspected` (nghi đã cũ). Mỗi cơ quan có trường `verification` là mức chung; mức từng cột nằm ở `provenance`. Hiện hầu hết là `transcribed`. |
 | `quality.json` | Số tên chờ đối chiếu, chênh lệch với tổng theo phương án hoặc số liệu sau sắp xếp. Giá trị trống nghĩa là chưa có mốc so sánh. |
 | `versions.json` | Phiên bản API, phiên bản trích dẫn và liên kết danh sách bản phát hành. `last_observation` là ngày kiểm tra trường hoặc truy cập nguồn gần nhất trong bộ dữ liệu. |
 | `changelog.json` | Các thay đổi hành chính đã ghi nhận, mới nhất trước. |
