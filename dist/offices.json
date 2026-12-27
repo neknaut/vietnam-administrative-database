@@ -79200,6 +79200,35 @@
   "address_full": "Thôn Đức Long, xã Vũ Tiên, Tỉnh Hưng Yên"
  },
  {
+  "office_id": "13285-ubnd-1",
+  "level": "xa",
+  "province_code": "37",
+  "unit_code": "13285",
+  "unit_name": "Phủ Lý",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Số 39 đường Biên Hòa, phường Phủ Lý",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "nb-cac-xa-phuong-2026",
+    "checked_date": "2026-12-27",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Ninh Bình",
+  "address_full": "Số 39 đường Biên Hòa, phường Phủ Lý, Tỉnh Ninh Bình"
+ },
+ {
   "office_id": "13291-cong_an-1",
   "level": "xa",
   "province_code": "37",
@@ -79432,6 +79461,35 @@
   "address_full": "TDP Minh Lương Nội, Tiên Sơn, Tỉnh Ninh Bình"
  },
  {
+  "office_id": "13366-ubnd-1",
+  "level": "xa",
+  "province_code": "37",
+  "unit_code": "13366",
+  "unit_name": "Hà Nam",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Tổ dân phố Kiều Đan Thượng, phường",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "nb-cac-xa-phuong-2026",
+    "checked_date": "2026-12-27",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Ninh Bình",
+  "address_full": "Tổ dân phố Kiều Đan Thượng, phường, Tỉnh Ninh Bình"
+ },
+ {
   "office_id": "13384-cong_an-1",
   "level": "xa",
   "province_code": "37",
@@ -79577,6 +79635,35 @@
   "address_full": "TDP Văn Bối, Kim Thanh, Tỉnh Ninh Bình"
  },
  {
+  "office_id": "13402-ubnd-1",
+  "level": "xa",
+  "province_code": "37",
+  "unit_code": "13402",
+  "unit_name": "Kim Thanh",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "TDP 5, Phường Kim Thanh",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "nb-cac-xa-phuong-2026",
+    "checked_date": "2026-12-27",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Ninh Bình",
+  "address_full": "TDP 5, Phường Kim Thanh, Tỉnh Ninh Bình"
+ },
+ {
   "office_id": "13435-ubnd-1",
   "level": "xa",
   "province_code": "37",
@@ -79684,8 +79771,8 @@
   "notes": "",
   "provenance": {
    "address": {
-    "source_id": "trang-xa-37-2026",
-    "checked_date": "2026-12-23",
+    "source_id": "nb-cac-xa-phuong-2026",
+    "checked_date": "2026-12-27",
     "verification": "transcribed"
    },
    "phone": {
@@ -80110,8 +80197,8 @@
   "notes": "",
   "provenance": {
    "address": {
-    "source_id": "trang-xa-37-2026",
-    "checked_date": "2026-12-23",
+    "source_id": "nb-cac-xa-phuong-2026",
+    "checked_date": "2026-12-27",
     "verification": "transcribed"
    },
    "website": {
@@ -80845,6 +80932,35 @@
   "address_full": "Xóm Thị An, xã Hiển Khánh, Tỉnh Ninh Bình"
  },
  {
+  "office_id": "13777-ubnd-1",
+  "level": "xa",
+  "province_code": "37",
+  "unit_code": "13777",
+  "unit_name": "Trường Thi",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Chợ gạo, Phường Trường Thi",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "nb-cac-xa-phuong-2026",
+    "checked_date": "2026-12-27",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Ninh Bình",
+  "address_full": "Chợ gạo, Phường Trường Thi, Tỉnh Ninh Bình"
+ },
+ {
   "office_id": "13786-cong_an-1",
   "level": "xa",
   "province_code": "37",
@@ -80966,6 +81082,35 @@
   "address_full": "Đường Nguyễn Minh Không xã Ý Yên, Tỉnh Ninh Bình"
  },
  {
+  "office_id": "13807-ubnd-1",
+  "level": "xa",
+  "province_code": "37",
+  "unit_code": "13807",
+  "unit_name": "Tân Minh",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Thôn Ngọc Chuế - xã Tân Minh – tỉnh Ninh Bình",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "nb-cac-xa-phuong-2026",
+    "checked_date": "2026-12-27",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Ninh Bình",
+  "address_full": "Thôn Ngọc Chuế - xã Tân Minh – tỉnh Ninh Bình"
+ },
+ {
   "office_id": "13822-cong_an-1",
   "level": "xa",
   "province_code": "37",
@@ -81073,13 +81218,42 @@
   "notes": "",
   "provenance": {
    "address": {
-    "source_id": "nb-ca-129-2025",
-    "checked_date": "2026-12-25",
+    "source_id": "nb-cac-xa-phuong-2026",
+    "checked_date": "2026-12-27",
     "verification": "transcribed"
    }
   },
   "province_name": "Ninh Bình",
   "address_full": "Thôn An Tố, xã Vũ Dương, Tỉnh Ninh Bình"
+ },
+ {
+  "office_id": "13864-ubnd-1",
+  "level": "xa",
+  "province_code": "37",
+  "unit_code": "13864",
+  "unit_name": "Vạn Thắng",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Tân Trung, xã Vạn Thắng",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "nb-cac-xa-phuong-2026",
+    "checked_date": "2026-12-27",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Ninh Bình",
+  "address_full": "Tân Trung, xã Vạn Thắng, Tỉnh Ninh Bình"
  },
  {
   "office_id": "13870-cong_an-1",
@@ -81189,8 +81363,8 @@
   "notes": "",
   "provenance": {
    "address": {
-    "source_id": "nb-ca-129-2025",
-    "checked_date": "2026-12-25",
+    "source_id": "nb-cac-xa-phuong-2026",
+    "checked_date": "2026-12-27",
     "verification": "transcribed"
    }
   },
@@ -81305,8 +81479,8 @@
   "notes": "",
   "provenance": {
    "address": {
-    "source_id": "nb-ca-129-2025",
-    "checked_date": "2026-12-25",
+    "source_id": "nb-cac-xa-phuong-2026",
+    "checked_date": "2026-12-27",
     "verification": "transcribed"
    }
   },
@@ -82081,8 +82255,8 @@
   "notes": "",
   "provenance": {
    "address": {
-    "source_id": "nb-ca-129-2025",
-    "checked_date": "2026-12-25",
+    "source_id": "nb-cac-xa-phuong-2026",
+    "checked_date": "2026-12-27",
     "verification": "transcribed"
    }
   },
@@ -82211,6 +82385,35 @@
   "address_full": "TDP Việt Cường, xã Cổ Lễ, Tỉnh Ninh Bình"
  },
  {
+  "office_id": "14038-ubnd-1",
+  "level": "xa",
+  "province_code": "37",
+  "unit_code": "14038",
+  "unit_name": "Ninh Giang",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Thôn Thần Lộ, xã Ninh Giang",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "nb-cac-xa-phuong-2026",
+    "checked_date": "2026-12-27",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Ninh Bình",
+  "address_full": "Thôn Thần Lộ, xã Ninh Giang, Tỉnh Ninh Bình"
+ },
+ {
   "office_id": "14053-cong_an-1",
   "level": "xa",
   "province_code": "37",
@@ -82238,6 +82441,64 @@
   },
   "province_name": "Ninh Bình",
   "address_full": "Thôn Nhật Tân, xã Trực Ninh, Tỉnh Ninh Bình"
+ },
+ {
+  "office_id": "14053-ubnd-1",
+  "level": "xa",
+  "province_code": "37",
+  "unit_code": "14053",
+  "unit_name": "Trực Ninh",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Quốc lộ 21b, xã Trực Ninh",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "nb-cac-xa-phuong-2026",
+    "checked_date": "2026-12-27",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Ninh Bình",
+  "address_full": "Quốc lộ 21b, xã Trực Ninh, Tỉnh Ninh Bình"
+ },
+ {
+  "office_id": "14056-ubnd-1",
+  "level": "xa",
+  "province_code": "37",
+  "unit_code": "14056",
+  "unit_name": "Cát Thành",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Xóm Bình Lương, xã Cát Thành",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "nb-cac-xa-phuong-2026",
+    "checked_date": "2026-12-27",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Ninh Bình",
+  "address_full": "Xóm Bình Lương, xã Cát Thành, Tỉnh Ninh Bình"
  },
  {
   "office_id": "14062-cong_an-1",
@@ -82347,8 +82608,8 @@
   "notes": "",
   "provenance": {
    "address": {
-    "source_id": "trang-xa-37-2026",
-    "checked_date": "2026-12-23",
+    "source_id": "nb-cac-xa-phuong-2026",
+    "checked_date": "2026-12-27",
     "verification": "transcribed"
    },
    "email": {
@@ -82432,6 +82693,64 @@
   },
   "province_name": "Ninh Bình",
   "address_full": "thôn Trực Phú, xã Ninh Cường, Tỉnh Ninh Bình"
+ },
+ {
+  "office_id": "14089-ubnd-1",
+  "level": "xa",
+  "province_code": "37",
+  "unit_code": "14089",
+  "unit_name": "Xuân Trường",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Thôn 38, xã Xuân Trường, tỉnh",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "nb-cac-xa-phuong-2026",
+    "checked_date": "2026-12-27",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Ninh Bình",
+  "address_full": "Thôn 38, xã Xuân Trường, tỉnh, Tỉnh Ninh Bình"
+ },
+ {
+  "office_id": "14095-ubnd-1",
+  "level": "xa",
+  "province_code": "37",
+  "unit_code": "14095",
+  "unit_name": "Xuân Hồng",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Thôn 2 Xuân Thượng xã Xuân Hồng",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "nb-cac-xa-phuong-2026",
+    "checked_date": "2026-12-27",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Ninh Bình",
+  "address_full": "Thôn 2 Xuân Thượng xã Xuân Hồng, Tỉnh Ninh Bình"
  },
  {
   "office_id": "14104-cong_an-1",
@@ -82590,8 +82909,8 @@
   "notes": "Nguồn ghi thêm \"(xóm 5, xã Giao Thiện cũ)\".",
   "provenance": {
    "address": {
-    "source_id": "nb-ca-129-2025",
-    "checked_date": "2026-12-25",
+    "source_id": "nb-cac-xa-phuong-2026",
+    "checked_date": "2026-12-27",
     "verification": "transcribed"
    }
   },
@@ -82655,6 +82974,35 @@
   },
   "province_name": "Ninh Bình",
   "address_full": "86 Trần Nhân Tông, TDP Đông Tiến, xã Giao Thuỷ, Tỉnh Ninh Bình"
+ },
+ {
+  "office_id": "14179-ubnd-1",
+  "level": "xa",
+  "province_code": "37",
+  "unit_code": "14179",
+  "unit_name": "Giao Hưng",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Xóm Trường Thành, xã Giao Hưng",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "nb-cac-xa-phuong-2026",
+    "checked_date": "2026-12-27",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Ninh Bình",
+  "address_full": "Xóm Trường Thành, xã Giao Hưng, Tỉnh Ninh Bình"
  },
  {
   "office_id": "14182-cong_an-1",
@@ -82764,8 +83112,8 @@
   "notes": "",
   "provenance": {
    "address": {
-    "source_id": "nb-ca-129-2025",
-    "checked_date": "2026-12-25",
+    "source_id": "nb-cac-xa-phuong-2026",
+    "checked_date": "2026-12-27",
     "verification": "transcribed"
    }
   },
@@ -82880,8 +83228,8 @@
   "notes": "",
   "provenance": {
    "address": {
-    "source_id": "nb-ca-129-2025",
-    "checked_date": "2026-12-25",
+    "source_id": "nb-cac-xa-phuong-2026",
+    "checked_date": "2026-12-27",
     "verification": "transcribed"
    }
   },
@@ -83670,8 +84018,8 @@
   "notes": "",
   "provenance": {
    "address": {
-    "source_id": "trang-xa-37-2026",
-    "checked_date": "2026-12-23",
+    "source_id": "nb-cac-xa-phuong-2026",
+    "checked_date": "2026-12-27",
     "verification": "transcribed"
    },
    "website": {
@@ -83927,8 +84275,8 @@
   "notes": "",
   "provenance": {
    "address": {
-    "source_id": "nb-ca-129-2025",
-    "checked_date": "2026-12-25",
+    "source_id": "nb-cac-xa-phuong-2026",
+    "checked_date": "2026-12-27",
     "verification": "transcribed"
    }
   },
@@ -84053,8 +84401,8 @@
   "notes": "",
   "provenance": {
    "address": {
-    "source_id": "nb-ca-129-2025",
-    "checked_date": "2026-12-25",
+    "source_id": "nb-cac-xa-phuong-2026",
+    "checked_date": "2026-12-27",
     "verification": "transcribed"
    }
   },
@@ -84111,8 +84459,8 @@
   "notes": "",
   "provenance": {
    "address": {
-    "source_id": "nb-ca-129-2025",
-    "checked_date": "2026-12-25",
+    "source_id": "nb-cac-xa-phuong-2026",
+    "checked_date": "2026-12-27",
     "verification": "transcribed"
    }
   },
@@ -84368,8 +84716,8 @@
   "notes": "",
   "provenance": {
    "address": {
-    "source_id": "trang-xa-37-2026",
-    "checked_date": "2026-12-23",
+    "source_id": "nb-cac-xa-phuong-2026",
+    "checked_date": "2026-12-27",
     "verification": "transcribed"
    },
    "email": {
@@ -85076,6 +85424,35 @@
   "address_full": "Phố Phú Vinh, xã Phát Diệm, Tỉnh Ninh Bình"
  },
  {
+  "office_id": "14620-ubnd-1",
+  "level": "xa",
+  "province_code": "37",
+  "unit_code": "14620",
+  "unit_name": "Phát Diệm",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Xóm 9 Lưu Phương, xã Phát Diệm",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "nb-cac-xa-phuong-2026",
+    "checked_date": "2026-12-27",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Ninh Bình",
+  "address_full": "Xóm 9 Lưu Phương, xã Phát Diệm, Tỉnh Ninh Bình"
+ },
+ {
   "office_id": "14623-cong_an-1",
   "level": "xa",
   "province_code": "37",
@@ -85241,8 +85618,8 @@
   "notes": "",
   "provenance": {
    "address": {
-    "source_id": "trang-xa-37-2026",
-    "checked_date": "2026-12-23",
+    "source_id": "nb-cac-xa-phuong-2026",
+    "checked_date": "2026-12-27",
     "verification": "transcribed"
    },
    "website": {
@@ -85304,8 +85681,8 @@
   "notes": "",
   "provenance": {
    "address": {
-    "source_id": "nb-ca-129-2025",
-    "checked_date": "2026-12-25",
+    "source_id": "nb-cac-xa-phuong-2026",
+    "checked_date": "2026-12-27",
     "verification": "transcribed"
    }
   },
@@ -85420,8 +85797,8 @@
   "notes": "",
   "provenance": {
    "address": {
-    "source_id": "trang-xa-37-2026",
-    "checked_date": "2026-12-23",
+    "source_id": "nb-cac-xa-phuong-2026",
+    "checked_date": "2026-12-27",
     "verification": "transcribed"
    },
    "website": {
@@ -85483,8 +85860,8 @@
   "notes": "",
   "provenance": {
    "address": {
-    "source_id": "nb-ca-129-2025",
-    "checked_date": "2026-12-25",
+    "source_id": "nb-cac-xa-phuong-2026",
+    "checked_date": "2026-12-27",
     "verification": "transcribed"
    }
   },
@@ -85745,8 +86122,8 @@
   "notes": "",
   "provenance": {
    "address": {
-    "source_id": "trang-xa-37-2026",
-    "checked_date": "2026-12-23",
+    "source_id": "nb-cac-xa-phuong-2026",
+    "checked_date": "2026-12-27",
     "verification": "transcribed"
    },
    "phone": {

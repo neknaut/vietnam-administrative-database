@@ -69,6 +69,30 @@ Dữ liệu đang giữ địa chỉ theo văn bản; cần gọi điện hoặc
 | 07351 Ngọc Thiện | Thôn Ngọc Vân, Xã Ngọc Thiện (`trang-xa-24-2026`, trang của xã) | Thôn Đồng Khanh, xã Ngọc Thiện (`bn-tru-so-xa-2026`, bacninh.gov.vn, 27/12/2026) |
 | 07822 Hoàng Vân | thôn Thanh Vân, xã Hoàng Vân (`trang-xa-24-2026`, trang của xã) | Thôn Đồng Điểm, xã Hoàng Vân (`bn-tru-so-xa-2026`, bacninh.gov.vn, 27/12/2026) |
 | 07339 Tân Yên | thôn Cao Thượng, xã Tân Yên (`trang-xa-24-2026`, trang của xã) | TDP Đồi Đỏ, xã Tân Yên (`bn-tru-so-xa-2026`, bacninh.gov.vn, 27/12/2026) |
+| 13348 Đồng Văn | Đường Nguyễn Phi Ỷ Lan, TDP Nguyễn Hữu Tiến, Đồng Văn (`nb-ca-129-2025`) | Đường Nguyễn Tất Thành, Tổ dân phố Chợ Lương, phường Đồng Văn (`nb-cac-xa-phuong-2026`, ninhbinh.gov.vn, 27/12/2026) |
+| 13336 Duy Hà | Tổ dân phố Trung. Duy Hà (`nb-ca-129-2025`) | Số 157 đường Đinh Công Tráng, TDP (`nb-cac-xa-phuong-2026`, ninhbinh.gov.vn, 27/12/2026) |
+| 14566 Đông Hoa Lư | Phố Quán Trung, phường Đông Hoa Lư (`trang-xa-37-2026`) | Thôn Phú Tân, phường Đông Hoa Lư (`nb-cac-xa-phuong-2026`, ninhbinh.gov.vn, 27/12/2026) |
+| 13318 Châu Sơn | TDP Lê Lợi, Châu Sơn (`nb-ca-129-2025`) | Số 256, đường Đinh Công Tráng, phường Châu Sơn (`nb-cac-xa-phuong-2026`, ninhbinh.gov.vn, 27/12/2026) |
+| 14365 Trung Sơn | Đường Vũ Phạm Cải, Tổ 23, phường Trung Sơn (`nb-ca-129-2025`) | Tổ 10B, phường Tam Điệp (`nb-cac-xa-phuong-2026`, ninhbinh.gov.vn, 27/12/2026) |
+| 13444 Liêm Tuyền | Thôn mễ Trì, Liêm Tuyền (`nb-ca-129-2025`) | Tổ dân phố Ngái Trì, phường Liêm Tuyền (`nb-cac-xa-phuong-2026`, ninhbinh.gov.vn, 27/12/2026) |
+| 13708 Mỹ Lộc | TDP Đồng Lực, phường Mỹ Lộc (`trang-xa-37-2026`) | Km số 9, Quốc lộ 21A, phường Mỹ Lộc (`nb-cac-xa-phuong-2026`, ninhbinh.gov.vn, 27/12/2026) |
+| 13504 Bình Lục | Thôn 4, Ngô Khê, Bình Lục (`nb-ca-129-2025`) | Thôn 2 Cát Lại, xã Bình Lục (`nb-cac-xa-phuong-2026`, ninhbinh.gov.vn, 27/12/2026) |
+| 13795 Ý Yên | Đường Nguyễn Minh Không xã Ý Yên (`trang-xa-37-2026`) | Thôn Thanh Lịch - xã Ý Yên – tỉnh Ninh Bình (`nb-cac-xa-phuong-2026`, ninhbinh.gov.vn, 27/12/2026) |
+| 14401 Gia Tường | Thôn Minh Thành, xã Gia Tường (`trang-xa-37-2026`) | Thôn Mỹ Quế, xã Gia Tường (`nb-cac-xa-phuong-2026`, ninhbinh.gov.vn, 27/12/2026) |
+| 13558 Bình Sơn | Thôn Tiêu Thượng, Xã Bình Sơn (`nb-ca-129-2025`) | Thôn Đỗ Khả Xuân, xã Bình Sơn (`nb-cac-xa-phuong-2026`, ninhbinh.gov.vn, 27/12/2026) |
+| 14167 Giao Thủy | 86 Trần Nhân Tông, TDP Đông Tiến, xã Giao Thuỷ (`nb-ca-129-2025`) | Thôn Đông Tiến, xã Giao Thủy (`nb-cac-xa-phuong-2026`, ninhbinh.gov.vn, 27/12/2026) |
+| 13483 Thanh Bình | Thôn Sọng Nội Lê, xã Thanh Bình (`nb-ca-129-2025`) | Thôn Sọng Nội Lẻ, xã Thanh Bình (`nb-cac-xa-phuong-2026`, ninhbinh.gov.vn, 27/12/2026) |
+| 13900 Đồng Thịnh | Thôn Hải Lạng, xã Đồng Thịnh (`trang-xa-37-2026`) | Thôn Bình Long, xã Đồng Thịnh (`nb-cac-xa-phuong-2026`, ninhbinh.gov.vn, 27/12/2026) |
+| 14077 Ninh Cường | thôn Trực Phú, xã Ninh Cường (`trang-xa-37-2026`) | Thôn Bắc Trung Nam, xã Ninh Cường (`nb-cac-xa-phuong-2026`, ninhbinh.gov.vn, 27/12/2026) |
+| 13939 Quỹ Nhất | Thôn Giáo Lạc, xã Quỹ Nhất (`trang-xa-37-2026`) | Thôn Giáp Nhì, xã Quỹ Nhất (`nb-cac-xa-phuong-2026`, ninhbinh.gov.vn, 27/12/2026) |
+| 14746 Đồng Thái | Thôn Năm Khê, xã Đồng Thái (`trang-xa-37-2026`) | Xóm Tràng Yên- Đồng Thái- Ninh Bình (`nb-cac-xa-phuong-2026`, ninhbinh.gov.vn, 27/12/2026) |
+| 13609 Nhân Hà | Thôn Thông Đồng A, Nhân Hà (`nb-ca-129-2025`) | Thôn Mỹ Xuyên (`nb-cac-xa-phuong-2026`, ninhbinh.gov.vn, 27/12/2026) |
+| 14464 Gia Viễn | Thôn Me, xã Gia Viễn (`trang-xa-37-2026`) | Thôn Mới, xã Gia Viễn (`nb-cac-xa-phuong-2026`, ninhbinh.gov.vn, 27/12/2026) |
+| 13750 Minh Tân | Thôn Bản Kết, xã Minh Tân (`nb-ca-129-2025`) | Thôn Bàn Kết, xã Minh Tân (`nb-cac-xa-phuong-2026`, ninhbinh.gov.vn, 27/12/2026) |
+| 14248 Hải Hưng | Thôn Trung Tự, xã Hải Hưng (`trang-xa-37-2026`) | Xóm Chùa, xã Hải Hưng (`nb-cac-xa-phuong-2026`, ninhbinh.gov.vn, 27/12/2026) |
+| 14494 Gia Trấn | Thôn Xuân Hòa, xã Gia Trấn (`nb-ca-129-2025`) | Thôn Đồng Xuân, xã Gia Trấn (`nb-cac-xa-phuong-2026`, ninhbinh.gov.vn, 27/12/2026) |
+| 14428 Nho Quan | Số 50, đường Lương Văn Tụy, phố Phong Lạc, xã Nho Quan (`trang-xa-37-2026`) | Số 50, đường Lương Văn Tuỵ, phố Phong Lạc, xã Nho Quan (`nb-cac-xa-phuong-2026`, ninhbinh.gov.vn, 27/12/2026) |
+| 13786 Liên Minh | Thôn Hồng Tiến, xã Liên Minh (`nb-ca-129-2025`) | Thôn Vĩnh Lại, xã Liên Minh (`nb-cac-xa-phuong-2026`, ninhbinh.gov.vn, 27/12/2026) |
 
 ## Cổng dữ liệu mở, danh bạ và thông báo từng xã (rà 27/12/2026, lần 2)
 

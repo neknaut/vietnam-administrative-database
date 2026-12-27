@@ -130,7 +130,8 @@ TABLES = [
     Table("56", "56-khanh-hoa/tb-kh-tru-so-259-2025.csv", "kh-tru-so-259-2025", keep_other=True, drop_cu=True),
     Table("08", "08-tuyen-quang/tb-tq-ttpvhcc-08-2025.csv", "tq-ttpvhcc-08-2025", keep_other=True),
     Table("91", "91-an-giang/cv-ag-tru-so-2002-2025.csv", "ag-tru-so-2002-2025", keep_other=True, drop_cu=True, own_unit_only=True),
-    Table("37", "37-ninh-binh/tb-nb-ttpvhcc-156-2026.csv", "nb-ttpvhcc-156-2026", keep_other=True),
+    Table("37", "37-ninh-binh/tb-nb-ttpvhcc-156-2026.csv", "nb-ttpvhcc-156-2026", keep_other=True, checked="2026-12-26"),
+    Table("37", "37-ninh-binh/ubnd-ninh-binh-cac-xa-phuong-2026.csv", "nb-cac-xa-phuong-2026", checked="2026-12-27", keep_other=True),
 ]
 PROVINCE_ROW = "cấp tỉnh"
 TYPE_NAMES = {"ubnd": "Ủy ban nhân dân", "hcc": "Trung tâm Phục vụ hành chính công", "cong_an": "Công an"}
