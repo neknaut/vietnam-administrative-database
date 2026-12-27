@@ -17,6 +17,7 @@ BASE_UNITS_CSV = BASE_DIR / "communes-2025-07-01.csv"
 CHANGES_CSV = UNITS_DIR / "changes.csv"
 ISLANDS_CSV = UNITS_DIR / "islands.csv"
 POSTAL_CSV = UNITS_DIR / "postal-codes.csv"
+PREDECESSORS_CSV = UNITS_DIR / "predecessors.csv"  # đơn vị cũ hợp thành xã, phường, đặc khu mới
 VILLAGE_COUNTS_CSV = UNITS_DIR / "village-counts.csv"  # số thôn, tổ dân phố từng xã
 VILLAGE_PROVINCE_CSV = UNITS_DIR / "village-counts-provinces.csv"  # tổng theo tỉnh
 VILLAGES_CSV = UNITS_DIR / "villages.csv"  # tên từng thôn, tổ dân phố
@@ -34,6 +35,8 @@ UNIT_FIELDS = ["unit_code", "unit_name", "unit_full_name", "unit_type", "provinc
                "name_en", "full_name_en", "is_island", "island_source_id", "postal_code", "postal_source_id",
                "source_id", "updated_by"]
 ISLAND_FIELDS = ["unit_code", "unit_full_name", "province_code", "source_id"]
+PREDECESSOR_FIELDS = ["unit_code", "predecessor_name", "predecessor_type", "predecessor_district", "share", "source_id"]
+PREDECESSOR_SHARES = {"whole", "part", "remainder", "unchanged", "renamed"}
 VILLAGE_COUNT_FIELDS = ["unit_code", "unit_full_name", "province_code", "count_before", "count_after", "source_id"]
 VILLAGE_PROVINCE_FIELDS = ["province_code", "province_full_name", "count_before", "count_after", "status",
                            "as_of", "source_id"]

@@ -75,6 +75,7 @@ Seven extracts share the same nine tables; PostGIS is a separate ODbL download. 
 | [`data/units/communes.csv`](data/units/communes.csv) | 3,321 communes, wards and special zones, with postal codes |
 | [`dist/offices.csv`](dist/offices.csv), [`dist/offices.json`](dist/offices.json) | Government offices, sourced per column |
 | [`data/units/villages.csv`](data/units/villages.csv) | Villages and residential groups; [audit by province](data/villages/audit.csv) |
+| [`data/units/predecessors.csv`](data/units/predecessors.csv) | Former communes, wards and towns merged into each new commune, ward or special zone (34 NQ-UBTVQH15 resolutions); look up with `python scripts/lookup.py "Hàng Bạc" --cu` |
 | [`data/units/postal-codes.csv`](data/units/postal-codes.csv) | Postal codes, joined on `unit_code` |
 | [`data/address_mapping/`](data/address_mapping/), [`data/demographics/`](data/demographics/) | 63 former province names to 34 codes; population and area of 23 merged units under [Resolution 202/2025/QH15](https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/6/202qh.signed.pdf) |
 | [`boundaries/`](boundaries/README.md) | GeoJSON boundaries (OpenStreetMap, ODbL) |
