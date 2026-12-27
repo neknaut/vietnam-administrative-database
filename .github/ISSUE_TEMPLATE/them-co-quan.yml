@@ -27,14 +27,25 @@ body:
       label: Thông tin (chỉ ghi những gì nguồn có)
       placeholder: |
         Tên:
-        Địa chỉ (theo địa chính 2 cấp):
+        Địa chỉ (số nhà, đường hoặc thôn, tổ; xã, phường; tỉnh, theo địa giới sau 1/7/2025):
         Điện thoại / email / website / Facebook / Zalo:
         Giờ làm việc / lịch tiếp công dân:
+    validations:
+      required: true
+  - type: dropdown
+    id: how
+    attributes:
+      label: Cách bạn biết thông tin này
+      options:
+        - Văn bản hoặc trang web của cơ quan nhà nước
+        - Tôi sống hoặc làm việc tại địa phương
+        - Tôi đã đến tận nơi hoặc gọi điện
+        - Tin báo chí
     validations:
       required: true
   - type: input
     id: source
     attributes:
-      label: Nguồn (số hiệu văn bản và đường dẫn, hoặc "tôi đã gọi điện ngày ...")
+      label: Nguồn (số hiệu văn bản và đường dẫn; hoặc nếu bạn ở địa phương, đến hay gọi điện, ghi ngày xác nhận, ví dụ "tôi ở thôn X, đã thấy ngày 20/12/2026")
     validations:
       required: true

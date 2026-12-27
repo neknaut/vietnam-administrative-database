@@ -1,7 +1,12 @@
 """Hằng số, đường dẫn và hàm dùng chung."""
 import csv
 import os
+import sys
 from pathlib import Path
+
+for _stream in (sys.stdout, sys.stderr):  # console Windows mặc định không in được tiếng Việt
+    if hasattr(_stream, "reconfigure"):
+        _stream.reconfigure(encoding="utf-8", errors="replace")
 
 ROOT = Path(os.environ.get("DBCQ_ROOT", Path(__file__).resolve().parent.parent))
 DATA = ROOT / "data"
