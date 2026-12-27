@@ -22,13 +22,13 @@ Nghị quyết thành lập 12 phường thuộc tỉnh Bắc Ninh (hiệu lực
 
 ## 2026-09-20: 39/2026/QH16
 
-Nghị quyết về việc thành lập thành phố Bắc Ninh (hiệu lực 20/9/2026); số hiệu theo bài 'Công bố 16 nghị quyết của Quốc hội và Uỷ ban Thường vụ Quốc hội' trên Tạp chí Luật sư Việt Nam
+Nghị quyết về việc thành lập thành phố Bắc Ninh (hiệu lực 20/9/2026); bản đăng trên Cổng thông tin văn bản của Chính phủ
 
 - `24` Tỉnh Bắc Ninh → Thành phố Bắc Ninh
 
 ## 2026-09-01: 36/2026/QH16
 
-Nghị quyết về việc thành lập thành phố Quảng Ninh (hiệu lực 1/9/2026); số hiệu theo bài 'Công bố 16 nghị quyết của Quốc hội và Uỷ ban Thường vụ Quốc hội' trên Tạp chí Luật sư Việt Nam
+Nghị quyết về việc thành lập thành phố Quảng Ninh (hiệu lực 1/9/2026); bản đăng trên Cổng thông tin văn bản của Chính phủ
 
 - `22` Tỉnh Quảng Ninh → Thành phố Quảng Ninh
 
@@ -40,7 +40,7 @@ Nghị quyết về việc thành lập thành phố Đồng Nai (hiệu lực 3
 
 ## 2026-04-30: 237/NQ-UBTVQH16
 
-Nghị quyết thành lập 10 phường thuộc tỉnh Đồng Nai (hiệu lực 30/4/2026), tóm tắt trên LuatVietnam
+Nghị quyết thành lập 10 phường thuộc tỉnh Đồng Nai (hiệu lực 30/4/2026), tin trên Báo điện tử Chính phủ
 
 - `26248` Xã Trảng Bom → Phường Trảng Bom
 - `26368` Xã Long Thành → Phường Long Thành
