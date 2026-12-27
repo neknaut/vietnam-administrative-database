@@ -53,7 +53,7 @@ từ hình các xã đã có:
 
 ```bash
 python -m pip install "shapely>=2,<3" "pyproj>=3.6,<4"
-python scripts/fetch_islands.py
+python scripts/importers/islands.py
 python scripts/build_boundaries.py --from-communes
 ```
 
@@ -73,5 +73,5 @@ python scripts/build_boundaries.py --from-communes
   Lỗ bên trong hình ghép (xã chưa có hình) được lấp. `osm_relation_id` vẫn ghi quan hệ cấp tỉnh để tra.
 - **Đặc khu Hoàng Sa (Đà Nẵng) và Đặc khu Trường Sa (Khánh Hòa)**: OSM chưa có quan hệ hành chính.
   Hình là phần đất các đảo trong khung bao từng quần đảo (`natural=coastline`, `place=island|islet`,
-  bỏ `natural=reef`), tải bằng `scripts/fetch_islands.py`; feature ghi `geometry_source` và `map_label`.
+  bỏ `natural=reef`), tải bằng `scripts/importers/islands.py`; feature ghi `geometry_source` và `map_label`.
   Tỉnh chứa đơn vị này có `label_points` để vẽ nhãn quần đảo trên bản đồ.

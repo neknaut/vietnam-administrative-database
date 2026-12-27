@@ -16,7 +16,7 @@ Kết quả ghi vào boundaries/ (giấy phép ODbL, tách riêng khỏi data/ v
 Hình tỉnh là hình ghép các xã của tỉnh: quan hệ cấp tỉnh trên OSM tính cả vùng biển (bờ biển thành
 đường thẳng, đảo chìm trong biển, quanh đảo xa có vòng tròn lãnh hải). Đơn vị OSM chưa có hình thì
 lấy từ boundaries/sources/*.geojson theo unit_code (hiện là hình các đảo thuộc quần đảo Hoàng Sa,
-Trường Sa, tải từ OSM bằng scripts/fetch_islands.py).
+Trường Sa, tải từ OSM bằng scripts/importers/islands.py).
 
 Đã có boundaries/communes/ thì dựng lại lớp tỉnh mà không cần file OSM:
 

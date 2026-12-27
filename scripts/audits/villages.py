@@ -1,5 +1,10 @@
 """Đối chiếu số dòng với tổng công bố, không suy ra độ chính xác của tên."""
+import sys
 from collections import Counter
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+
 from common import DATA, VILLAGES_CSV, VILLAGE_PROVINCE_CSV, load_ref, read_csv, write_csv
 
 

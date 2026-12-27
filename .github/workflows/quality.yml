@@ -20,7 +20,7 @@ jobs:
         with:
           python-version: '3.12'
       - run: |
-          python scripts/audit_villages.py
+          python scripts/audits/villages.py
           python scripts/build.py
           python scripts/build_api.py _api
       - uses: actions/upload-artifact@v4

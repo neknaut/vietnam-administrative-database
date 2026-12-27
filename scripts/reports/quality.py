@@ -1,6 +1,6 @@
 """Keep reported totals, row counts and verification separate."""
 from collections import Counter
-from audit_villages import audit
+from audits.villages import audit
 
 
 def reports(provinces, units, offices):
