@@ -28,7 +28,7 @@ Thứ tự trước khi commit: `validate.py` → `python -m unittest discover -
 |---|---|
 | `importers/` | Nạp bảng đã chép vào `data/`: `office_table.py` (bảng theo tỉnh, khai báo trong `TABLES`), `thue.py`, `chan_trang.py`, `units_pdf.py`, `postal.py`, `islands.py` (tải đảo từ OSM). Các script này in ra dòng bị bỏ |
 | `validators/`, `reports/`, `audits/` | Quy tắc kiểm tra, báo cáo chất lượng, đối chiếu (`audits/villages.py`, `audits/sources.py`) |
-| `exporters/` | Xuất Excel, SQL, Parquet, gói phát hành |
+| `exporters/` | Xuất Excel, SQL, Parquet, gói phát hành; `pypackage.py` đóng gói `packages/python/` (thư viện `vietadmindata`) |
 | `api/`, `domains/`, `core/` | Danh mục endpoint, gói theo nhóm dữ liệu, tiện ích ngày |
 
 Mỗi script trong `importers/` và `audits/` tự thêm `scripts/` vào `sys.path`, nên chạy được trực tiếp bằng `python scripts/importers/<tên>.py`.

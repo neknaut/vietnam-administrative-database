@@ -31,6 +31,7 @@ console.table((await response.json()).communes);
 |---|---|---|
 | Danh sách chọn tỉnh, xã trong ứng dụng web | API JSON tĩnh | [mục API](#api) |
 | Nạp vào Excel, cơ sở dữ liệu hoặc phân tích | Gói tải sẵn (CSV, SQLite, PostgreSQL, Parquet...) | [mục Tải dữ liệu](#tải-dữ-liệu) |
+| Dùng trong Python, không cần mạng | Gói `vietadmindata` ([packages/python](packages/python/README.md); chưa đăng PyPI, cài từ kho: `pip install ./packages/python` sau `python scripts/exporters/pypackage.py`) | [packages/python](packages/python/README.md) |
 | Tra nhanh hoặc xem trang trên máy | `python scripts/lookup.py "Ba Đình"` | [Chạy trên máy](#chạy-trên-máy) |
 
 <details><summary>Xem nhanh các tính năng của website</summary>

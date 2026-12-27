@@ -31,6 +31,7 @@ console.table((await response.json()).communes);
 |---|---|---|
 | Province and commune pickers in a web app | Static JSON API | [API](#api) |
 | Excel, a database or analysis | Ready-made packages (CSV, SQLite, PostgreSQL, Parquet...) | [Downloads](#downloads) |
+| Python, offline | `vietadmindata` package ([packages/python](packages/python/README.md); not on PyPI yet, install from the repo: `python scripts/exporters/pypackage.py && pip install ./packages/python`) | [packages/python](packages/python/README.md) |
 | Quick lookup or the viewer on your machine | `python scripts/lookup.py "Ba Đình"` | [Run locally](#run-locally) |
 
 <details><summary>Watch the website tour</summary>

@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "vietadmindata"
+dynamic = ["version"]
+description = "Tra cứu đơn vị hành chính Việt Nam sau sáp nhập 1/7/2025: tỉnh, xã, tên cũ và cơ quan nhà nước (CSV đóng gói sẵn, không cần mạng)"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "VietAdminData" }]
+keywords = ["vietnam", "administrative", "provinces", "communes", "đơn vị hành chính"]
+
+[project.urls]
+Homepage = "https://github.com/neknaut/vietnam-administrative-database"
+Data = "https://neknaut.github.io/vietnam-administrative-database/"
+
+[tool.setuptools.dynamic]
+version = { attr = "vietadmindata.__version__" }
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+vietadmindata = ["data/*.csv", "DATA-LICENSE.md"]
