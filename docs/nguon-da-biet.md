@@ -35,4 +35,13 @@ Ba điểm có thể mở khóa nhanh nhất: (1) bản PDF Phụ lục II Thôn
 | Vĩnh Long | [Phụ lục Quyết định 4834/QĐ-UBND](https://cdn.thuvienphapluat.vn/uploads/laodongtienluong/20230301/NPKP/03082026/PL-QD-4834.pdf) và văn bản tổng kết sắp xếp | Tổng ấp, khóm, khu phố trước và sau sắp xếp | Đã đếm 1.496 dòng tại 124 xã, phường, còn 3 tên tạm. Cần nguồn tổng kết cấp tỉnh để ghi tổng trước và sau cùng trạng thái hoàn thành. |
 | Thuế (nhiều tỉnh) | Trang "Địa chỉ cơ quan Thuế" trên `<tỉnh>.gdt.gov.vn` | Thuế cơ sở | 171/350 chưa có: trang còn ghi Chi cục Thuế (tổ chức cũ), địa chỉ cũ hoặc để trống. Lạng Sơn để trống cả Thuế tỉnh |
 
+## Nguồn còn đọc qua bản đăng lại (rà 27/12/2026 UTC)
+
+Quy tắc không dùng trang tổng hợp luật. Năm nguồn đã chuyển sang trang `.gov.vn` (`nq-36-2026-qh16`, `nq-39-2026-qh16`, `nq-237-2026`, `bnv-10996-2025`, `hn-729-2025`). Còn lại:
+
+| Nguồn | Đang dùng | Việc cần làm |
+|---|---|---|
+| `vl-4834-2026` (Quyết định 4834/QĐ-UBND ngày 3/8/2026 của UBND tỉnh Vĩnh Long, phụ lục số Tổ bảo vệ an ninh, trật tự; 1.493 dòng tên thôn) | PDF trên `cdn.thuvienphapluat.vn` | Chưa thấy bản trên `qppl.vinhlong.gov.vn` hay `congbao.vinhlong.gov.vn`; thay khi tìm được |
+| `hn-729-2025` (Thông báo 729/TB-UBND của UBND TP Hà Nội) | Trang văn bản `vanban.hanoi.gov.vn`; bảng phụ lục chép từ bản đăng lại | Trang gốc nạp phụ lục bằng script, cần mở trong trình duyệt để đối chiếu 85 dòng |
+
 Nguồn đã xem nhưng không dùng được, kèm lý do: [nguon-da-xem.md](nguon-da-xem.md).
