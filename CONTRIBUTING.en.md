@@ -85,7 +85,7 @@ Commands at the root of `scripts/` keep their names because docs and CI call the
 
 ## Releases (maintainers)
 
-Set `version` (`YYYY.MM.DD`) and `date-released` in `CITATION.cff`, commit to `main`, then run
+Add an entry to [CHANGELOG.md](CHANGELOG.md), set `version` (`YYYY.MM.DD`) and `date-released` in `CITATION.cff`, commit to `main`, then run
 **Actions → Phát hành → Run workflow** with that version (or push tag `vYYYY.MM.DD`). The workflow
 re-runs the checks, zips `data/` + `dist/` and `boundaries/` with `SHA256SUMS.txt`, and creates
 the release. It stops if the version does not match `CITATION.cff`.

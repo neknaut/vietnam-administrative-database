@@ -66,7 +66,7 @@ Bảy gói hành chính dùng chung chín bảng; gói PostGIS chứa ranh giớ
 
 [![Trang tải dữ liệu](docs/downloads.png)](https://neknaut.github.io/vietnam-administrative-database/#downloads)
 
-- **Bản cố định:** [Releases](https://github.com/neknaut/vietnam-administrative-database/releases/latest), kèm `SHA256SUMS.txt`. Tám gói trên được đính kèm từ bản phát hành sau `v2026.12.23`.
+- **Bản cố định:** [Releases](https://github.com/neknaut/vietnam-administrative-database/releases/latest) ([nhật ký](CHANGELOG.md)), kèm `SHA256SUMS.txt`. Tám gói trên được đính kèm từ bản phát hành sau `v2026.12.23`.
 - **Bản mới nhất:** đọc thẳng từ `main`, ví dụ `https://raw.githubusercontent.com/neknaut/vietnam-administrative-database/main/data/units/communes.csv`.
 
 | Tệp | Nội dung |

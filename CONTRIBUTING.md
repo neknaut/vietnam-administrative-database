@@ -145,7 +145,7 @@ dung và không có thông tin cá nhân.
 
 ## Phát hành (người duy trì)
 
-Sửa `version` (`YYYY.MM.DD`) và `date-released` trong `CITATION.cff`, commit lên `main`, rồi chạy
+Thêm mục mới vào [CHANGELOG.md](CHANGELOG.md), sửa `version` (`YYYY.MM.DD`) và `date-released` trong `CITATION.cff`, commit lên `main`, rồi chạy
 **Actions → Phát hành → Run workflow** với phiên bản đó (hoặc đẩy tag `vYYYY.MM.DD`). Quy trình
 kiểm tra lại, đóng gói `.zip` kèm `SHA256SUMS.txt` và tạo bản phát hành; dừng nếu phiên bản không
 khớp `CITATION.cff`.
