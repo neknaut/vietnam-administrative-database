@@ -42,6 +42,7 @@ class Table:
     old_mid      bỏ (và in ra) địa chỉ còn "(... cũ)" ở giữa
     drop_cu      bỏ (và in ra) địa chỉ còn chữ "cũ" ở bất kỳ đâu
     own_unit_only  bỏ (và in ra) địa chỉ không ghi tên xã, phường, hoặc ghi tên khác với đơn vị của dòng
+    checked      checked_date của bảng này (YYYY-MM-DD, ngày UTC đối chiếu); mặc định CHECKED
     keep_other   office_id đã có từ nguồn khác với địa chỉ khác thì giữ dòng đã có, bỏ dòng của
                  bảng này và in ra
     """
@@ -57,6 +58,7 @@ class Table:
     drop_cu: bool = False
     own_unit_only: bool = False
     keep_other: bool = False
+    checked: str = ""
 
     @property
     def out_name(self):
@@ -90,6 +92,7 @@ TABLES = [
     Table("38", "38-thanh-hoa/ca-tinh-thanh-hoa-2025.csv", "th-ca-tru-so-2025"),
     Table("38", "38-thanh-hoa/ca-thanh-hoa-166-2025.csv", "th-ca-166-2025"),
     Table("40", "40-nghe-an/ttpvhcc-nghe-an-2025.csv", "na-ttpvhcc-513-2025"),
+    Table("40", "40-nghe-an/ubnd-nghe-an-dang-uy-2026.csv", "na-danhba-xa-2026", checked="2026-12-27", keep_other=True),
     Table("31", "31-hai-phong/ttpvhcc-hai-phong-2025.csv", "hp-ttpvhcc-2025"),
     Table("96", "96-ca-mau/ttpvhcc-ca-mau-2025.csv", "cm-ttpvhcc-2025"),
     Table("20", "20-lang-son/ttpvhcc-lang-son-2025.csv", "ls-ttpvhcc-2025"),
@@ -248,7 +251,7 @@ def run(t, provinces, units):
             "working_hours": r.get("gio_lam_viec", "").strip(),
             "level": "tinh" if top else "xa", "province_code": code,
             "unit_code": "" if top else owner, "unit_name": "" if top else u["unit_name"],
-            "phone": phone, "source_id": source_id, "checked_date": CHECKED, "verification": "transcribed",
+            "phone": phone, "source_id": source_id, "checked_date": t.checked or CHECKED, "verification": "transcribed",
             "notes": "; ".join(notes)}
         ubnd = clean(r.get("tru_so_ubnd", ""), pname)
         hcc = r.get("trung_tam_hcc", "").strip()

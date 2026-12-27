@@ -2997,13 +2997,16 @@ office_id,level,province_code,province_name,unit_code,unit_name,office_type,name
 16654-hcc-1,xa,38,Thanh Hóa,16654,Nghi Sơn,hcc,,"Tổ dân phố Bắc Hải, phường Nghi Sơn",,,,,,,,,,"Tổ dân phố Bắc Hải, phường Nghi Sơn, Tỉnh Thanh Hóa",th-ttpvhcc-1179-2025,2026-12-23,"Văn bản ghi số di động cạnh tên lãnh đạo Trung tâm, không chép"
 16681-cong_an-1,xa,40,Nghệ An,16681,Thành Vinh,cong_an,,"Số 77, 79 đường Lý Thường Kiệt, phường Thành Vinh",,,,,,,,,,"Số 77, 79 đường Lý Thường Kiệt, phường Thành Vinh, Tỉnh Nghệ An",na-ca-cancuoc-2025,2026-12-25,"Địa điểm thu nhận căn cước, định danh điện tử. Nguồn ghi ""Trụ sở UBND phường Lê Lợi (cũ)""."
 16681-hcc-1,xa,40,Nghệ An,16681,Thành Vinh,hcc,,"Số 152 đường Đinh Công Tráng, phường Thành Vinh",,,02383.587.038,,,,,,,"Số 152 đường Đinh Công Tráng, phường Thành Vinh, Tỉnh Nghệ An",na-ttpvhcc-513-2025,2026-12-23,
+16681-ubnd-1,xa,40,Nghệ An,16681,Thành Vinh,ubnd,,Số 27 - đường Lê Mao - phường Thành Vinh,,,,,,,,,,"Số 27 - đường Lê Mao - phường Thành Vinh, Tỉnh Nghệ An",na-danhba-xa-2026,2026-12-27,
 16690-cong_an-1,xa,40,Nghệ An,16690,Trường Vinh,cong_an,,"Số 99 đường Nguyễn Duy Trinh, phường Trường Vinh",,,,,,,,,,"Số 99 đường Nguyễn Duy Trinh, phường Trường Vinh, Tỉnh Nghệ An",na-ca-cancuoc-2025,2026-12-25,"Địa điểm thu nhận căn cước, định danh điện tử. Nguồn ghi ""Trụ sở UBND phường Hưng Dũng (cũ)""."
 16690-hcc-1,xa,40,Nghệ An,16690,Trường Vinh,hcc,,"Số 88, đường Lý Nhật Quang, Phường Trường Vinh",,,02383757788,,,,,,,"Số 88, đường Lý Nhật Quang, Phường Trường Vinh, Tỉnh Nghệ An",na-ttpvhcc-513-2025,2026-12-23,
 16690-ubnd-1,xa,40,Nghệ An,16690,Trường Vinh,ubnd,,"Số 80, đường Trần Phú, phường Trường Vinh",,,,truongvinh@nghean.gov.vn,https://truongvinh.nghean.gov.vn,,,,,"Số 80, đường Trần Phú, phường Trường Vinh, Tỉnh Nghệ An",trang-xa-40-2026,2026-12-23,
 16702-cong_an-1,xa,40,Nghệ An,16702,Vinh Phú,cong_an,,"Số 95, đường Phạm Đình Toái, phường Vinh Phú",,,,,,,,,,"Số 95, đường Phạm Đình Toái, phường Vinh Phú, Tỉnh Nghệ An",na-ca-cancuoc-2025,2026-12-25,"Địa điểm thu nhận căn cước, định danh điện tử."
 16702-hcc-1,xa,40,Nghệ An,16702,Vinh Phú,hcc,,"Đường Trương Văn Lĩnh (giao nhau đường Hoàng Phan Thái), phường Vinh Phú",,,0912221182,,,,,,,"Đường Trương Văn Lĩnh (giao nhau đường Hoàng Phan Thái), phường Vinh Phú, Tỉnh Nghệ An",na-ttpvhcc-513-2025,2026-12-23,
+16702-ubnd-1,xa,40,Nghệ An,16702,Vinh Phú,ubnd,,"Số 289, đường Trương Vân Lĩnh, phường Vinh Phú",,,,,,,,,,"Số 289, đường Trương Vân Lĩnh, phường Vinh Phú, Tỉnh Nghệ An",na-danhba-xa-2026,2026-12-27,
 16708-cong_an-1,xa,40,Nghệ An,16708,Vinh Lộc,cong_an,,"Khối 4, phường Vinh Lộc",,,,,,,,,,"Khối 4, phường Vinh Lộc, Tỉnh Nghệ An",na-ca-cancuoc-2025,2026-12-25,"Địa điểm thu nhận căn cước, định danh điện tử. Nguồn ghi ""Trụ sở UBND xã Nghi Phong (cũ)""."
 16708-hcc-1,xa,40,Nghệ An,16708,Vinh Lộc,hcc,,"Số 05, đường Lộc Đa, phường Vinh Lộc",,,0879858999,,,,,,,"Số 05, đường Lộc Đa, phường Vinh Lộc, Tỉnh Nghệ An",na-ttpvhcc-513-2025,2026-12-23,
+16708-ubnd-1,xa,40,Nghệ An,16708,Vinh Lộc,ubnd,,"Số 05 Đường Lộc Đa, phường Vinh Lộc",,,,,,,,,,"Số 05 Đường Lộc Đa, phường Vinh Lộc, Tỉnh Nghệ An",na-danhba-xa-2026,2026-12-27,
 16732-hcc-1,xa,40,Nghệ An,16732,Cửa Lò,hcc,,"Số 19 A, đường Hoàng Văn Tâm, phường Cửa Lò",,,0888681188,,,,,,,"Số 19 A, đường Hoàng Văn Tâm, phường Cửa Lò, Tỉnh Nghệ An",na-ttpvhcc-513-2025,2026-12-23,
 16738-cong_an-1,xa,40,Nghệ An,16738,Quế Phong,cong_an,,"Khối Đông Sơn, xã Quế Phong",,,,,,,,,,"Khối Đông Sơn, xã Quế Phong, Tỉnh Nghệ An",na-ca-cancuoc-2025,2026-12-25,"Địa điểm thu nhận căn cước, định danh điện tử."
 16738-hcc-1,xa,40,Nghệ An,16738,Quế Phong,hcc,,"Khối Tây Sơn, xã Quế Phong",,,02383886860,,,,,,,"Khối Tây Sơn, xã Quế Phong, Tỉnh Nghệ An",na-ttpvhcc-513-2025,2026-12-23,Văn bản ghi đặt tại Trụ sở UBND huyện Quế Phong
@@ -3012,11 +3015,14 @@ office_id,level,province_code,province_name,unit_code,unit_name,office_type,name
 16750-hcc-1,xa,40,Nghệ An,16750,Tiền Phong,hcc,,"bản Long Quang, xã Tiền Phong",,,0972570874,,,,,,,"bản Long Quang, xã Tiền Phong, Tỉnh Nghệ An",na-ttpvhcc-513-2025,2026-12-23,Văn bản ghi đặt tại Trụ sở UBND xã Tiền Phong
 16750-ubnd-1,xa,40,Nghệ An,16750,Tiền Phong,ubnd,,"Bản Vinh Tiến, xã Tiền Phong",,,,tienphong@nghean.gov.vn,https://tienphong.nghean.gov.vn,,,,,"Bản Vinh Tiến, xã Tiền Phong, Tỉnh Nghệ An",trang-xa-40-2026,2026-12-23,
 16756-hcc-1,xa,40,Nghệ An,16756,Tri Lễ,hcc,,"bản Liên Hợp, xã Tri Lễ",,,0985625235,,,,,,,"bản Liên Hợp, xã Tri Lễ, Tỉnh Nghệ An",na-ttpvhcc-513-2025,2026-12-23,Văn bản ghi đặt tại Trụ sở UBND xã Tri Lễ
+16756-ubnd-1,xa,40,Nghệ An,16756,Tri Lễ,ubnd,,"Bản Liên Hợp, xã Tri Lễ",,,,,,,,,,"Bản Liên Hợp, xã Tri Lễ, Tỉnh Nghệ An",na-danhba-xa-2026,2026-12-27,
 16774-hcc-1,xa,40,Nghệ An,16774,Mường Quàng,hcc,,,,,0968166636,,,,,,,,na-ttpvhcc-513-2025,2026-12-23,"Văn bản ghi địa chỉ ở xã Cắm Muộn, không có trong danh mục xã hiện hành Nguồn ghi địa chỉ theo tên đơn vị cũ (Bản Mòng 1, xã Cắm Muộn); chưa nạp."
+16774-ubnd-1,xa,40,Nghệ An,16774,Mường Quàng,ubnd,,"Bản Mòng 1, xã Mường Quàng",,,,,,,,,,"Bản Mòng 1, xã Mường Quàng, Tỉnh Nghệ An",na-danhba-xa-2026,2026-12-27,
 16777-cong_an-1,xa,40,Nghệ An,16777,Quỳ Châu,cong_an,,"Khối 2, xã Quỳ Châu",,,,,,,,,,"Khối 2, xã Quỳ Châu, Tỉnh Nghệ An",na-ca-cancuoc-2025,2026-12-25,"Địa điểm thu nhận căn cước, định danh điện tử."
 16777-hcc-1,xa,40,Nghệ An,16777,Quỳ Châu,hcc,,"khối 3, xã Quỳ Châu",,,0989689606,,,,,,,"khối 3, xã Quỳ Châu, Tỉnh Nghệ An",na-ttpvhcc-513-2025,2026-12-23,Văn bản ghi đặt tại Trụ sở UBND huyện Quỳ Châu
 16777-ubnd-1,xa,40,Nghệ An,16777,Quỳ Châu,ubnd,,"Thôn 3, xã Quỳ Châu",,,,xaquychau@nghean.gov.vn,https://quychau.nghean.gov.vn,,,,,"Thôn 3, xã Quỳ Châu, Tỉnh Nghệ An",trang-xa-40-2026,2026-12-23,
 16792-hcc-1,xa,40,Nghệ An,16792,Châu Tiến,hcc,,Bản Hợp Tiến xã Châu tiến,,,0989689606,,,,,,,"Bản Hợp Tiến xã Châu tiến, Tỉnh Nghệ An",na-ttpvhcc-513-2025,2026-12-23,
+16792-ubnd-1,xa,40,Nghệ An,16792,Châu Tiến,ubnd,,"Bản Hợp Tiến, xã Châu Tiến",,,,,,,,,,"Bản Hợp Tiến, xã Châu Tiến, Tỉnh Nghệ An",na-danhba-xa-2026,2026-12-27,
 16801-hcc-1,xa,40,Nghệ An,16801,Hùng Chân,hcc,,"bản mới, xã Hùng Chân",,,0398888471,,,,,,,"bản mới, xã Hùng Chân, Tỉnh Nghệ An",na-ttpvhcc-513-2025,2026-12-23,Văn bản ghi đặt tại Trụ sở UBND xã Châu Tiến
 16804-hcc-1,xa,40,Nghệ An,16804,Châu Bình,hcc,,"bản Đồng Phầu, xã Châu Bình",,,0969924646,,,,,,,"bản Đồng Phầu, xã Châu Bình, Tỉnh Nghệ An",na-ttpvhcc-513-2025,2026-12-23,Văn bản ghi đặt tại Trụ sở UBND xã Châu Bình
 16804-ubnd-1,xa,40,Nghệ An,16804,Châu Bình,ubnd,,"Bản Đồng Phầu, Xã Châu Bình",,,02383.575555,,https://chaubinh.nghean.gov.vn,,,,,"Bản Đồng Phầu, Xã Châu Bình, Tỉnh Nghệ An",trang-xa-40-2026,2026-12-23,
@@ -3024,23 +3030,34 @@ office_id,level,province_code,province_name,unit_code,unit_name,office_type,name
 16813-hcc-1,xa,40,Nghệ An,16813,Mường Xén,hcc,,"Khối 1, Xã Mường Xén",,,0982474024,,,,,,,"Khối 1, Xã Mường Xén, Tỉnh Nghệ An",na-ttpvhcc-513-2025,2026-12-23,"Văn bản ghi đặt tại trụ sở Huyện uỷ, UBND, MTTQ huyện Kỳ Sơn (cũ)"
 16813-ubnd-1,xa,40,Nghệ An,16813,Mường Xén,ubnd,,"Bản Hoà Sơn, xã Mường Xén",,,02383752999,muongxen@nghean.gov.vn,https://muongxen.nghean.gov.vn,,,,,"Bản Hoà Sơn, xã Mường Xén, Tỉnh Nghệ An",trang-xa-40-2026,2026-12-23,
 16816-hcc-1,xa,40,Nghệ An,16816,Mỹ Lý,hcc,,"bản Xiềng Tắm, xã Mỹ Lý",,,0948658234,,,,,,,"bản Xiềng Tắm, xã Mỹ Lý, Tỉnh Nghệ An",na-ttpvhcc-513-2025,2026-12-23,Văn bản ghi đặt tại Trụ sở UBND xã Mỹ Lý
+16816-ubnd-1,xa,40,Nghệ An,16816,Mỹ Lý,ubnd,,"Bản Xiềng Tắm, xã Mỹ Lý",,,,,,,,,,"Bản Xiềng Tắm, xã Mỹ Lý, Tỉnh Nghệ An",na-danhba-xa-2026,2026-12-27,
 16819-hcc-1,xa,40,Nghệ An,16819,Bắc Lý,hcc,,"bản Huồi Cáng 1, xã Bắc Lý",,,0888125987,,,,,,,"bản Huồi Cáng 1, xã Bắc Lý, Tỉnh Nghệ An",na-ttpvhcc-513-2025,2026-12-23,Văn bản ghi đặt tại Trụ sở UBND xã Bắc Lý
+16819-ubnd-1,xa,40,Nghệ An,16819,Bắc Lý,ubnd,,"Bản Huồi Cáng 1, xã Bắc Lý",,,,,,,,,,"Bản Huồi Cáng 1, xã Bắc Lý, Tỉnh Nghệ An",na-danhba-xa-2026,2026-12-27,
 16828-hcc-1,xa,40,Nghệ An,16828,Huồi Tụ,hcc,,"bản Huồi Lê, xã Huồi Tụ",,,083 5541999,,,,,,,"bản Huồi Lê, xã Huồi Tụ, Tỉnh Nghệ An",na-ttpvhcc-513-2025,2026-12-23,Văn bản ghi đặt tại trụ sở UBND xã Huồi Tụ; văn bản ghi thêm huyện Kỳ Sơn trong địa chỉ
+16828-ubnd-1,xa,40,Nghệ An,16828,Huồi Tụ,ubnd,,"Bản Huồi Lê, xã Huồi Tụ",,,,,,,,,,"Bản Huồi Lê, xã Huồi Tụ, Tỉnh Nghệ An",na-danhba-xa-2026,2026-12-27,
 16831-hcc-1,xa,40,Nghệ An,16831,Mường Lống,hcc,,"bản Trung Tâm, xã Mường Lống",,,0838986776,,,,,,,"bản Trung Tâm, xã Mường Lống, Tỉnh Nghệ An",na-ttpvhcc-513-2025,2026-12-23,Văn bản ghi đặt tại Trụ sở UBND xã Mường Lống
+16831-ubnd-1,xa,40,Nghệ An,16831,Mường Lống,ubnd,,"Bản Trung Tâm, xã Mường Lống",,,,,,,,,,"Bản Trung Tâm, xã Mường Lống, Tỉnh Nghệ An",na-danhba-xa-2026,2026-12-27,
+16834-ubnd-1,xa,40,Nghệ An,16834,Na Loi,ubnd,,"Bản Na Loi, xã Na Loi",,,,,,,,,,"Bản Na Loi, xã Na Loi, Tỉnh Nghệ An",na-danhba-xa-2026,2026-12-27,
 16837-hcc-1,xa,40,Nghệ An,16837,Nậm Cắn,hcc,,"bản Trường Sơn, xã Nậm Cắn",,,0942515727,,,,,,,"bản Trường Sơn, xã Nậm Cắn, Tỉnh Nghệ An",na-ttpvhcc-513-2025,2026-12-23,Văn bản ghi đặt tại Trụ sở UBND xã Nậm Cắn
-16837-ubnd-1,xa,40,Nghệ An,16837,Nậm Cắn,ubnd,,"Bản Trường Sơn, xã Nậm Cắn",,,,namcan@nghean.gov.vn,https://namcan.nghean.gov.vn,,,,,"Bản Trường Sơn, xã Nậm Cắn, Tỉnh Nghệ An",trang-xa-40-2026,2026-12-23,
+16837-ubnd-1,xa,40,Nghệ An,16837,Nậm Cắn,ubnd,,"Bản Trường Sơn, xã Nậm Cắn",,,,namcan@nghean.gov.vn,https://namcan.nghean.gov.vn,,,,,"Bản Trường Sơn, xã Nậm Cắn, Tỉnh Nghệ An",na-danhba-xa-2026;trang-xa-40-2026,2026-12-27,
 16849-hcc-1,xa,40,Nghệ An,16849,Hữu Kiệm,hcc,,"bản Xốp Thạng, xã Hữu Kiệm",,,0857937866,,,,,,,"bản Xốp Thạng, xã Hữu Kiệm, Tỉnh Nghệ An",na-ttpvhcc-513-2025,2026-12-23,Văn bản ghi đặt tại Trụ sở UBND xã Hữu Lập (cũ)
+16849-ubnd-1,xa,40,Nghệ An,16849,Hữu Kiệm,ubnd,,"bản Xốp Thạng, xã Hữu Kiệm",,,,,,,,,,"bản Xốp Thạng, xã Hữu Kiệm, Tỉnh Nghệ An",na-danhba-xa-2026,2026-12-27,
 16855-hcc-1,xa,40,Nghệ An,16855,Chiêu Lưu,hcc,,"bản cù, xã Chiêu lưu",,,0919694947,,,,,,,"bản cù, xã Chiêu lưu, Tỉnh Nghệ An",na-ttpvhcc-513-2025,2026-12-23,Văn bản ghi đặt tại Trụ sở UBND xã Chiêu Lưu
+16855-ubnd-1,xa,40,Nghệ An,16855,Chiêu Lưu,ubnd,,"Bản Cù, xã Chiêu Lưu",,,,,,,,,,"Bản Cù, xã Chiêu Lưu, Tỉnh Nghệ An",na-danhba-xa-2026,2026-12-27,
 16858-ubnd-1,xa,40,Nghệ An,16858,Mường Típ,ubnd,,"Bản Xốp Lau, Xã Mường Típ",,,,muongtip@nghean.gov.vn,https://muongtip.nghean.gov.vn,,,,,"Bản Xốp Lau, Xã Mường Típ, Tỉnh Nghệ An",trang-xa-40-2026,2026-12-23,
 16870-hcc-1,xa,40,Nghệ An,16870,Na Ngoi,hcc,,"bản Tổng Khư, xã Na Ngoi",,,082 3952576,,,,,,,"bản Tổng Khư, xã Na Ngoi, Tỉnh Nghệ An",na-ttpvhcc-513-2025,2026-12-23,Văn bản ghi đặt tại Trụ sở UBND xã Na Ngoi
+16870-ubnd-1,xa,40,Nghệ An,16870,Na Ngoi,ubnd,,"Bản Tổng Khư, xã Na Ngoi",,,,,,,,,,"Bản Tổng Khư, xã Na Ngoi, Tỉnh Nghệ An",na-danhba-xa-2026,2026-12-27,
 16876-cong_an-1,xa,40,Nghệ An,16876,Tương Dương,cong_an,,"Khối Hòa Tây, xã Tương Dương",,,,,,,,,,"Khối Hòa Tây, xã Tương Dương, Tỉnh Nghệ An",na-ca-cancuoc-2025,2026-12-25,"Địa điểm thu nhận căn cước, định danh điện tử."
 16876-hcc-1,xa,40,Nghệ An,16876,Tương Dương,hcc,,"Số 296, Khối Hòa Bắc, Xã Tương Dương",,,0919547696,,,,,,,"Số 296, Khối Hòa Bắc, Xã Tương Dương, Tỉnh Nghệ An",na-ttpvhcc-513-2025,2026-12-23,
+16876-ubnd-1,xa,40,Nghệ An,16876,Tương Dương,ubnd,,"số 296, khối Hòa Bắc, xã Tương Dương",,,,,,,,,,"số 296, khối Hòa Bắc, xã Tương Dương, Tỉnh Nghệ An",na-danhba-xa-2026,2026-12-27,
 16882-hcc-1,xa,40,Nghệ An,16882,Nhôn Mai,hcc,,"Bản Nhôn Mai, xã Nhôn Mai",,,0947179472,,,,,,,"Bản Nhôn Mai, xã Nhôn Mai, Tỉnh Nghệ An",na-ttpvhcc-513-2025,2026-12-23,
 16885-hcc-1,xa,40,Nghệ An,16885,Hữu Khuông,hcc,,"Bản Pủng Bón, xã Hữu Khuông",,,0916392622,,,,,,,"Bản Pủng Bón, xã Hữu Khuông, Tỉnh Nghệ An",na-ttpvhcc-513-2025,2026-12-23,
 16903-hcc-1,xa,40,Nghệ An,16903,Nga My,hcc,,"bản Bay, xã Nga My",,,0915126216,,,,,,,"bản Bay, xã Nga My, Tỉnh Nghệ An",na-ttpvhcc-513-2025,2026-12-23,Văn bản ghi đặt tại Trụ sở UBND xã Nga My
 16906-hcc-1,xa,40,Nghệ An,16906,Lượng Minh,hcc,,"Bản Lạ, xã Lượng Minh",,,0383889909,,,,,,,"Bản Lạ, xã Lượng Minh, Tỉnh Nghệ An",na-ttpvhcc-513-2025,2026-12-23,
 16909-hcc-1,xa,40,Nghệ An,16909,Yên Hòa,hcc,,"Bản Coọc, xã Yên Hòa",,,0383779215,,,,,,,"Bản Coọc, xã Yên Hòa, Tỉnh Nghệ An",na-ttpvhcc-513-2025,2026-12-23,
+16909-ubnd-1,xa,40,Nghệ An,16909,Yên Hòa,ubnd,,"Bản Coọc, xã Yên Hòa",,,,,,,,,,"Bản Coọc, xã Yên Hòa, Tỉnh Nghệ An",na-danhba-xa-2026,2026-12-27,
 16912-hcc-1,xa,40,Nghệ An,16912,Yên Na,hcc,,"Bản Xiêng Nứa, xã Yên Na",,,0916870686,,,,,,,"Bản Xiêng Nứa, xã Yên Na, Tỉnh Nghệ An",na-ttpvhcc-513-2025,2026-12-23,
+16912-ubnd-1,xa,40,Nghệ An,16912,Yên Na,ubnd,,"Bản Xiêng Nứa, xã Yên Na",,,,,,,,,,"Bản Xiêng Nứa, xã Yên Na, Tỉnh Nghệ An",na-danhba-xa-2026,2026-12-27,
 16933-hcc-1,xa,40,Nghệ An,16933,Tam Quang,hcc,,"Bản Sơn Hà, xã Tam Quang",,,02383879159,,,,,,,"Bản Sơn Hà, xã Tam Quang, Tỉnh Nghệ An",na-ttpvhcc-513-2025,2026-12-23,
 16936-hcc-1,xa,40,Nghệ An,16936,Tam Thái,hcc,,"Bản Lũng, xã Tam Thái",,,0981757195,,,,,,,"Bản Lũng, xã Tam Thái, Tỉnh Nghệ An",na-ttpvhcc-513-2025,2026-12-23,
 16939-cong_an-1,xa,40,Nghệ An,16939,Thái Hòa,cong_an,,"Khối Long Thượng, phường Thái Hòa",,,,,,,,,,"Khối Long Thượng, phường Thái Hòa, Tỉnh Nghệ An",na-ca-cancuoc-2025,2026-12-25,"Địa điểm thu nhận căn cước, định danh điện tử."
@@ -3051,35 +3068,47 @@ office_id,level,province_code,province_name,unit_code,unit_name,office_type,name
 16951-cong_an-1,xa,40,Nghệ An,16951,Nghĩa Lâm,cong_an,,"Làng Chong, xã Nghĩa Lâm",,,,,,,,,,"Làng Chong, xã Nghĩa Lâm, Tỉnh Nghệ An",na-ca-cancuoc-2025,2026-12-25,"Địa điểm thu nhận căn cước, định danh điện tử. Nguồn ghi ""Trụ sở UBND xã Nghĩa Yên (cũ)""."
 16951-hcc-1,xa,40,Nghệ An,16951,Nghĩa Lâm,hcc,,"làng Yên Phú, xã Nghĩa Lâm",,,0948119028,,,,,,,"làng Yên Phú, xã Nghĩa Lâm, Tỉnh Nghệ An",na-ttpvhcc-513-2025,2026-12-23,Văn bản ghi đặt tại Trụ sở UBND xã Nghĩa Lâm
 16969-hcc-1,xa,40,Nghệ An,16969,Nghĩa Thọ,hcc,,"xóm Trống, xã Nghĩa Thọ",,,0978161091,,,,,,,"xóm Trống, xã Nghĩa Thọ, Tỉnh Nghệ An",na-ttpvhcc-513-2025,2026-12-23,Văn bản ghi đặt tại trụ sở UBND xã Nghĩa Thọ; Văn bản ghi thêm 3 điểm tiếp nhận khác
+16969-ubnd-1,xa,40,Nghệ An,16969,Nghĩa Thọ,ubnd,,"xóm Trống, xã Nghĩa Thọ",,,,,,,,,,"xóm Trống, xã Nghĩa Thọ, Tỉnh Nghệ An",na-danhba-xa-2026,2026-12-27,
 16972-cong_an-1,xa,40,Nghệ An,16972,Nghĩa Hưng,cong_an,,"Xóm Tân An, xã Nghĩa Hưng",,,,,,,,,,"Xóm Tân An, xã Nghĩa Hưng, Tỉnh Nghệ An",na-ca-cancuoc-2025,2026-12-25,"Địa điểm thu nhận căn cước, định danh điện tử. Nguồn ghi ""Trụ sở UBND xã Nghĩa Thịnh (cũ)""."
 16972-hcc-1,xa,40,Nghệ An,16972,Nghĩa Hưng,hcc,,"xóm Tân Thịnh, xã Nghĩa Hưng",,,0386060363,,,,,,,"xóm Tân Thịnh, xã Nghĩa Hưng, Tỉnh Nghệ An",na-ttpvhcc-513-2025,2026-12-23,Văn bản ghi đặt tại Trụ sở UBND xã Nghĩa Hưng
+16975-ubnd-1,xa,40,Nghệ An,16975,Nghĩa Mai,ubnd,,"xóm Hồng Thọ, xã Nghĩa Mai",,,,,,,,,,"xóm Hồng Thọ, xã Nghĩa Mai, Tỉnh Nghệ An",na-danhba-xa-2026,2026-12-27,
 17011-hcc-1,xa,40,Nghệ An,17011,Tây Hiếu,hcc,,"Xóm Tân An, xã Tây Hiếu",,,0983643620,,,,,,,"Xóm Tân An, xã Tây Hiếu, Tỉnh Nghệ An",na-ttpvhcc-513-2025,2026-12-23,
+17017-ubnd-1,xa,40,Nghệ An,17017,Đông Hiếu,ubnd,,"Xóm Xuân Hải, xã Đông Hiếu Tỉnh Nghệ An",,,,,,,,,,"Xóm Xuân Hải, xã Đông Hiếu Tỉnh Nghệ An",na-danhba-xa-2026,2026-12-27,
 17029-cong_an-1,xa,40,Nghệ An,17029,Nghĩa Lộc,cong_an,,"Xóm Thọ Đông, xã Nghĩa Lộc",,,,,,,,,,"Xóm Thọ Đông, xã Nghĩa Lộc, Tỉnh Nghệ An",na-ca-cancuoc-2025,2026-12-25,"Địa điểm thu nhận căn cước, định danh điện tử. Nguồn ghi ""Trụ sở UBND xã Nghĩa Lộc (cũ)""."
 17032-hcc-1,xa,40,Nghệ An,17032,Nghĩa Khánh,hcc,,"xóm Hợp Khánh, xã Nghĩa Khánh",,,0988665757,,,,,,,"xóm Hợp Khánh, xã Nghĩa Khánh, Tỉnh Nghệ An",na-ttpvhcc-513-2025,2026-12-23,Văn bản ghi đặt tại UBND xã Nghĩa Khánh
 17035-cong_an-1,xa,40,Nghệ An,17035,Quỳ Hợp,cong_an,,"Khối Hợp Hòa, xã Quỳ Hợp",,,,,,,,,,"Khối Hợp Hòa, xã Quỳ Hợp, Tỉnh Nghệ An",na-ca-cancuoc-2025,2026-12-25,"Địa điểm thu nhận căn cước, định danh điện tử."
 17035-hcc-1,xa,40,Nghệ An,17035,Quỳ Hợp,hcc,,"khối 11, xã Quỳ Hợp",,,02383 883 884,,,,,,,"khối 11, xã Quỳ Hợp, Tỉnh Nghệ An",na-ttpvhcc-513-2025,2026-12-23,Văn bản ghi đặt tại Trụ sỏ UBND huyện Quỳ Hợp
+17035-ubnd-1,xa,40,Nghệ An,17035,Quỳ Hợp,ubnd,,"Xóm 11, xã Quỳ Hợp",,,,,,,,,,"Xóm 11, xã Quỳ Hợp, Tỉnh Nghệ An",na-danhba-xa-2026,2026-12-27,
 17044-hcc-1,xa,40,Nghệ An,17044,Châu Hồng,hcc,,"bản Na Hiêng, xã Châu Hồng",,,0916006598,,,,,,,"bản Na Hiêng, xã Châu Hồng, Tỉnh Nghệ An",na-ttpvhcc-513-2025,2026-12-23,Văn bản ghi đặt tại Trụ sở UBND Xã Châu Hồng (cũ)
 17056-hcc-1,xa,40,Nghệ An,17056,Châu Lộc,hcc,,"xóm Khục, xã Châu Lộc",,,0964176368,,,,,,,"xóm Khục, xã Châu Lộc, Tỉnh Nghệ An",na-ttpvhcc-513-2025,2026-12-23,Văn bản ghi đặt tại Trụ sở UBND Xã Châu Lộc
+17056-ubnd-1,xa,40,Nghệ An,17056,Châu Lộc,ubnd,,"Xóm Khục , xã Châu Lộc",,,,,,,,,,"Xóm Khục , xã Châu Lộc, Tỉnh Nghệ An",na-danhba-xa-2026,2026-12-27,
 17059-cong_an-1,xa,40,Nghệ An,17059,Tam Hợp,cong_an,,"Xóm Hợp Thuận, xã Tam Hợp",,,,,,,,,,"Xóm Hợp Thuận, xã Tam Hợp, Tỉnh Nghệ An",na-ca-cancuoc-2025,2026-12-25,"Địa điểm thu nhận căn cước, định danh điện tử. Nguồn ghi ""Trụ sở UBND xã Đồng Hợp (cũ)""."
 17059-hcc-1,xa,40,Nghệ An,17059,Tam Hợp,hcc,,"xóm Quyết Tiến, xã Tam Hợp",,,0375205666,,,,,,,"xóm Quyết Tiến, xã Tam Hợp, Tỉnh Nghệ An",na-ttpvhcc-513-2025,2026-12-23,Văn bản ghi đặt tại Trụ sở UBND Xã Tam Hợp
 17071-cong_an-1,xa,40,Nghệ An,17071,Minh Hợp,cong_an,,"Xóm Trường Xá, xã Minh Hợp",,,,,,,,,,"Xóm Trường Xá, xã Minh Hợp, Tỉnh Nghệ An",na-ca-cancuoc-2025,2026-12-25,"Địa điểm thu nhận căn cước, định danh điện tử. Nguồn ghi ""Trụ sở Công an xã Minh Hợp (cũ)""."
 17071-hcc-1,xa,40,Nghệ An,17071,Minh Hợp,hcc,,"xóm Xuân Lợi, xã Minh Hợp",,,0986112189,,,,,,,"xóm Xuân Lợi, xã Minh Hợp, Tỉnh Nghệ An",na-ttpvhcc-513-2025,2026-12-23,Văn bản ghi đặt tại Trụ sở xã Văn Lợi (cũ)
+17071-ubnd-1,xa,40,Nghệ An,17071,Minh Hợp,ubnd,,Xóm Xuân Lợi Xã Minh Hợp,,,,,,,,,,"Xóm Xuân Lợi Xã Minh Hợp, Tỉnh Nghệ An",na-danhba-xa-2026,2026-12-27,
 17077-hcc-1,xa,40,Nghệ An,17077,Mường Ham,hcc,,"bản Nhọi, xã Mường Ham",,,0989689606,,,,,,,"bản Nhọi, xã Mường Ham, Tỉnh Nghệ An",na-ttpvhcc-513-2025,2026-12-23,Văn bản ghi đặt tại Trụ sở UBND Xã Châu Cường (cũ)
+17077-ubnd-1,xa,40,Nghệ An,17077,Mường Ham,ubnd,,(Bản Nhọi,,,,,,,,,,"(Bản Nhọi, Tỉnh Nghệ An",na-danhba-xa-2026,2026-12-27,
 17089-hcc-1,xa,40,Nghệ An,17089,Mường Chọng,hcc,,"xóm Pục Nháo, xã Mường Chọng",,,02383883983,,,,,,,"xóm Pục Nháo, xã Mường Chọng, Tỉnh Nghệ An",na-ttpvhcc-513-2025,2026-12-23,Văn bản ghi đặt tại Trụ sở UBND Xã Bắc Sơn (cũ)
+17089-ubnd-1,xa,40,Nghệ An,17089,Mường Chọng,ubnd,,"Bản Côn Xáo, Bản Pục Nháo, xã Mường Chọng",,,,,,,,,,"Bản Côn Xáo, Bản Pục Nháo, xã Mường Chọng, Tỉnh Nghệ An",na-danhba-xa-2026,2026-12-27,
 17110-cong_an-1,xa,40,Nghệ An,17110,Hoàng Mai,cong_an,,"Khối Thịnh Mỹ, phường Hoàng Mai",,,,,,,,,,"Khối Thịnh Mỹ, phường Hoàng Mai, Tỉnh Nghệ An",na-ca-cancuoc-2025,2026-12-25,"Địa điểm thu nhận căn cước, định danh điện tử. Nguồn ghi ""Trụ sở Công an xã Quỳnh Thiện (cũ)""."
 17110-hcc-1,xa,40,Nghệ An,17110,Hoàng Mai,hcc,,"Thôn 14, phường Hoàng Mai",,,02383.666.456,,,,,,,"Thôn 14, phường Hoàng Mai, Tỉnh Nghệ An",na-ttpvhcc-513-2025,2026-12-23,Văn bản ghi đặt tại UBND xã Quỳnh Vinh (cũ); Văn bản ghi thêm 2 điểm tiếp nhận khác
 17110-ubnd-1,xa,40,Nghệ An,17110,Hoàng Mai,ubnd,,"Khối 14, Phường Hoàng Mai",,,02383.666.456,,https://hoangmai.nghean.gov.vn,,,,,"Khối 14, Phường Hoàng Mai, Tỉnh Nghệ An",trang-xa-40-2026,2026-12-23,
 17125-cong_an-1,xa,40,Nghệ An,17125,Quỳnh Mai,cong_an,,"Thôn Liên Hải, phường Quỳnh Mai",,,,,,,,,,"Thôn Liên Hải, phường Quỳnh Mai, Tỉnh Nghệ An",na-ca-cancuoc-2025,2026-12-25,"Địa điểm thu nhận căn cước, định danh điện tử. Nguồn ghi ""Trụ sở Công an xã Quỳnh Liên (cũ)""."
 17125-hcc-1,xa,40,Nghệ An,17125,Quỳnh Mai,hcc,,"tổ Dân phố Toàn Thắng, phường Quỳnh Mai",,,0982828679,,,,,,,"tổ Dân phố Toàn Thắng, phường Quỳnh Mai, Tỉnh Nghệ An",na-ttpvhcc-513-2025,2026-12-23,Văn bản ghi đặt tại UBND Phường Mai Hùng (cũ); Văn bản ghi thêm 3 điểm tiếp nhận khác
+17125-ubnd-1,xa,40,Nghệ An,17125,Quỳnh Mai,ubnd,,"Tổ dân phố Toàn Thắng, phường Quỳnh Mai",,,,,,,,,,"Tổ dân phố Toàn Thắng, phường Quỳnh Mai, Tỉnh Nghệ An",na-danhba-xa-2026,2026-12-27,
 17128-cong_an-1,xa,40,Nghệ An,17128,Tân Mai,cong_an,,"Đường Trần Anh Tông, khối Sỹ Tân, phường Tân Mai",,,,,,,,,,"Đường Trần Anh Tông, khối Sỹ Tân, phường Tân Mai, Tỉnh Nghệ An",na-ca-cancuoc-2025,2026-12-25,"Địa điểm thu nhận căn cước, định danh điện tử."
 17128-hcc-1,xa,40,Nghệ An,17128,Tân Mai,hcc,,"đường Lê Hồng Phong, khối Sỹ Tân, phường Tân Mai",,,0917155828,,,,,,,"đường Lê Hồng Phong, khối Sỹ Tân, phường Tân Mai, Tỉnh Nghệ An",na-ttpvhcc-513-2025,2026-12-23,Văn bản ghi đặt tại Trụ sở UBND thị xã Hoàng Mai (cũ)
+17128-ubnd-1,xa,40,Nghệ An,17128,Tân Mai,ubnd,,"Khối Sỹ Tân, phường Tân Mai",,,,,,,,,,"Khối Sỹ Tân, phường Tân Mai, Tỉnh Nghệ An",na-danhba-xa-2026,2026-12-27,
 17143-cong_an-1,xa,40,Nghệ An,17143,Quỳnh Văn,cong_an,,"Thôn 5, xã Quỳnh Văn",,,,,,,,,,"Thôn 5, xã Quỳnh Văn, Tỉnh Nghệ An",na-ca-cancuoc-2025,2026-12-25,"Địa điểm thu nhận căn cước, định danh điện tử. Nguồn ghi ""Trụ sở UBND xã Quỳnh Tân (cũ)""."
 17143-hcc-1,xa,40,Nghệ An,17143,Quỳnh Văn,hcc,,"thôn 8, xã Quỳnh Văn",,,0962975486,,,,,,,"thôn 8, xã Quỳnh Văn, Tỉnh Nghệ An",na-ttpvhcc-513-2025,2026-12-23,Văn bản ghi đặt tại Trụ sở UBND xã Quỳnh Văn (cũ)
 17143-ubnd-1,xa,40,Nghệ An,17143,Quỳnh Văn,ubnd,,"Xóm 8, xã Quỳnh Văn",,,,quynhvan@nghean.gov.vn,https://quynhvan.nghean.gov.vn,,,,,"Xóm 8, xã Quỳnh Văn, Tỉnh Nghệ An",trang-xa-40-2026,2026-12-23,
 17149-hcc-1,xa,40,Nghệ An,17149,Quỳnh Tam,hcc,,"Xóm 3, xã Quỳnh Tam",,,0988818542,,,,,,,"Xóm 3, xã Quỳnh Tam, Tỉnh Nghệ An",na-ttpvhcc-513-2025,2026-12-23,
 17149-ubnd-1,xa,40,Nghệ An,17149,Quỳnh Tam,ubnd,,"Thôn 7, xã Quỳnh Tam",,,,quynhtam@nghean.gov.vn,https://quynhtam.nghean.gov.vn,,,,,"Thôn 7, xã Quỳnh Tam, Tỉnh Nghệ An",trang-xa-40-2026,2026-12-23,
 17170-hcc-1,xa,40,Nghệ An,17170,Quỳnh Sơn,hcc,,"Xóm 3, Quỳnh Lâm (cũ), xã Quỳnh Sơn",,,0975189738,,,,,,,"Xóm 3, Quỳnh Lâm (cũ), xã Quỳnh Sơn, Tỉnh Nghệ An",na-ttpvhcc-513-2025,2026-12-23,
+17170-ubnd-1,xa,40,Nghệ An,17170,Quỳnh Sơn,ubnd,,X ã Quỳnh Sơn,,,,,,,,,,"X ã Quỳnh Sơn, Tỉnh Nghệ An",na-danhba-xa-2026,2026-12-27,
 17176-hcc-1,xa,40,Nghệ An,17176,Quỳnh Anh,hcc,,"(Xóm 2, xã Minh Lương cũ), xã Quỳnh Anh",,,0984897877,,,,,,,"(Xóm 2, xã Minh Lương cũ), xã Quỳnh Anh, Tỉnh Nghệ An",na-ttpvhcc-513-2025,2026-12-23,
+17176-ubnd-1,xa,40,Nghệ An,17176,Quỳnh Anh,ubnd,,"Thôn Tân Hợp, xã Quỳnh Anh",,,,,,,,,,"Thôn Tân Hợp, xã Quỳnh Anh, Tỉnh Nghệ An",na-danhba-xa-2026,2026-12-27,
 17179-cong_an-1,xa,40,Nghệ An,17179,Quỳnh Lưu,cong_an,,"Khối 11, xã Quỳnh Lưu",,,,,,,,,,"Khối 11, xã Quỳnh Lưu, Tỉnh Nghệ An",na-ca-cancuoc-2025,2026-12-25,"Địa điểm thu nhận căn cước, định danh điện tử."
 17179-hcc-1,xa,40,Nghệ An,17179,Quỳnh Lưu,hcc,,"Khối 3, xã Quỳnh Lưu",,,0973681822,,,,,,,"Khối 3, xã Quỳnh Lưu, Tỉnh Nghệ An",na-ttpvhcc-513-2025,2026-12-23,Văn bản ghi thêm thị trấn Cầu Giát (cũ) trong địa chỉ
 17179-ubnd-1,xa,40,Nghệ An,17179,Quỳnh Lưu,ubnd,,"Thôn 2 Quỳnh Hồng, xã Quỳnh Lưu",,,,,https://quynhluu.nghean.gov.vn,,,,,"Thôn 2 Quỳnh Hồng, xã Quỳnh Lưu, Tỉnh Nghệ An",trang-xa-40-2026,2026-12-23,
@@ -3088,26 +3117,38 @@ office_id,level,province_code,province_name,unit_code,unit_name,office_type,name
 17224-hcc-1,xa,40,Nghệ An,17224,Quỳnh Thắng,hcc,,"Xóm 5, xã Quỳnh Thắng",,,0914434788,,,,,,,"Xóm 5, xã Quỳnh Thắng, Tỉnh Nghệ An",na-ttpvhcc-513-2025,2026-12-23,
 17224-ubnd-1,xa,40,Nghệ An,17224,Quỳnh Thắng,ubnd,,"thôn Quyết Thắng, xã Quỳnh Thắng",,,,,https://quynhthang.nghean.gov.vn,,,,,"thôn Quyết Thắng, xã Quỳnh Thắng, Tỉnh Nghệ An",trang-xa-40-2026,2026-12-23,
 17230-hcc-1,xa,40,Nghệ An,17230,Bình Chuẩn,hcc,,"bản Tông, xã Bình Chuẩn",,,0972304707,,,,,,,"bản Tông, xã Bình Chuẩn, Tỉnh Nghệ An",na-ttpvhcc-513-2025,2026-12-23,Văn bản ghi đặt tại Trụ sở UBND xã Bình Chuẩn (cũ)
+17230-ubnd-1,xa,40,Nghệ An,17230,Bình Chuẩn,ubnd,,"Bản Tông, xã Bình Chuẩn",,,,,,,,,,"Bản Tông, xã Bình Chuẩn, Tỉnh Nghệ An",na-danhba-xa-2026,2026-12-27,
 17239-hcc-1,xa,40,Nghệ An,17239,Mậu Thạch,hcc,,"Bản Đồng Tâm, xã Mậu Thạch",,,0915797289,,,,,,,"Bản Đồng Tâm, xã Mậu Thạch, Tỉnh Nghệ An",na-ttpvhcc-513-2025,2026-12-23,Văn bản ghi đặt tại Trụ sở UBND xã Thạch Ngàn (cũ)
+17239-ubnd-1,xa,40,Nghệ An,17239,Mậu Thạch,ubnd,,"Bản Đồng Tâm, xã Mậu Thạch",,,,,,,,,,"Bản Đồng Tâm, xã Mậu Thạch, Tỉnh Nghệ An",na-danhba-xa-2026,2026-12-27,
 17242-hcc-1,xa,40,Nghệ An,17242,Cam Phục,hcc,,"Bản Phục, xã Cam Phục",,,0854880388,,,,,,,"Bản Phục, xã Cam Phục, Tỉnh Nghệ An",na-ttpvhcc-513-2025,2026-12-23,Văn bản ghi đặt tại Trụ sở UBND xã Đôn Phục (cũ)
-17242-ubnd-1,xa,40,Nghệ An,17242,Cam Phục,ubnd,,"Bản Phục, xã Cam Phục",,,,,https://camphuc.nghean.gov.vn/danh-ba-dien-thoai,,,,,"Bản Phục, xã Cam Phục, Tỉnh Nghệ An",trang-xa-40-2026,2026-12-26,"Trang danh bạ ghi địa chỉ chung của Đảng ủy, HĐND, UBND xã"
+17242-ubnd-1,xa,40,Nghệ An,17242,Cam Phục,ubnd,,"Bản Phục, xã Cam Phục",,,,,https://camphuc.nghean.gov.vn/danh-ba-dien-thoai,,,,,"Bản Phục, xã Cam Phục, Tỉnh Nghệ An",na-danhba-xa-2026;trang-xa-40-2026,2026-12-27,"Trang danh bạ ghi địa chỉ chung của Đảng ủy, HĐND, UBND xã"
 17248-hcc-1,xa,40,Nghệ An,17248,Châu Khê,hcc,,"thôn Khe Choang, xã châu khê",,,0943862726,,,,,,,"thôn Khe Choang, xã châu khê, Tỉnh Nghệ An",na-ttpvhcc-513-2025,2026-12-23,Văn bản ghi đặt tại Trụ sở UBND xã Châu Khê
+17248-ubnd-1,xa,40,Nghệ An,17248,Châu Khê,ubnd,,"Thôn Khe Choăng, xã Châu Khê",,,,,,,,,,"Thôn Khe Choăng, xã Châu Khê, Tỉnh Nghệ An",na-danhba-xa-2026,2026-12-27,
 17254-hcc-1,xa,40,Nghệ An,17254,Con Cuông,hcc,,"Khối 2, xã Con Cuông",,,0869884688,,,,,,,"Khối 2, xã Con Cuông, Tỉnh Nghệ An",na-ttpvhcc-513-2025,2026-12-23,Văn bản ghi đặt tại Trụ sở UBND huyện Con Cuông (cũ)
+17254-ubnd-1,xa,40,Nghệ An,17254,Con Cuông,ubnd,,"Khối 2, xã Con Cuông",,,,,,,,,,"Khối 2, xã Con Cuông, Tỉnh Nghệ An",na-danhba-xa-2026,2026-12-27,
 17263-hcc-1,xa,40,Nghệ An,17263,Môn Sơn,hcc,,"bản Thái Sơn 1, xã Môn Sơn",,,0985727366,,,,,,,"bản Thái Sơn 1, xã Môn Sơn, Tỉnh Nghệ An",na-ttpvhcc-513-2025,2026-12-23,Văn bản ghi đặt tại Trụ sở UBND xã Môn Sơn (cũ)
+17263-ubnd-1,xa,40,Nghệ An,17263,Môn Sơn,ubnd,,"Bản Thái Sơn 1, xã Môn Sơn",,,,,,,,,,"Bản Thái Sơn 1, xã Môn Sơn, Tỉnh Nghệ An",na-danhba-xa-2026,2026-12-27,
 17266-cong_an-1,xa,40,Nghệ An,17266,Tân Kỳ,cong_an,,"Khối 3, xã Tân Kỳ",,,,,,,,,,"Khối 3, xã Tân Kỳ, Tỉnh Nghệ An",na-ca-cancuoc-2025,2026-12-25,"Địa điểm thu nhận căn cước, định danh điện tử."
 17266-hcc-1,xa,40,Nghệ An,17266,Tân Kỳ,hcc,,"Số 02, đường Lý Nhật Quang, xã Tân Kỳ",,,0945736567,,,,,,,"Số 02, đường Lý Nhật Quang, xã Tân Kỳ, Tỉnh Nghệ An",na-ttpvhcc-513-2025,2026-12-23,
+17266-ubnd-1,xa,40,Nghệ An,17266,Tân Kỳ,ubnd,,"Số 02, đường Lý Nhật Quang, Khối 5, xã Tân kỳ",,,,,,,,,,"Số 02, đường Lý Nhật Quang, Khối 5, xã Tân kỳ, Tỉnh Nghệ An",na-danhba-xa-2026,2026-12-27,
 17272-hcc-1,xa,40,Nghệ An,17272,Tân Phú,hcc,,"xóm Tân Thái, xã Tân Phú",,,0978662099,,,,,,,"xóm Tân Thái, xã Tân Phú, Tỉnh Nghệ An",na-ttpvhcc-513-2025,2026-12-23,
 17272-ubnd-1,xa,40,Nghệ An,17272,Tân Phú,ubnd,,"Xóm Tân Thái, xã Tân Phú",,,,tanphu@nghean.gov.vn,https://tanphu.nghean.gov.vn,,,,,"Xóm Tân Thái, xã Tân Phú, Tỉnh Nghệ An",trang-xa-40-2026,2026-12-23,
 17284-hcc-1,xa,40,Nghệ An,17284,Nghĩa Đồng,hcc,,"xóm 06, xã Nghĩa Đồng",,,0986230237,,,,,,,"xóm 06, xã Nghĩa Đồng, Tỉnh Nghệ An",na-ttpvhcc-513-2025,2026-12-23,
+17284-ubnd-1,xa,40,Nghệ An,17284,Nghĩa Đồng,ubnd,,xóm 6 xã Nghĩa Đồng tỉnh Nghệ An,,,,,,,,,,xóm 6 xã Nghĩa Đồng tỉnh Nghệ An,na-danhba-xa-2026,2026-12-27,
 17287-hcc-1,xa,40,Nghệ An,17287,Tiên Đồng,hcc,,,,,0941189777,,,,,,,,na-ttpvhcc-513-2025,2026-12-23,"Văn bản ghi địa chỉ ở xã Đồng Văn, không có trong danh mục xã hiện hành Nguồn ghi địa chỉ theo tên đơn vị cũ (Xóm Tiến Đồng, xã Đồng Văn); chưa nạp."
-17287-ubnd-1,xa,40,Nghệ An,17287,Tiên Đồng,ubnd,,"Xóm Tân Diên, xã Tiên Đồng",,,,tiendong@nghean.gov.vn,https://tiendong.nghean.gov.vn/danh-ba-dien-thoai,,,,,"Xóm Tân Diên, xã Tiên Đồng, Tỉnh Nghệ An",trang-xa-40-2026,2026-12-26,Trang danh bạ ghi địa chỉ mục HĐND - UBND xã
+17287-ubnd-1,xa,40,Nghệ An,17287,Tiên Đồng,ubnd,,"Xóm Tân Diên, xã Tiên Đồng",,,,tiendong@nghean.gov.vn,https://tiendong.nghean.gov.vn/danh-ba-dien-thoai,,,,,"Xóm Tân Diên, xã Tiên Đồng, Tỉnh Nghệ An",na-danhba-xa-2026;trang-xa-40-2026,2026-12-27,Trang danh bạ ghi địa chỉ mục HĐND - UBND xã
 17305-hcc-1,xa,40,Nghệ An,17305,Tân An,hcc,,"xóm Thị Tứ, xã Tân An",,,0919525037,,,,,,,"xóm Thị Tứ, xã Tân An, Tỉnh Nghệ An",na-ttpvhcc-513-2025,2026-12-23,
+17305-ubnd-1,xa,40,Nghệ An,17305,Tân An,ubnd,,"Xóm Thị Tứ, xã Tân An",,,,,,,,,,"Xóm Thị Tứ, xã Tân An, Tỉnh Nghệ An",na-danhba-xa-2026,2026-12-27,
+17326-ubnd-1,xa,40,Nghệ An,17326,Nghĩa Hành,ubnd,,"Xóm Hưng Hòa, Xã Nghĩa Hành",,,,,,,,,,"Xóm Hưng Hòa, Xã Nghĩa Hành, Tỉnh Nghệ An",na-danhba-xa-2026,2026-12-27,
 17329-cong_an-1,xa,40,Nghệ An,17329,Anh Sơn,cong_an,,"Tổ dân số 3, xã Anh Sơn",,,,,,,,,,"Tổ dân số 3, xã Anh Sơn, Tỉnh Nghệ An",na-ca-cancuoc-2025,2026-12-25,"Địa điểm thu nhận căn cước, định danh điện tử."
 17329-hcc-1,xa,40,Nghệ An,17329,Anh Sơn,hcc,,Tổ dân phố 3 xã Anh Sơn,,,0852487892,,,,,,,"Tổ dân phố 3 xã Anh Sơn, Tỉnh Nghệ An",na-ttpvhcc-513-2025,2026-12-23,"Văn bản ghi thêm: Tổ dân phố 3 thị trấn Kim Nhan (cũ), huyện Anh Sơn"
-17329-ubnd-1,xa,40,Nghệ An,17329,Anh Sơn,ubnd,,"Thôn Kim Nhan 3, xã Anh Sơn",,,,anhson@nghean.gov.vn,https://anhson.nghean.gov.vn,,,,,"Thôn Kim Nhan 3, xã Anh Sơn, Tỉnh Nghệ An",trang-xa-40-2026,2026-12-23,
+17329-ubnd-1,xa,40,Nghệ An,17329,Anh Sơn,ubnd,,"Thôn Kim Nhan 3, xã Anh Sơn",,,,anhson@nghean.gov.vn,https://anhson.nghean.gov.vn,,,,,"Thôn Kim Nhan 3, xã Anh Sơn, Tỉnh Nghệ An",na-danhba-xa-2026;trang-xa-40-2026,2026-12-27,
 17335-hcc-1,xa,40,Nghệ An,17335,Thành Bình Thọ,hcc,,"thôn Cầu Đất, xã Thành Bình Thọ",,,0914210228,,,,,,,"thôn Cầu Đất, xã Thành Bình Thọ, Tỉnh Nghệ An",na-ttpvhcc-513-2025,2026-12-23,Văn bản ghi đặt tại Trụ sở UBND xã Thành Sơn (cũ)
 17344-hcc-1,xa,40,Nghệ An,17344,Nhân Hòa,hcc,,"thôn Đỉnh Hùng, xã nhân Hoà",,,0917550581,,,,,,,"thôn Đỉnh Hùng, xã nhân Hoà, Tỉnh Nghệ An",na-ttpvhcc-513-2025,2026-12-23,Văn bản ghi đặt tại Trụ sở UBND xã Tam Đỉnh (cũ)
+17344-ubnd-1,xa,40,Nghệ An,17344,Nhân Hòa,ubnd,,"Thôn Đỉnh Hùng, xã Nhân Hoà",,,,,,,,,,"Thôn Đỉnh Hùng, xã Nhân Hoà, Tỉnh Nghệ An",na-danhba-xa-2026,2026-12-27,
+17357-ubnd-1,xa,40,Nghệ An,17357,Vĩnh Tường,ubnd,,"Thôn Hoa Sơn 6, xã Vĩnh Tường",,,,,,,,,,"Thôn Hoa Sơn 6, xã Vĩnh Tường, Tỉnh Nghệ An",na-danhba-xa-2026,2026-12-27,
 17365-hcc-1,xa,40,Nghệ An,17365,Anh Sơn Đông,hcc,,"thôn 6, xã anh Sơn Đông",,,0987439090,,,,,,,"thôn 6, xã anh Sơn Đông, Tỉnh Nghệ An",na-ttpvhcc-513-2025,2026-12-23,Văn bản ghi đặt tại Trụ sở UBND xã Lạng Sơn (cũ)
+17365-ubnd-1,xa,40,Nghệ An,17365,Anh Sơn Đông,ubnd,,Thôn 10 - xã Anh Sơn Đông,,,,,,,,,,"Thôn 10 - xã Anh Sơn Đông, Tỉnh Nghệ An",na-danhba-xa-2026,2026-12-27,
 17380-hcc-1,xa,40,Nghệ An,17380,Yên Xuân,hcc,,"Thôn 4, xã Yên Xuân",,,0888984569,,,,,,,"Thôn 4, xã Yên Xuân, Tỉnh Nghệ An",na-ttpvhcc-513-2025,2026-12-23,Văn bản ghi đặt tại Trụ sở UBND xã Khai Sơn (cũ)
 17380-ubnd-1,xa,40,Nghệ An,17380,Yên Xuân,ubnd,,"Thôn Mỹ Xuân, xã Yên Xuân",,,,yenxuan@nghean.gov.vn,https://yenxuan.nghean.gov.vn,,,,,"Thôn Mỹ Xuân, xã Yên Xuân, Tỉnh Nghệ An",trang-xa-40-2026,2026-12-23,
 17395-hcc-1,xa,40,Nghệ An,17395,Hùng Châu,hcc,,"xóm Đại Đồng, xã Hùng Châu",,,0915121722,,,,,,,"xóm Đại Đồng, xã Hùng Châu, Tỉnh Nghệ An",na-ttpvhcc-513-2025,2026-12-23,Văn bản ghi đặt tại Trụ sở UBND Diễn Đoài (cũ)
@@ -3118,39 +3159,51 @@ office_id,level,province_code,province_name,unit_code,unit_name,office_type,name
 17464-hcc-1,xa,40,Nghệ An,17464,Diễn Châu,hcc,,"khối 3, xã Diễn Châu",,,0346978868,,,,,,,"khối 3, xã Diễn Châu, Tỉnh Nghệ An",na-ttpvhcc-513-2025,2026-12-23,Văn bản ghi đặt tại Trụ sở Trụ sở Khối cơ quan huyện uỷ Diễn Châu (cũ)
 17476-hcc-1,xa,40,Nghệ An,17476,Minh Châu,hcc,,xóm 5 Minh Châu,,,096 4600767,,,,,,,"xóm 5 Minh Châu, Tỉnh Nghệ An",na-ttpvhcc-513-2025,2026-12-23,"Văn bản ghi đặt tại trụ sở UBND xã Diễn Cát (cũ), UBND xã Minh Châu (cũ)"
 17479-hcc-1,xa,40,Nghệ An,17479,An Châu,hcc,,"xóm Tân Phúc, xã An Châu",,,0986470919,,,,,,,"xóm Tân Phúc, xã An Châu, Tỉnh Nghệ An",na-ttpvhcc-513-2025,2026-12-23,Văn bản ghi đặt tại Trụ sở UBND xã Diễn Thịnh (cũ)
+17479-ubnd-1,xa,40,Nghệ An,17479,An Châu,ubnd,,"xóm Tân Phúc, xã An Châu",,,,,,,,,,"xóm Tân Phúc, xã An Châu, Tỉnh Nghệ An",na-danhba-xa-2026,2026-12-27,
 17488-hcc-1,xa,40,Nghệ An,17488,Tân Châu,hcc,,"xóm 2, xã Tân Châu",,,0941183866,,,,,,,"xóm 2, xã Tân Châu, Tỉnh Nghệ An",na-ttpvhcc-513-2025,2026-12-23,Văn bản ghi đặt tại Trụ sở UBND xã Diễn Thọ (cũ)
 17488-ubnd-1,xa,40,Nghệ An,17488,Tân Châu,ubnd,,"xóm Tùng Lâm, xã Tân Châu",,,,tanchau@nghean.gov.vn,https://tanchau.nghean.gov.vn,,,,,"xóm Tùng Lâm, xã Tân Châu, Tỉnh Nghệ An",trang-xa-40-2026,2026-12-23,
 17506-cong_an-1,xa,40,Nghệ An,17506,Yên Thành,cong_an,,"Khối 3, xã Yên Thành",,,,,,,,,,"Khối 3, xã Yên Thành, Tỉnh Nghệ An",na-ca-cancuoc-2025,2026-12-25,"Địa điểm thu nhận căn cước, định danh điện tử."
 17506-hcc-1,xa,40,Nghệ An,17506,Yên Thành,hcc,,"Khối 1, xã Yên Thành",,,0915832489,,,,,,,"Khối 1, xã Yên Thành, Tỉnh Nghệ An",na-ttpvhcc-513-2025,2026-12-23,
+17506-ubnd-1,xa,40,Nghệ An,17506,Yên Thành,ubnd,,"Xóm Phúc Trung, xã Yên Thành",,,,,,,,,,"Xóm Phúc Trung, xã Yên Thành, Tỉnh Nghệ An",na-danhba-xa-2026,2026-12-27,
 17515-hcc-1,xa,40,Nghệ An,17515,Bình Minh,hcc,,"Xóm Thị Tứ, xã Bình Minh",,,0984351109,,,,,,,"Xóm Thị Tứ, xã Bình Minh, Tỉnh Nghệ An",na-ttpvhcc-513-2025,2026-12-23,
 17521-cong_an-1,xa,40,Nghệ An,17521,Quang Đồng,cong_an,,"Xóm Nhân Sơn, xã Quang Đồng",,,,,,,,,,"Xóm Nhân Sơn, xã Quang Đồng, Tỉnh Nghệ An",na-ca-cancuoc-2025,2026-12-25,"Địa điểm thu nhận căn cước, định danh điện tử. Nguồn ghi ""Trụ sở UBND xã Quang Thành (cũ)""."
 17521-hcc-1,xa,40,Nghệ An,17521,Quang Đồng,hcc,,xóm Đồng Bản xã Quang Đồng,,,0365477838,,,,,,,"xóm Đồng Bản xã Quang Đồng, Tỉnh Nghệ An",na-ttpvhcc-513-2025,2026-12-23,
 17524-cong_an-1,xa,40,Nghệ An,17524,Giai Lạc,cong_an,,"Xóm Làng Danh, xã Giai Lạc",,,,,,,,,,"Xóm Làng Danh, xã Giai Lạc, Tỉnh Nghệ An",na-ca-cancuoc-2025,2026-12-25,"Địa điểm thu nhận căn cước, định danh điện tử. Nguồn ghi ""Trụ sơ UBND xã Lăng Thành (cũ)""."
 17524-hcc-1,xa,40,Nghệ An,17524,Giai Lạc,hcc,,"Xóm Chợ Mõ, xã Giai Lạc",,,0983968368,,,,,,,"Xóm Chợ Mõ, xã Giai Lạc, Tỉnh Nghệ An",na-ttpvhcc-513-2025,2026-12-23,
+17524-ubnd-1,xa,40,Nghệ An,17524,Giai Lạc,ubnd,,"Xóm Chợ Mọ, Xã Giai Lạc, Nghệ An Số",,,,,,,,,,"Xóm Chợ Mọ, Xã Giai Lạc, Nghệ An Số, Tỉnh Nghệ An",na-danhba-xa-2026,2026-12-27,
 17530-cong_an-1,xa,40,Nghệ An,17530,Đông Thành,cong_an,,"Xóm Kim Chi, xã Đông Thành",,,,,,,,,,"Xóm Kim Chi, xã Đông Thành, Tỉnh Nghệ An",na-ca-cancuoc-2025,2026-12-25,"Địa điểm thu nhận căn cước, định danh điện tử. Nguồn ghi ""Trụ sơ UBND xã Đô Thành (cũ)""."
 17530-hcc-1,xa,40,Nghệ An,17530,Đông Thành,hcc,,"Xóm 9 (Tâm Hợp), xã Đông Thành",,,0976339102,,,,,,,"Xóm 9 (Tâm Hợp), xã Đông Thành, Tỉnh Nghệ An",na-ttpvhcc-513-2025,2026-12-23,
 17530-ubnd-1,xa,40,Nghệ An,17530,Đông Thành,ubnd,,"Xóm Tâm Hợp, Xã Đông Thành",,,,dongthanh@nghean.gov.vn,https://dongthanh.nghean.gov.vn,,,,,"Xóm Tâm Hợp, Xã Đông Thành, Tỉnh Nghệ An",trang-xa-40-2026,2026-12-23,
 17560-hcc-1,xa,40,Nghệ An,17560,Vân Du,hcc,,"Xóm Tam Thịnh, xã Vân Du",,,0987987284,,,,,,,"Xóm Tam Thịnh, xã Vân Du, Tỉnh Nghệ An",na-ttpvhcc-513-2025,2026-12-23,
 17560-ubnd-1,xa,40,Nghệ An,17560,Vân Du,ubnd,,"xóm Yên Thịnh, xã Vân Du",,,,vandu@nghean.gov.vn,https://vandu.nghean.gov.vn,,,,,"xóm Yên Thịnh, xã Vân Du, Tỉnh Nghệ An",trang-xa-40-2026,2026-12-23,
 17569-hcc-1,xa,40,Nghệ An,17569,Quan Thành,hcc,,"Xóm 3, xã Quan Thành",,,0985601677,,,,,,,"Xóm 3, xã Quan Thành, Tỉnh Nghệ An",na-ttpvhcc-513-2025,2026-12-23,
+17569-ubnd-1,xa,40,Nghệ An,17569,Quan Thành,ubnd,,Xóm 3 - xã Quan Thành - tỉnh Nghệ An,,,,,,,,,,Xóm 3 - xã Quan Thành - tỉnh Nghệ An,na-danhba-xa-2026,2026-12-27,
 17605-cong_an-1,xa,40,Nghệ An,17605,Hợp Minh,cong_an,,"Xóm 4, xã Hợp Minh",,,,,,,,,,"Xóm 4, xã Hợp Minh, Tỉnh Nghệ An",na-ca-cancuoc-2025,2026-12-25,"Địa điểm thu nhận căn cước, định danh điện tử. Nguồn ghi ""Trụ sở UBND xã Viên Thành (cũ)""."
+17605-ubnd-1,xa,40,Nghệ An,17605,Hợp Minh,ubnd,,"Xóm Giáp Ngói, xã Hợp Minh",,,,,,,,,,"Xóm Giáp Ngói, xã Hợp Minh, Tỉnh Nghệ An",na-danhba-xa-2026,2026-12-27,
 17611-cong_an-1,xa,40,Nghệ An,17611,Vân Tụ,cong_an,,"Xóm Đông Phú, xã Vân Tụ",,,,,,,,,,"Xóm Đông Phú, xã Vân Tụ, Tỉnh Nghệ An",na-ca-cancuoc-2025,2026-12-25,"Địa điểm thu nhận căn cước, định danh điện tử. Nguồn ghi ""Trụ sơ UBND xã Khánh Thành (cũ)""."
 17611-hcc-1,xa,40,Nghệ An,17611,Vân Tụ,hcc,,"Xóm 2, xã Vân Tụ",,,0976964696,,,,,,,"Xóm 2, xã Vân Tụ, Tỉnh Nghệ An",na-ttpvhcc-513-2025,2026-12-23,
 17623-ubnd-1,xa,40,Nghệ An,17623,Bạch Ngọc,ubnd,,"Xóm Lam Sơn 2, xã Bạch Ngọc",,,,,https://bachngoc.nghean.gov.vn,,,,,"Xóm Lam Sơn 2, xã Bạch Ngọc, Tỉnh Nghệ An",trang-xa-40-2026,2026-12-23,
 17641-cong_an-1,xa,40,Nghệ An,17641,Lương Sơn,cong_an,,"Xóm 4, xã Lương Sơn",,,,,,,,,,"Xóm 4, xã Lương Sơn, Tỉnh Nghệ An",na-ca-cancuoc-2025,2026-12-25,"Địa điểm thu nhận căn cước, định danh điện tử. Nguồn ghi ""Trụ sở Công an xã Tràng Sơn (cũ)""."
 17641-hcc-1,xa,40,Nghệ An,17641,Lương Sơn,hcc,,"xóm 4, xã Lương Sơn",,,0989456670,,,,,,,"xóm 4, xã Lương Sơn, Tỉnh Nghệ An",na-ttpvhcc-513-2025,2026-12-23,Văn bản ghi đặt tại Trụ sở UBND xã Tràng Sơn (cũ)
+17641-ubnd-1,xa,40,Nghệ An,17641,Lương Sơn,ubnd,,Xóm Tràng Sơn 4 xã Lương Sơn,,,,,,,,,,"Xóm Tràng Sơn 4 xã Lương Sơn, Tỉnh Nghệ An",na-danhba-xa-2026,2026-12-27,
 17662-cong_an-1,xa,40,Nghệ An,17662,Đô Lương,cong_an,,"Khối 3, xã Đô Lương",,,,,,,,,,"Khối 3, xã Đô Lương, Tỉnh Nghệ An",na-ca-cancuoc-2025,2026-12-25,"Địa điểm thu nhận căn cước, định danh điện tử."
 17662-hcc-1,xa,40,Nghệ An,17662,Đô Lương,hcc,,"xóm Minh Hòa, xã Đô Lương",,,0384582825,,,,,,,"xóm Minh Hòa, xã Đô Lương, Tỉnh Nghệ An",na-ttpvhcc-513-2025,2026-12-23,Văn bản ghi đặt tại Trụ sở cơ quan Chính quyền huyện Đô Lương (cũ)
 17662-ubnd-1,xa,40,Nghệ An,17662,Đô Lương,ubnd,,"Xóm Yên Sơn 1, Xã Đô Lương",,,,,https://doluong.nghean.gov.vn,,,,,"Xóm Yên Sơn 1, Xã Đô Lương, Tỉnh Nghệ An",trang-xa-40-2026,2026-12-23,
 17677-cong_an-1,xa,40,Nghệ An,17677,Văn Hiến,cong_an,,"Xóm 5, xã Văn Hiến",,,,,,,,,,"Xóm 5, xã Văn Hiến, Tỉnh Nghệ An",na-ca-cancuoc-2025,2026-12-25,"Địa điểm thu nhận căn cước, định danh điện tử. Nguồn ghi ""Trụ sở UBND xã Quang Sơn (cũ)""."
 17689-ubnd-1,xa,40,Nghệ An,17689,Thuần Trung,ubnd,,xãThuần Trung,,,,thuantrung@nghean.gov.vn,https://thuantrung.nghean.gov.vn,,,,,"xãThuần Trung, Tỉnh Nghệ An",trang-xa-40-2026,2026-12-23,
+17707-ubnd-1,xa,40,Nghệ An,17707,Bạch Hà,ubnd,,"Xóm Trù Sơn 4, xã Bạch Hà",,,,,,,,,,"Xóm Trù Sơn 4, xã Bạch Hà, Tỉnh Nghệ An",na-danhba-xa-2026,2026-12-27,
 17713-cong_an-1,xa,40,Nghệ An,17713,Đại Đồng,cong_an,,"Khối 2A, xã Đại Đồng",,,,,,,,,,"Khối 2A, xã Đại Đồng, Tỉnh Nghệ An",na-ca-cancuoc-2025,2026-12-25,"Địa điểm thu nhận căn cước, định danh điện tử."
 17713-ubnd-1,xa,40,Nghệ An,17713,Đại Đồng,ubnd,,"Số 02, đường Nguyễn Sỹ Sách, Khối 1A, Xã Đại Đồng",,,,daidong@nghean.gov.vn,https://daidong.nghean.gov.vn,,,,,"Số 02, đường Nguyễn Sỹ Sách, Khối 1A, Xã Đại Đồng, Tỉnh Nghệ An",trang-xa-40-2026,2026-12-23,
+17722-ubnd-1,xa,40,Nghệ An,17722,Hạnh Lâm,ubnd,,"xóm 4, xã Hạnh Lâm",,,,,,,,,,"xóm 4, xã Hạnh Lâm, Tỉnh Nghệ An",na-danhba-xa-2026,2026-12-27,
 17728-hcc-1,xa,40,Nghệ An,17728,Cát Ngạn,hcc,,"Xóm Liên Chung, xã Cát Ngạn",,,0983643620,,,,,,,"Xóm Liên Chung, xã Cát Ngạn, Tỉnh Nghệ An",na-ttpvhcc-513-2025,2026-12-23,
+17728-ubnd-1,xa,40,Nghệ An,17728,Cát Ngạn,ubnd,,"Xóm Liên Chung, xã Cát Ngạn",,,,,,,,,,"Xóm Liên Chung, xã Cát Ngạn, Tỉnh Nghệ An",na-danhba-xa-2026,2026-12-27,
 17743-cong_an-1,xa,40,Nghệ An,17743,Tam Đồng,cong_an,,"Xóm Long Biên, xã Tam Đồng",,,,,,,,,,"Xóm Long Biên, xã Tam Đồng, Tỉnh Nghệ An",na-ca-cancuoc-2025,2026-12-25,"Địa điểm thu nhận căn cước, định danh điện tử. Nguồn ghi ""Trụ sở UBND xã Thanh Mỹ (cũ)""."
 17743-hcc-1,xa,40,Nghệ An,17743,Tam Đồng,hcc,,"xóm Liên Đức, xã Tam Đồng",,,02383989008,,,,,,,"xóm Liên Đức, xã Tam Đồng, Tỉnh Nghệ An",na-ttpvhcc-513-2025,2026-12-23,Văn bản ghi đặt tại Trụ sở UBND xã Thanh Liên
+17743-ubnd-1,xa,40,Nghệ An,17743,Tam Đồng,ubnd,,"xóm Liên Đức, xã Tam Đồng",,,,,,,,,,"xóm Liên Đức, xã Tam Đồng, Tỉnh Nghệ An",na-danhba-xa-2026,2026-12-27,
 17759-hcc-1,xa,40,Nghệ An,17759,Sơn Lâm,hcc,,"bản Mà, xã Sơn Lâm",,,02383989001,,,,,,,"bản Mà, xã Sơn Lâm, Tỉnh Nghệ An",na-ttpvhcc-513-2025,2026-12-23,Văn bản ghi đặt tại Trụ sở UBND xã Ngọc Lâm
+17759-ubnd-1,xa,40,Nghệ An,17759,Sơn Lâm,ubnd,,"Bản Mà, xã Sơn Lâm",,,,,,,,,,"Bản Mà, xã Sơn Lâm, Tỉnh Nghệ An",na-danhba-xa-2026,2026-12-27,
 17770-hcc-1,xa,40,Nghệ An,17770,Hoa Quân,hcc,,"Thôn Trung Thịnh, xã Hoa Quân",,,0334452459,,,,,,,"Thôn Trung Thịnh, xã Hoa Quân, Tỉnh Nghệ An",na-ttpvhcc-513-2025,2026-12-23,
+17770-ubnd-1,xa,40,Nghệ An,17770,Hoa Quân,ubnd,,"Thôn Trung Thịnh, xã Hoa Quân",,,,,,,,,,"Thôn Trung Thịnh, xã Hoa Quân, Tỉnh Nghệ An",na-danhba-xa-2026,2026-12-27,
 17779-hcc-1,xa,40,Nghệ An,17779,Xuân Lâm,hcc,,"Xóm Xuân Tường, xã Xuân Lâm",,,0989655036,,,,,,,"Xóm Xuân Tường, xã Xuân Lâm, Tỉnh Nghệ An",na-ttpvhcc-513-2025,2026-12-23,
 17791-cong_an-1,xa,40,Nghệ An,17791,Kim Bảng,cong_an,,"Xóm Long Biên, xã Kim Bảng",,,,,,,,,,"Xóm Long Biên, xã Kim Bảng, Tỉnh Nghệ An",na-ca-cancuoc-2025,2026-12-25,"Địa điểm thu nhận căn cước, định danh điện tử. Nguồn ghi ""Trụ sở UBND xã Thanh Long (cũ)""."
 17791-hcc-1,xa,40,Nghệ An,17791,Kim Bảng,hcc,,"Thôn Hà Lương, xã Kim Bảng",,,02383989022,,,,,,,"Thôn Hà Lương, xã Kim Bảng, Tỉnh Nghệ An",na-ttpvhcc-513-2025,2026-12-23,
@@ -3161,14 +3214,18 @@ office_id,level,province_code,province_name,unit_code,unit_name,office_type,name
 17833-hcc-1,xa,40,Nghệ An,17833,Hải Lộc,hcc,,"xóm Trung Sơn, xã Hải Lộc",,,0915149507,,,,,,,"xóm Trung Sơn, xã Hải Lộc, Tỉnh Nghệ An",na-ttpvhcc-513-2025,2026-12-23,Văn bản ghi đặt tại Trụ sở UBND xã Nghi Yên
 17833-ubnd-1,xa,40,Nghệ An,17833,Hải Lộc,ubnd,,"xóm Trung Sơn, xã Hải Lộc",,,,hailoc@nghean.gov.vn,https://hailoc.nghean.gov.vn,,,,,"xóm Trung Sơn, xã Hải Lộc, Tỉnh Nghệ An",trang-xa-40-2026,2026-12-23,
 17842-hcc-1,xa,40,Nghệ An,17842,Thần Lĩnh,hcc,,"xóm 7, xã Thần Lĩnh",,,0989689606,,,,,,,"xóm 7, xã Thần Lĩnh, Tỉnh Nghệ An",na-ttpvhcc-513-2025,2026-12-23,Văn bản ghi đặt tại Trụ sở UBND xã Nghi Đồng
+17842-ubnd-1,xa,40,Nghệ An,17842,Thần Lĩnh,ubnd,,Xóm 7 - xã Thần Lĩnh - tỉnh Nghệ An,,,,,,,,,,Xóm 7 - xã Thần Lĩnh - tỉnh Nghệ An,na-danhba-xa-2026,2026-12-27,
 17854-cong_an-1,xa,40,Nghệ An,17854,Văn Kiều,cong_an,,"Xóm 6, xã Văn Kiều",,,,,,,,,,"Xóm 6, xã Văn Kiều, Tỉnh Nghệ An",na-ca-cancuoc-2025,2026-12-25,"Địa điểm thu nhận căn cước, định danh điện tử. Nguồn ghi ""Trụ sở UBND xã Nghi Văn (cũ)""."
 17854-hcc-1,xa,40,Nghệ An,17854,Văn Kiều,hcc,,"Xóm 5, xã Văn Kiều",,,0962007890,,,,,,,"Xóm 5, xã Văn Kiều, Tỉnh Nghệ An",na-ttpvhcc-513-2025,2026-12-23,Văn bản ghi đặt tại Trụ sở UBND xã Nghi Kiều; Văn bản ghi đặt tại xã Nghi Kiều cũ
+17854-ubnd-1,xa,40,Nghệ An,17854,Văn Kiều,ubnd,,"Xóm 5, Nghi Kiều, xã Văn Kiều",,,,,,,,,,"Xóm 5, Nghi Kiều, xã Văn Kiều, Tỉnh Nghệ An",na-danhba-xa-2026,2026-12-27,
 17857-cong_an-1,xa,40,Nghệ An,17857,Phúc Lộc,cong_an,,"Xóm 6, xã Phúc Lộc",,,,,,,,,,"Xóm 6, xã Phúc Lộc, Tỉnh Nghệ An",na-ca-cancuoc-2025,2026-12-25,"Địa điểm thu nhận căn cước, định danh điện tử. Nguồn ghi ""Trụ sở UBND xã Nghi Lâm (cũ)""."
 17857-hcc-1,xa,40,Nghệ An,17857,Phúc Lộc,hcc,,"xóm 2, xã Phúc Lộc",,,,,,,,,,"xóm 2, xã Phúc Lộc, Tỉnh Nghệ An",na-ttpvhcc-513-2025,2026-12-23,"Văn bản ghi đặt tại Trụ sở UBND xã Nghi Mỹ; Số điện thoại đầu tiên trong văn bản viết sai mẫu, chưa ghi"
 17866-hcc-1,xa,40,Nghệ An,17866,Trung Lộc,hcc,,"xóm Mỹ Giang, xã Trung Lộc",,,0983433757,,,,,,,"xóm Mỹ Giang, xã Trung Lộc, Tỉnh Nghệ An",na-ttpvhcc-513-2025,2026-12-23,Văn bản ghi đặt tại Trụ sở UBND xã Nghi Long
+17866-ubnd-1,xa,40,Nghệ An,17866,Trung Lộc,ubnd,,Xóm Mỹ Giang - xã Trung Lộc - tỉnh Nghệ An,,,,,,,,,,Xóm Mỹ Giang - xã Trung Lộc - tỉnh Nghệ An,na-danhba-xa-2026,2026-12-27,
 17878-hcc-1,xa,40,Nghệ An,17878,Đông Lộc,hcc,,"xóm Hoàng Tâm, xã Đông Lộc",,,0914227978,,,,,,,"xóm Hoàng Tâm, xã Đông Lộc, Tỉnh Nghệ An",na-ttpvhcc-513-2025,2026-12-23,Văn bản ghi đặt tại Trụ sở UBND xã Khánh Hợp
 17920-cong_an-1,xa,40,Nghệ An,17920,Vinh Hưng,cong_an,,"Số 239 đường Nguyễn Trường Tộ, phường Vinh Hưng",,,,,,,,,,"Số 239 đường Nguyễn Trường Tộ, phường Vinh Hưng, Tỉnh Nghệ An",na-ca-cancuoc-2025,2026-12-25,"Địa điểm thu nhận căn cước, định danh điện tử. Nguồn ghi ""Trụ sở UBND phường Hưng Đông (cũ)""."
 17920-hcc-1,xa,40,Nghệ An,17920,Vinh Hưng,hcc,,"Số 136, đường Xuân Lộc, phường Vinh Hưng",,,0912342007,,,,,,,"Số 136, đường Xuân Lộc, phường Vinh Hưng, Tỉnh Nghệ An",na-ttpvhcc-513-2025,2026-12-23,
+17920-ubnd-1,xa,40,Nghệ An,17920,Vinh Hưng,ubnd,,"Số 136 đường Xuân Lộc , phường Vinh Hưng",,,,,,,,,,"Số 136 đường Xuân Lộc , phường Vinh Hưng, Tỉnh Nghệ An",na-danhba-xa-2026,2026-12-27,
 17935-hcc-1,xa,40,Nghệ An,17935,Nam Đàn,hcc,,"xóm 3, xã Nam Đàn",,,0979481413,,,,,,,"xóm 3, xã Nam Đàn, Tỉnh Nghệ An",na-ttpvhcc-513-2025,2026-12-23,Văn bản ghi đặt tại Trụ sở UBND xã Nghĩa Thái
 17944-cong_an-1,xa,40,Nghệ An,17944,Đại Huệ,cong_an,,"Xóm 4, xã Đại Huệ",,,,,,,,,,"Xóm 4, xã Đại Huệ, Tỉnh Nghệ An",na-ca-cancuoc-2025,2026-12-25,"Địa điểm thu nhận căn cước, định danh điện tử. Nguồn ghi ""Trụ sở UBND xã Nam Anh (cũ)""."
 17944-hcc-1,xa,40,Nghệ An,17944,Đại Huệ,hcc,,"xóm Xuân Mai, xã Đại Huệ",,,0844868999,,,,,,,"xóm Xuân Mai, xã Đại Huệ, Tỉnh Nghệ An",na-ttpvhcc-513-2025,2026-12-23,Văn bản ghi đặt tại Trụ Sở UBND xã Nam Xuân
@@ -3176,6 +3233,7 @@ office_id,level,province_code,province_name,unit_code,unit_name,office_type,name
 17950-hcc-1,xa,40,Nghệ An,17950,Vạn An,hcc,,"số 7, Phan Bội Châu, xã Vạn An",,,0964886768,,,,,,,"số 7, Phan Bội Châu, xã Vạn An, Tỉnh Nghệ An",na-ttpvhcc-513-2025,2026-12-23,Văn bản ghi đặt tại Trụ sở UBND huyện Nam Đàn
 17971-cong_an-1,xa,40,Nghệ An,17971,Kim Liên,cong_an,,"Xóm Bố Đức, xã Kim Liên",,,,,,,,,,"Xóm Bố Đức, xã Kim Liên, Tỉnh Nghệ An",na-ca-cancuoc-2025,2026-12-25,"Địa điểm thu nhận căn cước, định danh điện tử. Nguồn ghi ""Trụ sở UBND xã Hùng Tiến (cũ)""."
 17971-hcc-1,xa,40,Nghệ An,17971,Kim Liên,hcc,,"xóm Liên Hồng , xã Kim Liên",,,0976234296,,,,,,,"xóm Liên Hồng , xã Kim Liên, Tỉnh Nghệ An",na-ttpvhcc-513-2025,2026-12-23,Văn bản ghi đặt tại Trụ sở UBND xã Kim Liên
+17971-ubnd-1,xa,40,Nghệ An,17971,Kim Liên,ubnd,,Xóm Liên Hồng - xã Kim Liên -Tỉnh Nghệ An,,,,,,,,,,Xóm Liên Hồng - xã Kim Liên -Tỉnh Nghệ An,na-danhba-xa-2026,2026-12-27,
 17989-cong_an-1,xa,40,Nghệ An,17989,Thiên Nhẫn,cong_an,,"Xóm 6, xã Thiên Nhẫn",,,,,,,,,,"Xóm 6, xã Thiên Nhẫn, Tỉnh Nghệ An",na-ca-cancuoc-2025,2026-12-25,"Địa điểm thu nhận căn cước, định danh điện tử. Nguồn ghi ""Trụ sở UBND xã Khánh Sơn (cũ)""."
 17989-hcc-1,xa,40,Nghệ An,17989,Thiên Nhẫn,hcc,,"xóm Tân Hoa, xã Thiên Nhẫn",,,0355188999,,,,,,,"xóm Tân Hoa, xã Thiên Nhẫn, Tỉnh Nghệ An",na-ttpvhcc-513-2025,2026-12-23,Văn bản ghi đặt tại Trụ sở UBND xã Trung Phúc Cường
 18001-cong_an-1,xa,40,Nghệ An,18001,Hưng Nguyên,cong_an,,"Khối 5, xã Hưng Nguyên",,,,,,,,,,"Khối 5, xã Hưng Nguyên, Tỉnh Nghệ An",na-ca-cancuoc-2025,2026-12-25,"Địa điểm thu nhận căn cước, định danh điện tử."

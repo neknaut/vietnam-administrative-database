@@ -95957,6 +95957,35 @@
   "address_full": "Số 152 đường Đinh Công Tráng, phường Thành Vinh, Tỉnh Nghệ An"
  },
  {
+  "office_id": "16681-ubnd-1",
+  "level": "xa",
+  "province_code": "40",
+  "unit_code": "16681",
+  "unit_name": "Thành Vinh",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Số 27 - đường Lê Mao - phường Thành Vinh",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "na-danhba-xa-2026",
+    "checked_date": "2026-12-27",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Nghệ An",
+  "address_full": "Số 27 - đường Lê Mao - phường Thành Vinh, Tỉnh Nghệ An"
+ },
+ {
   "office_id": "16690-cong_an-1",
   "level": "xa",
   "province_code": "40",
@@ -96122,6 +96151,35 @@
   "address_full": "Đường Trương Văn Lĩnh (giao nhau đường Hoàng Phan Thái), phường Vinh Phú, Tỉnh Nghệ An"
  },
  {
+  "office_id": "16702-ubnd-1",
+  "level": "xa",
+  "province_code": "40",
+  "unit_code": "16702",
+  "unit_name": "Vinh Phú",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Số 289, đường Trương Vân Lĩnh, phường Vinh Phú",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "na-danhba-xa-2026",
+    "checked_date": "2026-12-27",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Nghệ An",
+  "address_full": "Số 289, đường Trương Vân Lĩnh, phường Vinh Phú, Tỉnh Nghệ An"
+ },
+ {
   "office_id": "16708-cong_an-1",
   "level": "xa",
   "province_code": "40",
@@ -96183,6 +96241,35 @@
   },
   "province_name": "Nghệ An",
   "address_full": "Số 05, đường Lộc Đa, phường Vinh Lộc, Tỉnh Nghệ An"
+ },
+ {
+  "office_id": "16708-ubnd-1",
+  "level": "xa",
+  "province_code": "40",
+  "unit_code": "16708",
+  "unit_name": "Vinh Lộc",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Số 05 Đường Lộc Đa, phường Vinh Lộc",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "na-danhba-xa-2026",
+    "checked_date": "2026-12-27",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Nghệ An",
+  "address_full": "Số 05 Đường Lộc Đa, phường Vinh Lộc, Tỉnh Nghệ An"
  },
  {
   "office_id": "16732-hcc-1",
@@ -96462,6 +96549,35 @@
   "address_full": "bản Liên Hợp, xã Tri Lễ, Tỉnh Nghệ An"
  },
  {
+  "office_id": "16756-ubnd-1",
+  "level": "xa",
+  "province_code": "40",
+  "unit_code": "16756",
+  "unit_name": "Tri Lễ",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Bản Liên Hợp, xã Tri Lễ",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "na-danhba-xa-2026",
+    "checked_date": "2026-12-27",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Nghệ An",
+  "address_full": "Bản Liên Hợp, xã Tri Lễ, Tỉnh Nghệ An"
+ },
+ {
   "office_id": "16774-hcc-1",
   "level": "xa",
   "province_code": "40",
@@ -96489,6 +96605,35 @@
   },
   "province_name": "Nghệ An",
   "address_full": ""
+ },
+ {
+  "office_id": "16774-ubnd-1",
+  "level": "xa",
+  "province_code": "40",
+  "unit_code": "16774",
+  "unit_name": "Mường Quàng",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Bản Mòng 1, xã Mường Quàng",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "na-danhba-xa-2026",
+    "checked_date": "2026-12-27",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Nghệ An",
+  "address_full": "Bản Mòng 1, xã Mường Quàng, Tỉnh Nghệ An"
  },
  {
   "office_id": "16777-cong_an-1",
@@ -96625,6 +96770,35 @@
   },
   "province_name": "Nghệ An",
   "address_full": "Bản Hợp Tiến xã Châu tiến, Tỉnh Nghệ An"
+ },
+ {
+  "office_id": "16792-ubnd-1",
+  "level": "xa",
+  "province_code": "40",
+  "unit_code": "16792",
+  "unit_name": "Châu Tiến",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Bản Hợp Tiến, xã Châu Tiến",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "na-danhba-xa-2026",
+    "checked_date": "2026-12-27",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Nghệ An",
+  "address_full": "Bản Hợp Tiến, xã Châu Tiến, Tỉnh Nghệ An"
  },
  {
   "office_id": "16801-hcc-1",
@@ -96875,6 +97049,35 @@
   "address_full": "bản Xiềng Tắm, xã Mỹ Lý, Tỉnh Nghệ An"
  },
  {
+  "office_id": "16816-ubnd-1",
+  "level": "xa",
+  "province_code": "40",
+  "unit_code": "16816",
+  "unit_name": "Mỹ Lý",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Bản Xiềng Tắm, xã Mỹ Lý",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "na-danhba-xa-2026",
+    "checked_date": "2026-12-27",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Nghệ An",
+  "address_full": "Bản Xiềng Tắm, xã Mỹ Lý, Tỉnh Nghệ An"
+ },
+ {
   "office_id": "16819-hcc-1",
   "level": "xa",
   "province_code": "40",
@@ -96907,6 +97110,35 @@
   },
   "province_name": "Nghệ An",
   "address_full": "bản Huồi Cáng 1, xã Bắc Lý, Tỉnh Nghệ An"
+ },
+ {
+  "office_id": "16819-ubnd-1",
+  "level": "xa",
+  "province_code": "40",
+  "unit_code": "16819",
+  "unit_name": "Bắc Lý",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Bản Huồi Cáng 1, xã Bắc Lý",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "na-danhba-xa-2026",
+    "checked_date": "2026-12-27",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Nghệ An",
+  "address_full": "Bản Huồi Cáng 1, xã Bắc Lý, Tỉnh Nghệ An"
  },
  {
   "office_id": "16828-hcc-1",
@@ -96943,6 +97175,35 @@
   "address_full": "bản Huồi Lê, xã Huồi Tụ, Tỉnh Nghệ An"
  },
  {
+  "office_id": "16828-ubnd-1",
+  "level": "xa",
+  "province_code": "40",
+  "unit_code": "16828",
+  "unit_name": "Huồi Tụ",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Bản Huồi Lê, xã Huồi Tụ",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "na-danhba-xa-2026",
+    "checked_date": "2026-12-27",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Nghệ An",
+  "address_full": "Bản Huồi Lê, xã Huồi Tụ, Tỉnh Nghệ An"
+ },
+ {
   "office_id": "16831-hcc-1",
   "level": "xa",
   "province_code": "40",
@@ -96975,6 +97236,64 @@
   },
   "province_name": "Nghệ An",
   "address_full": "bản Trung Tâm, xã Mường Lống, Tỉnh Nghệ An"
+ },
+ {
+  "office_id": "16831-ubnd-1",
+  "level": "xa",
+  "province_code": "40",
+  "unit_code": "16831",
+  "unit_name": "Mường Lống",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Bản Trung Tâm, xã Mường Lống",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "na-danhba-xa-2026",
+    "checked_date": "2026-12-27",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Nghệ An",
+  "address_full": "Bản Trung Tâm, xã Mường Lống, Tỉnh Nghệ An"
+ },
+ {
+  "office_id": "16834-ubnd-1",
+  "level": "xa",
+  "province_code": "40",
+  "unit_code": "16834",
+  "unit_name": "Na Loi",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Bản Na Loi, xã Na Loi",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "na-danhba-xa-2026",
+    "checked_date": "2026-12-27",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Nghệ An",
+  "address_full": "Bản Na Loi, xã Na Loi, Tỉnh Nghệ An"
  },
  {
   "office_id": "16837-hcc-1",
@@ -97031,8 +97350,8 @@
   "notes": "",
   "provenance": {
    "address": {
-    "source_id": "trang-xa-40-2026",
-    "checked_date": "2026-12-23",
+    "source_id": "na-danhba-xa-2026",
+    "checked_date": "2026-12-27",
     "verification": "transcribed"
    },
    "email": {
@@ -97084,6 +97403,35 @@
   "address_full": "bản Xốp Thạng, xã Hữu Kiệm, Tỉnh Nghệ An"
  },
  {
+  "office_id": "16849-ubnd-1",
+  "level": "xa",
+  "province_code": "40",
+  "unit_code": "16849",
+  "unit_name": "Hữu Kiệm",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "bản Xốp Thạng, xã Hữu Kiệm",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "na-danhba-xa-2026",
+    "checked_date": "2026-12-27",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Nghệ An",
+  "address_full": "bản Xốp Thạng, xã Hữu Kiệm, Tỉnh Nghệ An"
+ },
+ {
   "office_id": "16855-hcc-1",
   "level": "xa",
   "province_code": "40",
@@ -97116,6 +97464,35 @@
   },
   "province_name": "Nghệ An",
   "address_full": "bản cù, xã Chiêu lưu, Tỉnh Nghệ An"
+ },
+ {
+  "office_id": "16855-ubnd-1",
+  "level": "xa",
+  "province_code": "40",
+  "unit_code": "16855",
+  "unit_name": "Chiêu Lưu",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Bản Cù, xã Chiêu Lưu",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "na-danhba-xa-2026",
+    "checked_date": "2026-12-27",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Nghệ An",
+  "address_full": "Bản Cù, xã Chiêu Lưu, Tỉnh Nghệ An"
  },
  {
   "office_id": "16858-ubnd-1",
@@ -97191,6 +97568,35 @@
   "address_full": "bản Tổng Khư, xã Na Ngoi, Tỉnh Nghệ An"
  },
  {
+  "office_id": "16870-ubnd-1",
+  "level": "xa",
+  "province_code": "40",
+  "unit_code": "16870",
+  "unit_name": "Na Ngoi",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Bản Tổng Khư, xã Na Ngoi",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "na-danhba-xa-2026",
+    "checked_date": "2026-12-27",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Nghệ An",
+  "address_full": "Bản Tổng Khư, xã Na Ngoi, Tỉnh Nghệ An"
+ },
+ {
   "office_id": "16876-cong_an-1",
   "level": "xa",
   "province_code": "40",
@@ -97252,6 +97658,35 @@
   },
   "province_name": "Nghệ An",
   "address_full": "Số 296, Khối Hòa Bắc, Xã Tương Dương, Tỉnh Nghệ An"
+ },
+ {
+  "office_id": "16876-ubnd-1",
+  "level": "xa",
+  "province_code": "40",
+  "unit_code": "16876",
+  "unit_name": "Tương Dương",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "số 296, khối Hòa Bắc, xã Tương Dương",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "na-danhba-xa-2026",
+    "checked_date": "2026-12-27",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Nghệ An",
+  "address_full": "số 296, khối Hòa Bắc, xã Tương Dương, Tỉnh Nghệ An"
  },
  {
   "office_id": "16882-hcc-1",
@@ -97424,6 +97859,35 @@
   "address_full": "Bản Coọc, xã Yên Hòa, Tỉnh Nghệ An"
  },
  {
+  "office_id": "16909-ubnd-1",
+  "level": "xa",
+  "province_code": "40",
+  "unit_code": "16909",
+  "unit_name": "Yên Hòa",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Bản Coọc, xã Yên Hòa",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "na-danhba-xa-2026",
+    "checked_date": "2026-12-27",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Nghệ An",
+  "address_full": "Bản Coọc, xã Yên Hòa, Tỉnh Nghệ An"
+ },
+ {
   "office_id": "16912-hcc-1",
   "level": "xa",
   "province_code": "40",
@@ -97451,6 +97915,35 @@
    "phone": {
     "source_id": "na-ttpvhcc-513-2025",
     "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Nghệ An",
+  "address_full": "Bản Xiêng Nứa, xã Yên Na, Tỉnh Nghệ An"
+ },
+ {
+  "office_id": "16912-ubnd-1",
+  "level": "xa",
+  "province_code": "40",
+  "unit_code": "16912",
+  "unit_name": "Yên Na",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Bản Xiêng Nứa, xã Yên Na",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "na-danhba-xa-2026",
+    "checked_date": "2026-12-27",
     "verification": "transcribed"
    }
   },
@@ -97778,6 +98271,35 @@
   "address_full": "xóm Trống, xã Nghĩa Thọ, Tỉnh Nghệ An"
  },
  {
+  "office_id": "16969-ubnd-1",
+  "level": "xa",
+  "province_code": "40",
+  "unit_code": "16969",
+  "unit_name": "Nghĩa Thọ",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "xóm Trống, xã Nghĩa Thọ",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "na-danhba-xa-2026",
+    "checked_date": "2026-12-27",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Nghệ An",
+  "address_full": "xóm Trống, xã Nghĩa Thọ, Tỉnh Nghệ An"
+ },
+ {
   "office_id": "16972-cong_an-1",
   "level": "xa",
   "province_code": "40",
@@ -97841,6 +98363,35 @@
   "address_full": "xóm Tân Thịnh, xã Nghĩa Hưng, Tỉnh Nghệ An"
  },
  {
+  "office_id": "16975-ubnd-1",
+  "level": "xa",
+  "province_code": "40",
+  "unit_code": "16975",
+  "unit_name": "Nghĩa Mai",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "xóm Hồng Thọ, xã Nghĩa Mai",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "na-danhba-xa-2026",
+    "checked_date": "2026-12-27",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Nghệ An",
+  "address_full": "xóm Hồng Thọ, xã Nghĩa Mai, Tỉnh Nghệ An"
+ },
+ {
   "office_id": "17011-hcc-1",
   "level": "xa",
   "province_code": "40",
@@ -97873,6 +98424,35 @@
   },
   "province_name": "Nghệ An",
   "address_full": "Xóm Tân An, xã Tây Hiếu, Tỉnh Nghệ An"
+ },
+ {
+  "office_id": "17017-ubnd-1",
+  "level": "xa",
+  "province_code": "40",
+  "unit_code": "17017",
+  "unit_name": "Đông Hiếu",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Xóm Xuân Hải, xã Đông Hiếu Tỉnh Nghệ An",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "na-danhba-xa-2026",
+    "checked_date": "2026-12-27",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Nghệ An",
+  "address_full": "Xóm Xuân Hải, xã Đông Hiếu Tỉnh Nghệ An"
  },
  {
   "office_id": "17029-cong_an-1",
@@ -98001,6 +98581,35 @@
   "address_full": "khối 11, xã Quỳ Hợp, Tỉnh Nghệ An"
  },
  {
+  "office_id": "17035-ubnd-1",
+  "level": "xa",
+  "province_code": "40",
+  "unit_code": "17035",
+  "unit_name": "Quỳ Hợp",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Xóm 11, xã Quỳ Hợp",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "na-danhba-xa-2026",
+    "checked_date": "2026-12-27",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Nghệ An",
+  "address_full": "Xóm 11, xã Quỳ Hợp, Tỉnh Nghệ An"
+ },
+ {
   "office_id": "17044-hcc-1",
   "level": "xa",
   "province_code": "40",
@@ -98067,6 +98676,35 @@
   },
   "province_name": "Nghệ An",
   "address_full": "xóm Khục, xã Châu Lộc, Tỉnh Nghệ An"
+ },
+ {
+  "office_id": "17056-ubnd-1",
+  "level": "xa",
+  "province_code": "40",
+  "unit_code": "17056",
+  "unit_name": "Châu Lộc",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Xóm Khục , xã Châu Lộc",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "na-danhba-xa-2026",
+    "checked_date": "2026-12-27",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Nghệ An",
+  "address_full": "Xóm Khục , xã Châu Lộc, Tỉnh Nghệ An"
  },
  {
   "office_id": "17059-cong_an-1",
@@ -98195,6 +98833,35 @@
   "address_full": "xóm Xuân Lợi, xã Minh Hợp, Tỉnh Nghệ An"
  },
  {
+  "office_id": "17071-ubnd-1",
+  "level": "xa",
+  "province_code": "40",
+  "unit_code": "17071",
+  "unit_name": "Minh Hợp",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Xóm Xuân Lợi Xã Minh Hợp",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "na-danhba-xa-2026",
+    "checked_date": "2026-12-27",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Nghệ An",
+  "address_full": "Xóm Xuân Lợi Xã Minh Hợp, Tỉnh Nghệ An"
+ },
+ {
   "office_id": "17077-hcc-1",
   "level": "xa",
   "province_code": "40",
@@ -98229,6 +98896,35 @@
   "address_full": "bản Nhọi, xã Mường Ham, Tỉnh Nghệ An"
  },
  {
+  "office_id": "17077-ubnd-1",
+  "level": "xa",
+  "province_code": "40",
+  "unit_code": "17077",
+  "unit_name": "Mường Ham",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "(Bản Nhọi",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "na-danhba-xa-2026",
+    "checked_date": "2026-12-27",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Nghệ An",
+  "address_full": "(Bản Nhọi, Tỉnh Nghệ An"
+ },
+ {
   "office_id": "17089-hcc-1",
   "level": "xa",
   "province_code": "40",
@@ -98261,6 +98957,35 @@
   },
   "province_name": "Nghệ An",
   "address_full": "xóm Pục Nháo, xã Mường Chọng, Tỉnh Nghệ An"
+ },
+ {
+  "office_id": "17089-ubnd-1",
+  "level": "xa",
+  "province_code": "40",
+  "unit_code": "17089",
+  "unit_name": "Mường Chọng",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Bản Côn Xáo, Bản Pục Nháo, xã Mường Chọng",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "na-danhba-xa-2026",
+    "checked_date": "2026-12-27",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Nghệ An",
+  "address_full": "Bản Côn Xáo, Bản Pục Nháo, xã Mường Chọng, Tỉnh Nghệ An"
  },
  {
   "office_id": "17110-cong_an-1",
@@ -98428,6 +99153,35 @@
   "address_full": "tổ Dân phố Toàn Thắng, phường Quỳnh Mai, Tỉnh Nghệ An"
  },
  {
+  "office_id": "17125-ubnd-1",
+  "level": "xa",
+  "province_code": "40",
+  "unit_code": "17125",
+  "unit_name": "Quỳnh Mai",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Tổ dân phố Toàn Thắng, phường Quỳnh Mai",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "na-danhba-xa-2026",
+    "checked_date": "2026-12-27",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Nghệ An",
+  "address_full": "Tổ dân phố Toàn Thắng, phường Quỳnh Mai, Tỉnh Nghệ An"
+ },
+ {
   "office_id": "17128-cong_an-1",
   "level": "xa",
   "province_code": "40",
@@ -98489,6 +99243,35 @@
   },
   "province_name": "Nghệ An",
   "address_full": "đường Lê Hồng Phong, khối Sỹ Tân, phường Tân Mai, Tỉnh Nghệ An"
+ },
+ {
+  "office_id": "17128-ubnd-1",
+  "level": "xa",
+  "province_code": "40",
+  "unit_code": "17128",
+  "unit_name": "Tân Mai",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Khối Sỹ Tân, phường Tân Mai",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "na-danhba-xa-2026",
+    "checked_date": "2026-12-27",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Nghệ An",
+  "address_full": "Khối Sỹ Tân, phường Tân Mai, Tỉnh Nghệ An"
  },
  {
   "office_id": "17143-cong_an-1",
@@ -98700,6 +99483,35 @@
   "address_full": "Xóm 3, Quỳnh Lâm (cũ), xã Quỳnh Sơn, Tỉnh Nghệ An"
  },
  {
+  "office_id": "17170-ubnd-1",
+  "level": "xa",
+  "province_code": "40",
+  "unit_code": "17170",
+  "unit_name": "Quỳnh Sơn",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "X ã Quỳnh Sơn",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "na-danhba-xa-2026",
+    "checked_date": "2026-12-27",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Nghệ An",
+  "address_full": "X ã Quỳnh Sơn, Tỉnh Nghệ An"
+ },
+ {
   "office_id": "17176-hcc-1",
   "level": "xa",
   "province_code": "40",
@@ -98732,6 +99544,35 @@
   },
   "province_name": "Nghệ An",
   "address_full": "(Xóm 2, xã Minh Lương cũ), xã Quỳnh Anh, Tỉnh Nghệ An"
+ },
+ {
+  "office_id": "17176-ubnd-1",
+  "level": "xa",
+  "province_code": "40",
+  "unit_code": "17176",
+  "unit_name": "Quỳnh Anh",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Thôn Tân Hợp, xã Quỳnh Anh",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "na-danhba-xa-2026",
+    "checked_date": "2026-12-27",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Nghệ An",
+  "address_full": "Thôn Tân Hợp, xã Quỳnh Anh, Tỉnh Nghệ An"
  },
  {
   "office_id": "17179-cong_an-1",
@@ -99001,6 +99842,35 @@
   "address_full": "bản Tông, xã Bình Chuẩn, Tỉnh Nghệ An"
  },
  {
+  "office_id": "17230-ubnd-1",
+  "level": "xa",
+  "province_code": "40",
+  "unit_code": "17230",
+  "unit_name": "Bình Chuẩn",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Bản Tông, xã Bình Chuẩn",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "na-danhba-xa-2026",
+    "checked_date": "2026-12-27",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Nghệ An",
+  "address_full": "Bản Tông, xã Bình Chuẩn, Tỉnh Nghệ An"
+ },
+ {
   "office_id": "17239-hcc-1",
   "level": "xa",
   "province_code": "40",
@@ -99028,6 +99898,35 @@
    "phone": {
     "source_id": "na-ttpvhcc-513-2025",
     "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Nghệ An",
+  "address_full": "Bản Đồng Tâm, xã Mậu Thạch, Tỉnh Nghệ An"
+ },
+ {
+  "office_id": "17239-ubnd-1",
+  "level": "xa",
+  "province_code": "40",
+  "unit_code": "17239",
+  "unit_name": "Mậu Thạch",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Bản Đồng Tâm, xã Mậu Thạch",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "na-danhba-xa-2026",
+    "checked_date": "2026-12-27",
     "verification": "transcribed"
    }
   },
@@ -99089,8 +99988,8 @@
   "notes": "Trang danh bạ ghi địa chỉ chung của Đảng ủy, HĐND, UBND xã",
   "provenance": {
    "address": {
-    "source_id": "trang-xa-40-2026",
-    "checked_date": "2026-12-26",
+    "source_id": "na-danhba-xa-2026",
+    "checked_date": "2026-12-27",
     "verification": "transcribed"
    },
    "website": {
@@ -99137,6 +100036,35 @@
   "address_full": "thôn Khe Choang, xã châu khê, Tỉnh Nghệ An"
  },
  {
+  "office_id": "17248-ubnd-1",
+  "level": "xa",
+  "province_code": "40",
+  "unit_code": "17248",
+  "unit_name": "Châu Khê",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Thôn Khe Choăng, xã Châu Khê",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "na-danhba-xa-2026",
+    "checked_date": "2026-12-27",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Nghệ An",
+  "address_full": "Thôn Khe Choăng, xã Châu Khê, Tỉnh Nghệ An"
+ },
+ {
   "office_id": "17254-hcc-1",
   "level": "xa",
   "province_code": "40",
@@ -99164,6 +100092,35 @@
    "phone": {
     "source_id": "na-ttpvhcc-513-2025",
     "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Nghệ An",
+  "address_full": "Khối 2, xã Con Cuông, Tỉnh Nghệ An"
+ },
+ {
+  "office_id": "17254-ubnd-1",
+  "level": "xa",
+  "province_code": "40",
+  "unit_code": "17254",
+  "unit_name": "Con Cuông",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Khối 2, xã Con Cuông",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "na-danhba-xa-2026",
+    "checked_date": "2026-12-27",
     "verification": "transcribed"
    }
   },
@@ -99203,6 +100160,35 @@
   },
   "province_name": "Nghệ An",
   "address_full": "bản Thái Sơn 1, xã Môn Sơn, Tỉnh Nghệ An"
+ },
+ {
+  "office_id": "17263-ubnd-1",
+  "level": "xa",
+  "province_code": "40",
+  "unit_code": "17263",
+  "unit_name": "Môn Sơn",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Bản Thái Sơn 1, xã Môn Sơn",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "na-danhba-xa-2026",
+    "checked_date": "2026-12-27",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Nghệ An",
+  "address_full": "Bản Thái Sơn 1, xã Môn Sơn, Tỉnh Nghệ An"
  },
  {
   "office_id": "17266-cong_an-1",
@@ -99266,6 +100252,35 @@
   },
   "province_name": "Nghệ An",
   "address_full": "Số 02, đường Lý Nhật Quang, xã Tân Kỳ, Tỉnh Nghệ An"
+ },
+ {
+  "office_id": "17266-ubnd-1",
+  "level": "xa",
+  "province_code": "40",
+  "unit_code": "17266",
+  "unit_name": "Tân Kỳ",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Số 02, đường Lý Nhật Quang, Khối 5, xã Tân kỳ",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "na-danhba-xa-2026",
+    "checked_date": "2026-12-27",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Nghệ An",
+  "address_full": "Số 02, đường Lý Nhật Quang, Khối 5, xã Tân kỳ, Tỉnh Nghệ An"
  },
  {
   "office_id": "17272-hcc-1",
@@ -99375,6 +100390,35 @@
   "address_full": "xóm 06, xã Nghĩa Đồng, Tỉnh Nghệ An"
  },
  {
+  "office_id": "17284-ubnd-1",
+  "level": "xa",
+  "province_code": "40",
+  "unit_code": "17284",
+  "unit_name": "Nghĩa Đồng",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "xóm 6 xã Nghĩa Đồng tỉnh Nghệ An",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "na-danhba-xa-2026",
+    "checked_date": "2026-12-27",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Nghệ An",
+  "address_full": "xóm 6 xã Nghĩa Đồng tỉnh Nghệ An"
+ },
+ {
   "office_id": "17287-hcc-1",
   "level": "xa",
   "province_code": "40",
@@ -99424,8 +100468,8 @@
   "notes": "Trang danh bạ ghi địa chỉ mục HĐND - UBND xã",
   "provenance": {
    "address": {
-    "source_id": "trang-xa-40-2026",
-    "checked_date": "2026-12-26",
+    "source_id": "na-danhba-xa-2026",
+    "checked_date": "2026-12-27",
     "verification": "transcribed"
    },
    "email": {
@@ -99475,6 +100519,64 @@
   },
   "province_name": "Nghệ An",
   "address_full": "xóm Thị Tứ, xã Tân An, Tỉnh Nghệ An"
+ },
+ {
+  "office_id": "17305-ubnd-1",
+  "level": "xa",
+  "province_code": "40",
+  "unit_code": "17305",
+  "unit_name": "Tân An",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Xóm Thị Tứ, xã Tân An",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "na-danhba-xa-2026",
+    "checked_date": "2026-12-27",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Nghệ An",
+  "address_full": "Xóm Thị Tứ, xã Tân An, Tỉnh Nghệ An"
+ },
+ {
+  "office_id": "17326-ubnd-1",
+  "level": "xa",
+  "province_code": "40",
+  "unit_code": "17326",
+  "unit_name": "Nghĩa Hành",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Xóm Hưng Hòa, Xã Nghĩa Hành",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "na-danhba-xa-2026",
+    "checked_date": "2026-12-27",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Nghệ An",
+  "address_full": "Xóm Hưng Hòa, Xã Nghĩa Hành, Tỉnh Nghệ An"
  },
  {
   "office_id": "17329-cong_an-1",
@@ -99560,8 +100662,8 @@
   "notes": "",
   "provenance": {
    "address": {
-    "source_id": "trang-xa-40-2026",
-    "checked_date": "2026-12-23",
+    "source_id": "na-danhba-xa-2026",
+    "checked_date": "2026-12-27",
     "verification": "transcribed"
    },
    "email": {
@@ -99647,6 +100749,64 @@
   "address_full": "thôn Đỉnh Hùng, xã nhân Hoà, Tỉnh Nghệ An"
  },
  {
+  "office_id": "17344-ubnd-1",
+  "level": "xa",
+  "province_code": "40",
+  "unit_code": "17344",
+  "unit_name": "Nhân Hòa",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Thôn Đỉnh Hùng, xã Nhân Hoà",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "na-danhba-xa-2026",
+    "checked_date": "2026-12-27",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Nghệ An",
+  "address_full": "Thôn Đỉnh Hùng, xã Nhân Hoà, Tỉnh Nghệ An"
+ },
+ {
+  "office_id": "17357-ubnd-1",
+  "level": "xa",
+  "province_code": "40",
+  "unit_code": "17357",
+  "unit_name": "Vĩnh Tường",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Thôn Hoa Sơn 6, xã Vĩnh Tường",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "na-danhba-xa-2026",
+    "checked_date": "2026-12-27",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Nghệ An",
+  "address_full": "Thôn Hoa Sơn 6, xã Vĩnh Tường, Tỉnh Nghệ An"
+ },
+ {
   "office_id": "17365-hcc-1",
   "level": "xa",
   "province_code": "40",
@@ -99679,6 +100839,35 @@
   },
   "province_name": "Nghệ An",
   "address_full": "thôn 6, xã anh Sơn Đông, Tỉnh Nghệ An"
+ },
+ {
+  "office_id": "17365-ubnd-1",
+  "level": "xa",
+  "province_code": "40",
+  "unit_code": "17365",
+  "unit_name": "Anh Sơn Đông",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Thôn 10 - xã Anh Sơn Đông",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "na-danhba-xa-2026",
+    "checked_date": "2026-12-27",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Nghệ An",
+  "address_full": "Thôn 10 - xã Anh Sơn Đông, Tỉnh Nghệ An"
  },
  {
   "office_id": "17380-hcc-1",
@@ -100021,6 +101210,35 @@
   "address_full": "xóm Tân Phúc, xã An Châu, Tỉnh Nghệ An"
  },
  {
+  "office_id": "17479-ubnd-1",
+  "level": "xa",
+  "province_code": "40",
+  "unit_code": "17479",
+  "unit_name": "An Châu",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "xóm Tân Phúc, xã An Châu",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "na-danhba-xa-2026",
+    "checked_date": "2026-12-27",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Nghệ An",
+  "address_full": "xóm Tân Phúc, xã An Châu, Tỉnh Nghệ An"
+ },
+ {
   "office_id": "17488-hcc-1",
   "level": "xa",
   "province_code": "40",
@@ -100155,6 +101373,35 @@
   },
   "province_name": "Nghệ An",
   "address_full": "Khối 1, xã Yên Thành, Tỉnh Nghệ An"
+ },
+ {
+  "office_id": "17506-ubnd-1",
+  "level": "xa",
+  "province_code": "40",
+  "unit_code": "17506",
+  "unit_name": "Yên Thành",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Xóm Phúc Trung, xã Yên Thành",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "na-danhba-xa-2026",
+    "checked_date": "2026-12-27",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Nghệ An",
+  "address_full": "Xóm Phúc Trung, xã Yên Thành, Tỉnh Nghệ An"
  },
  {
   "office_id": "17515-hcc-1",
@@ -100315,6 +101562,35 @@
   },
   "province_name": "Nghệ An",
   "address_full": "Xóm Chợ Mõ, xã Giai Lạc, Tỉnh Nghệ An"
+ },
+ {
+  "office_id": "17524-ubnd-1",
+  "level": "xa",
+  "province_code": "40",
+  "unit_code": "17524",
+  "unit_name": "Giai Lạc",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Xóm Chợ Mọ, Xã Giai Lạc, Nghệ An Số",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "na-danhba-xa-2026",
+    "checked_date": "2026-12-27",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Nghệ An",
+  "address_full": "Xóm Chợ Mọ, Xã Giai Lạc, Nghệ An Số, Tỉnh Nghệ An"
  },
  {
   "office_id": "17530-cong_an-1",
@@ -100526,6 +101802,35 @@
   "address_full": "Xóm 3, xã Quan Thành, Tỉnh Nghệ An"
  },
  {
+  "office_id": "17569-ubnd-1",
+  "level": "xa",
+  "province_code": "40",
+  "unit_code": "17569",
+  "unit_name": "Quan Thành",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Xóm 3 - xã Quan Thành - tỉnh Nghệ An",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "na-danhba-xa-2026",
+    "checked_date": "2026-12-27",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Nghệ An",
+  "address_full": "Xóm 3 - xã Quan Thành - tỉnh Nghệ An"
+ },
+ {
   "office_id": "17605-cong_an-1",
   "level": "xa",
   "province_code": "40",
@@ -100553,6 +101858,35 @@
   },
   "province_name": "Nghệ An",
   "address_full": "Xóm 4, xã Hợp Minh, Tỉnh Nghệ An"
+ },
+ {
+  "office_id": "17605-ubnd-1",
+  "level": "xa",
+  "province_code": "40",
+  "unit_code": "17605",
+  "unit_name": "Hợp Minh",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Xóm Giáp Ngói, xã Hợp Minh",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "na-danhba-xa-2026",
+    "checked_date": "2026-12-27",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Nghệ An",
+  "address_full": "Xóm Giáp Ngói, xã Hợp Minh, Tỉnh Nghệ An"
  },
  {
   "office_id": "17611-cong_an-1",
@@ -100713,6 +102047,35 @@
   },
   "province_name": "Nghệ An",
   "address_full": "xóm 4, xã Lương Sơn, Tỉnh Nghệ An"
+ },
+ {
+  "office_id": "17641-ubnd-1",
+  "level": "xa",
+  "province_code": "40",
+  "unit_code": "17641",
+  "unit_name": "Lương Sơn",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Xóm Tràng Sơn 4 xã Lương Sơn",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "na-danhba-xa-2026",
+    "checked_date": "2026-12-27",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Nghệ An",
+  "address_full": "Xóm Tràng Sơn 4 xã Lương Sơn, Tỉnh Nghệ An"
  },
  {
   "office_id": "17662-cong_an-1",
@@ -100880,6 +102243,35 @@
   "address_full": "xãThuần Trung, Tỉnh Nghệ An"
  },
  {
+  "office_id": "17707-ubnd-1",
+  "level": "xa",
+  "province_code": "40",
+  "unit_code": "17707",
+  "unit_name": "Bạch Hà",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Xóm Trù Sơn 4, xã Bạch Hà",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "na-danhba-xa-2026",
+    "checked_date": "2026-12-27",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Nghệ An",
+  "address_full": "Xóm Trù Sơn 4, xã Bạch Hà, Tỉnh Nghệ An"
+ },
+ {
   "office_id": "17713-cong_an-1",
   "level": "xa",
   "province_code": "40",
@@ -100948,6 +102340,35 @@
   "address_full": "Số 02, đường Nguyễn Sỹ Sách, Khối 1A, Xã Đại Đồng, Tỉnh Nghệ An"
  },
  {
+  "office_id": "17722-ubnd-1",
+  "level": "xa",
+  "province_code": "40",
+  "unit_code": "17722",
+  "unit_name": "Hạnh Lâm",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "xóm 4, xã Hạnh Lâm",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "na-danhba-xa-2026",
+    "checked_date": "2026-12-27",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Nghệ An",
+  "address_full": "xóm 4, xã Hạnh Lâm, Tỉnh Nghệ An"
+ },
+ {
   "office_id": "17728-hcc-1",
   "level": "xa",
   "province_code": "40",
@@ -100975,6 +102396,35 @@
    "phone": {
     "source_id": "na-ttpvhcc-513-2025",
     "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Nghệ An",
+  "address_full": "Xóm Liên Chung, xã Cát Ngạn, Tỉnh Nghệ An"
+ },
+ {
+  "office_id": "17728-ubnd-1",
+  "level": "xa",
+  "province_code": "40",
+  "unit_code": "17728",
+  "unit_name": "Cát Ngạn",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Xóm Liên Chung, xã Cát Ngạn",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "na-danhba-xa-2026",
+    "checked_date": "2026-12-27",
     "verification": "transcribed"
    }
   },
@@ -101045,6 +102495,35 @@
   "address_full": "xóm Liên Đức, xã Tam Đồng, Tỉnh Nghệ An"
  },
  {
+  "office_id": "17743-ubnd-1",
+  "level": "xa",
+  "province_code": "40",
+  "unit_code": "17743",
+  "unit_name": "Tam Đồng",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "xóm Liên Đức, xã Tam Đồng",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "na-danhba-xa-2026",
+    "checked_date": "2026-12-27",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Nghệ An",
+  "address_full": "xóm Liên Đức, xã Tam Đồng, Tỉnh Nghệ An"
+ },
+ {
   "office_id": "17759-hcc-1",
   "level": "xa",
   "province_code": "40",
@@ -101079,6 +102558,35 @@
   "address_full": "bản Mà, xã Sơn Lâm, Tỉnh Nghệ An"
  },
  {
+  "office_id": "17759-ubnd-1",
+  "level": "xa",
+  "province_code": "40",
+  "unit_code": "17759",
+  "unit_name": "Sơn Lâm",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Bản Mà, xã Sơn Lâm",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "na-danhba-xa-2026",
+    "checked_date": "2026-12-27",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Nghệ An",
+  "address_full": "Bản Mà, xã Sơn Lâm, Tỉnh Nghệ An"
+ },
+ {
   "office_id": "17770-hcc-1",
   "level": "xa",
   "province_code": "40",
@@ -101106,6 +102614,35 @@
    "phone": {
     "source_id": "na-ttpvhcc-513-2025",
     "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Nghệ An",
+  "address_full": "Thôn Trung Thịnh, xã Hoa Quân, Tỉnh Nghệ An"
+ },
+ {
+  "office_id": "17770-ubnd-1",
+  "level": "xa",
+  "province_code": "40",
+  "unit_code": "17770",
+  "unit_name": "Hoa Quân",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Thôn Trung Thịnh, xã Hoa Quân",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "na-danhba-xa-2026",
+    "checked_date": "2026-12-27",
     "verification": "transcribed"
    }
   },
@@ -101453,6 +102990,35 @@
   "address_full": "xóm 7, xã Thần Lĩnh, Tỉnh Nghệ An"
  },
  {
+  "office_id": "17842-ubnd-1",
+  "level": "xa",
+  "province_code": "40",
+  "unit_code": "17842",
+  "unit_name": "Thần Lĩnh",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Xóm 7 - xã Thần Lĩnh - tỉnh Nghệ An",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "na-danhba-xa-2026",
+    "checked_date": "2026-12-27",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Nghệ An",
+  "address_full": "Xóm 7 - xã Thần Lĩnh - tỉnh Nghệ An"
+ },
+ {
   "office_id": "17854-cong_an-1",
   "level": "xa",
   "province_code": "40",
@@ -101514,6 +103080,35 @@
   },
   "province_name": "Nghệ An",
   "address_full": "Xóm 5, xã Văn Kiều, Tỉnh Nghệ An"
+ },
+ {
+  "office_id": "17854-ubnd-1",
+  "level": "xa",
+  "province_code": "40",
+  "unit_code": "17854",
+  "unit_name": "Văn Kiều",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Xóm 5, Nghi Kiều, xã Văn Kiều",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "na-danhba-xa-2026",
+    "checked_date": "2026-12-27",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Nghệ An",
+  "address_full": "Xóm 5, Nghi Kiều, xã Văn Kiều, Tỉnh Nghệ An"
  },
  {
   "office_id": "17857-cong_an-1",
@@ -101606,6 +103201,35 @@
   },
   "province_name": "Nghệ An",
   "address_full": "xóm Mỹ Giang, xã Trung Lộc, Tỉnh Nghệ An"
+ },
+ {
+  "office_id": "17866-ubnd-1",
+  "level": "xa",
+  "province_code": "40",
+  "unit_code": "17866",
+  "unit_name": "Trung Lộc",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Xóm Mỹ Giang - xã Trung Lộc - tỉnh Nghệ An",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "na-danhba-xa-2026",
+    "checked_date": "2026-12-27",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Nghệ An",
+  "address_full": "Xóm Mỹ Giang - xã Trung Lộc - tỉnh Nghệ An"
  },
  {
   "office_id": "17878-hcc-1",
@@ -101703,6 +103327,35 @@
   },
   "province_name": "Nghệ An",
   "address_full": "Số 136, đường Xuân Lộc, phường Vinh Hưng, Tỉnh Nghệ An"
+ },
+ {
+  "office_id": "17920-ubnd-1",
+  "level": "xa",
+  "province_code": "40",
+  "unit_code": "17920",
+  "unit_name": "Vinh Hưng",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Số 136 đường Xuân Lộc , phường Vinh Hưng",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "na-danhba-xa-2026",
+    "checked_date": "2026-12-27",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Nghệ An",
+  "address_full": "Số 136 đường Xuân Lộc , phường Vinh Hưng, Tỉnh Nghệ An"
  },
  {
   "office_id": "17935-hcc-1",
@@ -101926,6 +103579,35 @@
   },
   "province_name": "Nghệ An",
   "address_full": "xóm Liên Hồng , xã Kim Liên, Tỉnh Nghệ An"
+ },
+ {
+  "office_id": "17971-ubnd-1",
+  "level": "xa",
+  "province_code": "40",
+  "unit_code": "17971",
+  "unit_name": "Kim Liên",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Xóm Liên Hồng - xã Kim Liên -Tỉnh Nghệ An",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "na-danhba-xa-2026",
+    "checked_date": "2026-12-27",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Nghệ An",
+  "address_full": "Xóm Liên Hồng - xã Kim Liên -Tỉnh Nghệ An"
  },
  {
   "office_id": "17989-cong_an-1",
