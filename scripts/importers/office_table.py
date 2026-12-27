@@ -73,6 +73,7 @@ TABLES = [
     Table("12", "12-lai-chau/ubnd-hcc-lai-chau-2025.csv", "lc-ubnd-hcc-38-2025", alias={"hum bua": "hua bum"}),
     Table("24", "24-bac-ninh/ca-bac-ninh-2025.csv", "bn-ca-99-2025"),
     Table("24", "24-bac-ninh/co-quan-cap-tinh-2025.csv", "bn-tru-so-99-2025"),
+    Table("24", "24-bac-ninh/tru-so-xa-bac-ninh-2026.csv", "bn-tru-so-xa-2026", checked="2026-12-27", keep_other=True, paren_note=True),
     Table("15", "15-lao-cai/ttpvhcc-tinh-lao-cai-2025.csv", "lca-ttpvhcc-tinh-2025"),
     Table("56", "56-khanh-hoa/ttpvhcc-tinh-khanh-hoa-2025.csv", "kh-ttpvhcc-tinh-2025"),
     Table("86", "86-vinh-long/ttpvhcc-tinh-vinh-long-2026.csv", "vl-ttpvhcc-tinh-2026"),

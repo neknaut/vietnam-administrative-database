@@ -3,6 +3,7 @@ import unittest
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
+from offices import OLD_LEVEL_RE  # noqa: E402
 from vn_text import address_lacks_detail  # noqa: E402
 
 
@@ -21,6 +22,11 @@ class AddressDetailTest(unittest.TestCase):
         for a in ["Trụ sở số 02 Lê Lợi, xã Quảng Phú", "Thới Thuận, phường Phước Thới", "Tỉnh lộ 10, xã A",
                   "TDP Đồng Lực, phường Mỹ Lộc", "Khu Hoành Mô - Phường Hoàng Quế"]:
             self.assertFalse(address_lacks_detail(a), a)
+
+    def test_old_level_words_in_place_names(self):
+        self.assertIsNone(OLD_LEVEL_RE.search("Thôn Bến Huyện, xã Nam Dương, thành phố Bắc Ninh"))
+        self.assertIsNone(OLD_LEVEL_RE.search("Đường huyện lộ 12, xã A"))
+        self.assertIsNotNone(OLD_LEVEL_RE.search("Thôn A, xã B, huyện C"))
 
 
 if __name__ == "__main__":

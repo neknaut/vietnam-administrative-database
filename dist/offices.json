@@ -47168,6 +47168,35 @@
   "address_full": "số 89 Lê Lai, phường Bắc Giang, Thành phố Bắc Ninh"
  },
  {
+  "office_id": "07210-hcc-1",
+  "level": "xa",
+  "province_code": "24",
+  "unit_code": "07210",
+  "unit_name": "Bắc Giang",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Số 637, đường Lê Lợi, phường Bắc Giang",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "bn-tru-so-xa-2026",
+    "checked_date": "2026-12-27",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Bắc Ninh",
+  "address_full": "Số 637, đường Lê Lợi, phường Bắc Giang, Thành phố Bắc Ninh"
+ },
+ {
   "office_id": "07210-ubnd-1",
   "level": "xa",
   "province_code": "24",
@@ -47188,8 +47217,8 @@
   "notes": "",
   "provenance": {
    "address": {
-    "source_id": "trang-xa-24-2026",
-    "checked_date": "2026-12-23",
+    "source_id": "bn-tru-so-xa-2026",
+    "checked_date": "2026-12-27",
     "verification": "transcribed"
    },
    "phone": {
@@ -47241,6 +47270,35 @@
   "address_full": "đường Phan Bội Châu, phường Đa Mai, Thành phố Bắc Ninh"
  },
  {
+  "office_id": "07228-hcc-1",
+  "level": "xa",
+  "province_code": "24",
+  "unit_code": "07228",
+  "unit_name": "Đa Mai",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Số 57, đường Phan Chu Trinh, phường Đa Mai",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Nguồn ghi thêm cơ sở: TDP Giếng, đ ường Thân Nhân Trung, phường Đa Mai, thành phố Bắc Ninh",
+  "provenance": {
+   "address": {
+    "source_id": "bn-tru-so-xa-2026",
+    "checked_date": "2026-12-27",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Bắc Ninh",
+  "address_full": "Số 57, đường Phan Chu Trinh, phường Đa Mai, Thành phố Bắc Ninh"
+ },
+ {
   "office_id": "07228-ubnd-1",
   "level": "xa",
   "province_code": "24",
@@ -47258,11 +47316,11 @@
   "zalo": "",
   "working_hours": "",
   "reception_schedule": "",
-  "notes": "Số điện thoại trên trang viết theo mẫu cũ hoặc sai mẫu, chưa ghi",
+  "notes": "Nguồn ghi thêm cơ sở: TDP Giếng, đ ường Thân Nhân Trung, phường Đa Mai, thành phố Bắc Ninh; Số điện thoại trên trang viết theo mẫu cũ hoặc sai mẫu, chưa ghi",
   "provenance": {
    "address": {
-    "source_id": "trang-xa-24-2026",
-    "checked_date": "2026-12-23",
+    "source_id": "bn-tru-so-xa-2026",
+    "checked_date": "2026-12-27",
     "verification": "transcribed"
    },
    "email": {
@@ -47309,6 +47367,35 @@
   "address_full": "bản Nà Táng, xã Xuân Lương, Thành phố Bắc Ninh"
  },
  {
+  "office_id": "07246-hcc-1",
+  "level": "xa",
+  "province_code": "24",
+  "unit_code": "07246",
+  "unit_name": "Xuân Lương",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Bản Nà Táng, xã Xuân Lương",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "bn-tru-so-xa-2026",
+    "checked_date": "2026-12-27",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Bắc Ninh",
+  "address_full": "Bản Nà Táng, xã Xuân Lương, Thành phố Bắc Ninh"
+ },
+ {
   "office_id": "07246-ubnd-1",
   "level": "xa",
   "province_code": "24",
@@ -47329,8 +47416,8 @@
   "notes": "",
   "provenance": {
    "address": {
-    "source_id": "trang-xa-24-2026",
-    "checked_date": "2026-12-23",
+    "source_id": "bn-tru-so-xa-2026",
+    "checked_date": "2026-12-27",
     "verification": "transcribed"
    },
    "phone": {
@@ -47377,6 +47464,35 @@
   "address_full": "thôn La Thành, xã Tam Tiến, Thành phố Bắc Ninh"
  },
  {
+  "office_id": "07264-hcc-1",
+  "level": "xa",
+  "province_code": "24",
+  "unit_code": "07264",
+  "unit_name": "Tam Tiến",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn La Thành, xã Tam Tiến",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "bn-tru-so-xa-2026",
+    "checked_date": "2026-12-27",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Bắc Ninh",
+  "address_full": "Thôn La Thành, xã Tam Tiến, Thành phố Bắc Ninh"
+ },
+ {
   "office_id": "07264-ubnd-1",
   "level": "xa",
   "province_code": "24",
@@ -47397,8 +47513,8 @@
   "notes": "",
   "provenance": {
    "address": {
-    "source_id": "trang-xa-24-2026",
-    "checked_date": "2026-12-25",
+    "source_id": "bn-tru-so-xa-2026",
+    "checked_date": "2026-12-27",
     "verification": "transcribed"
    },
    "email": {
@@ -47443,6 +47559,35 @@
   },
   "province_name": "Bắc Ninh",
   "address_full": "thôn Đồng Tâm, xã Đồng Kỳ, Thành phố Bắc Ninh"
+ },
+ {
+  "office_id": "07282-hcc-1",
+  "level": "xa",
+  "province_code": "24",
+  "unit_code": "07282",
+  "unit_name": "Đồng Kỳ",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Đền Giếng, xã Đồng Kỳ",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "bn-tru-so-xa-2026",
+    "checked_date": "2026-12-27",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Bắc Ninh",
+  "address_full": "Thôn Đền Giếng, xã Đồng Kỳ, Thành phố Bắc Ninh"
  },
  {
   "office_id": "07282-ubnd-1",
@@ -47508,6 +47653,35 @@
   "address_full": "số 227, TDP Đề Nắm, xã Yên Thế, Thành phố Bắc Ninh"
  },
  {
+  "office_id": "07288-hcc-1",
+  "level": "xa",
+  "province_code": "24",
+  "unit_code": "07288",
+  "unit_name": "Yên Thế",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Đề Nắm, xã Yên Thế",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "bn-tru-so-xa-2026",
+    "checked_date": "2026-12-27",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Bắc Ninh",
+  "address_full": "Thôn Đề Nắm, xã Yên Thế, Thành phố Bắc Ninh"
+ },
+ {
   "office_id": "07288-ubnd-1",
   "level": "xa",
   "province_code": "24",
@@ -47528,8 +47702,8 @@
   "notes": "",
   "provenance": {
    "address": {
-    "source_id": "trang-xa-24-2026",
-    "checked_date": "2026-12-23",
+    "source_id": "bn-tru-so-xa-2026",
+    "checked_date": "2026-12-27",
     "verification": "transcribed"
    },
    "phone": {
@@ -47576,6 +47750,64 @@
   "address_full": "thôn Hòa Bình, xã Bố Hạ, Thành phố Bắc Ninh"
  },
  {
+  "office_id": "07294-hcc-1",
+  "level": "xa",
+  "province_code": "24",
+  "unit_code": "07294",
+  "unit_name": "Bố Hạ",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Đồng Quán, phường Bố Hạ",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "bn-tru-so-xa-2026",
+    "checked_date": "2026-12-27",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Bắc Ninh",
+  "address_full": "Thôn Đồng Quán, phường Bố Hạ, Thành phố Bắc Ninh"
+ },
+ {
+  "office_id": "07294-ubnd-1",
+  "level": "xa",
+  "province_code": "24",
+  "unit_code": "07294",
+  "unit_name": "Bố Hạ",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Thôn Đồng Quán, phường Bố Hạ",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "bn-tru-so-xa-2026",
+    "checked_date": "2026-12-27",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Bắc Ninh",
+  "address_full": "Thôn Đồng Quán, phường Bố Hạ, Thành phố Bắc Ninh"
+ },
+ {
   "office_id": "07306-cong_an-1",
   "level": "xa",
   "province_code": "24",
@@ -47603,6 +47835,64 @@
   },
   "province_name": "Bắc Ninh",
   "address_full": "thôn Đanh, xã Nhã Nam, Thành phố Bắc Ninh"
+ },
+ {
+  "office_id": "07306-hcc-1",
+  "level": "xa",
+  "province_code": "24",
+  "unit_code": "07306",
+  "unit_name": "Nhã Nam",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Bãi Ban, xã Nhã Nam",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "bn-tru-so-xa-2026",
+    "checked_date": "2026-12-27",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Bắc Ninh",
+  "address_full": "Thôn Bãi Ban, xã Nhã Nam, Thành phố Bắc Ninh"
+ },
+ {
+  "office_id": "07306-ubnd-1",
+  "level": "xa",
+  "province_code": "24",
+  "unit_code": "07306",
+  "unit_name": "Nhã Nam",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Thôn Bãi Ban, xã Nhã Nam",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "bn-tru-so-xa-2026",
+    "checked_date": "2026-12-27",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Bắc Ninh",
+  "address_full": "Thôn Bãi Ban, xã Nhã Nam, Thành phố Bắc Ninh"
  },
  {
   "office_id": "07330-cong_an-1",
@@ -47634,6 +47924,64 @@
   "address_full": "thôn Sấu, xã Phúc Hòa, Thành phố Bắc Ninh"
  },
  {
+  "office_id": "07330-hcc-1",
+  "level": "xa",
+  "province_code": "24",
+  "unit_code": "07330",
+  "unit_name": "Phúc Hòa",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Lục Liễu trên, xã Phúc Hòa",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "bn-tru-so-xa-2026",
+    "checked_date": "2026-12-27",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Bắc Ninh",
+  "address_full": "Thôn Lục Liễu trên, xã Phúc Hòa, Thành phố Bắc Ninh"
+ },
+ {
+  "office_id": "07330-ubnd-1",
+  "level": "xa",
+  "province_code": "24",
+  "unit_code": "07330",
+  "unit_name": "Phúc Hòa",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Thôn Lục Liễu trên, xã Phúc Hòa",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "bn-tru-so-xa-2026",
+    "checked_date": "2026-12-27",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Bắc Ninh",
+  "address_full": "Thôn Lục Liễu trên, xã Phúc Hòa, Thành phố Bắc Ninh"
+ },
+ {
   "office_id": "07333-cong_an-1",
   "level": "xa",
   "province_code": "24",
@@ -47661,6 +48009,35 @@
   },
   "province_name": "Bắc Ninh",
   "address_full": "thôn Đài Sơn, xã Quang Trung, Thành phố Bắc Ninh"
+ },
+ {
+  "office_id": "07333-hcc-1",
+  "level": "xa",
+  "province_code": "24",
+  "unit_code": "07333",
+  "unit_name": "Quang Trung",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Trấn Thành, xã Quang Trung",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "bn-tru-so-xa-2026",
+    "checked_date": "2026-12-27",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Bắc Ninh",
+  "address_full": "Thôn Trấn Thành, xã Quang Trung, Thành phố Bắc Ninh"
  },
  {
   "office_id": "07333-ubnd-1",
@@ -47731,6 +48108,35 @@
   "address_full": "TDP Hợp Tiến, xã Tân Yên, Thành phố Bắc Ninh"
  },
  {
+  "office_id": "07339-hcc-1",
+  "level": "xa",
+  "province_code": "24",
+  "unit_code": "07339",
+  "unit_name": "Tân Yên",
+  "office_type": "hcc",
+  "name": "",
+  "address": "TDP Đồi Đỏ, xã Tân Yên",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "bn-tru-so-xa-2026",
+    "checked_date": "2026-12-27",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Bắc Ninh",
+  "address_full": "TDP Đồi Đỏ, xã Tân Yên, Thành phố Bắc Ninh"
+ },
+ {
   "office_id": "07339-ubnd-1",
   "level": "xa",
   "province_code": "24",
@@ -47792,6 +48198,35 @@
   },
   "province_name": "Bắc Ninh",
   "address_full": "thôn Đồi Giềng, xã Ngọc Thiện, Thành phố Bắc Ninh"
+ },
+ {
+  "office_id": "07351-hcc-1",
+  "level": "xa",
+  "province_code": "24",
+  "unit_code": "07351",
+  "unit_name": "Ngọc Thiện",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Đồng Khanh, xã Ngọc Thiện",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "bn-tru-so-xa-2026",
+    "checked_date": "2026-12-27",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Bắc Ninh",
+  "address_full": "Thôn Đồng Khanh, xã Ngọc Thiện, Thành phố Bắc Ninh"
  },
  {
   "office_id": "07351-ubnd-1",
@@ -47857,6 +48292,64 @@
   "address_full": "thôn Toàn Mỹ, xã Lạng Giang, Thành phố Bắc Ninh"
  },
  {
+  "office_id": "07375-hcc-1",
+  "level": "xa",
+  "province_code": "24",
+  "unit_code": "07375",
+  "unit_name": "Lạng Giang",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Toàn Mỹ, phường Lạng Giang",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "bn-tru-so-xa-2026",
+    "checked_date": "2026-12-27",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Bắc Ninh",
+  "address_full": "Thôn Toàn Mỹ, phường Lạng Giang, Thành phố Bắc Ninh"
+ },
+ {
+  "office_id": "07375-ubnd-1",
+  "level": "xa",
+  "province_code": "24",
+  "unit_code": "07375",
+  "unit_name": "Lạng Giang",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Thôn Toàn Mỹ, phường Lạng Giang",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "bn-tru-so-xa-2026",
+    "checked_date": "2026-12-27",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Bắc Ninh",
+  "address_full": "Thôn Toàn Mỹ, phường Lạng Giang, Thành phố Bắc Ninh"
+ },
+ {
   "office_id": "07381-cong_an-1",
   "level": "xa",
   "province_code": "24",
@@ -47886,6 +48379,64 @@
   "address_full": "thôn Sâu, xã Tiên Lục, Thành phố Bắc Ninh"
  },
  {
+  "office_id": "07381-hcc-1",
+  "level": "xa",
+  "province_code": "24",
+  "unit_code": "07381",
+  "unit_name": "Tiên Lục",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Đồng Quang, xã Tiên Lục",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "bn-tru-so-xa-2026",
+    "checked_date": "2026-12-27",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Bắc Ninh",
+  "address_full": "Thôn Đồng Quang, xã Tiên Lục, Thành phố Bắc Ninh"
+ },
+ {
+  "office_id": "07381-ubnd-1",
+  "level": "xa",
+  "province_code": "24",
+  "unit_code": "07381",
+  "unit_name": "Tiên Lục",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Thôn Bến Phà, xã Tiên Lục",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "bn-tru-so-xa-2026",
+    "checked_date": "2026-12-27",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Bắc Ninh",
+  "address_full": "Thôn Bến Phà, xã Tiên Lục, Thành phố Bắc Ninh"
+ },
+ {
   "office_id": "07399-cong_an-1",
   "level": "xa",
   "province_code": "24",
@@ -47913,6 +48464,35 @@
   },
   "province_name": "Bắc Ninh",
   "address_full": "thôn Kép 11, xã Kép, Thành phố Bắc Ninh"
+ },
+ {
+  "office_id": "07399-hcc-1",
+  "level": "xa",
+  "province_code": "24",
+  "unit_code": "07399",
+  "unit_name": "Kép",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Thanh Bình, phường Kép",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "bn-tru-so-xa-2026",
+    "checked_date": "2026-12-27",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Bắc Ninh",
+  "address_full": "Thôn Thanh Bình, phường Kép, Thành phố Bắc Ninh"
  },
  {
   "office_id": "07399-ubnd-1",
@@ -47978,6 +48558,35 @@
   "address_full": "thôn Hồng Giang, xã Mỹ Thái, Thành phố Bắc Ninh"
  },
  {
+  "office_id": "07420-hcc-1",
+  "level": "xa",
+  "province_code": "24",
+  "unit_code": "07420",
+  "unit_name": "Mỹ Thái",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Cầu Trong, xã Mỹ Thái",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "bn-tru-so-xa-2026",
+    "checked_date": "2026-12-27",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Bắc Ninh",
+  "address_full": "Thôn Cầu Trong, xã Mỹ Thái, Thành phố Bắc Ninh"
+ },
+ {
   "office_id": "07420-ubnd-1",
   "level": "xa",
   "province_code": "24",
@@ -47998,8 +48607,8 @@
   "notes": "",
   "provenance": {
    "address": {
-    "source_id": "trang-xa-24-2026",
-    "checked_date": "2026-12-23",
+    "source_id": "bn-tru-so-xa-2026",
+    "checked_date": "2026-12-27",
     "verification": "transcribed"
    },
    "website": {
@@ -48041,6 +48650,35 @@
   "address_full": "thôn Tiền, xã Tân Dĩnh, Thành phố Bắc Ninh"
  },
  {
+  "office_id": "07432-hcc-1",
+  "level": "xa",
+  "province_code": "24",
+  "unit_code": "07432",
+  "unit_name": "Tân Dĩnh",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Dĩnh Tân, xã Tân Dĩnh",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "bn-tru-so-xa-2026",
+    "checked_date": "2026-12-27",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Bắc Ninh",
+  "address_full": "Thôn Dĩnh Tân, xã Tân Dĩnh, Thành phố Bắc Ninh"
+ },
+ {
   "office_id": "07432-ubnd-1",
   "level": "xa",
   "province_code": "24",
@@ -48061,8 +48699,8 @@
   "notes": "",
   "provenance": {
    "address": {
-    "source_id": "trang-xa-24-2026",
-    "checked_date": "2026-12-23",
+    "source_id": "bn-tru-so-xa-2026",
+    "checked_date": "2026-12-27",
     "verification": "transcribed"
    },
    "website": {
@@ -48102,6 +48740,35 @@
   },
   "province_name": "Bắc Ninh",
   "address_full": "TDP Nhiêu Thị, xã Lục Nam, Thành phố Bắc Ninh"
+ },
+ {
+  "office_id": "07444-hcc-1",
+  "level": "xa",
+  "province_code": "24",
+  "unit_code": "07444",
+  "unit_name": "Lục Nam",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Bình Minh, phường Lục Nam",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "bn-tru-so-xa-2026",
+    "checked_date": "2026-12-27",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Bắc Ninh",
+  "address_full": "Thôn Bình Minh, phường Lục Nam, Thành phố Bắc Ninh"
  },
  {
   "office_id": "07444-ubnd-1",
@@ -48167,6 +48834,35 @@
   "address_full": "thôn Tân Tiến, xã Đông Phú, Thành phố Bắc Ninh"
  },
  {
+  "office_id": "07450-hcc-1",
+  "level": "xa",
+  "province_code": "24",
+  "unit_code": "07450",
+  "unit_name": "Đông Phú",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Quan 1, xã Đông Phú",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "bn-tru-so-xa-2026",
+    "checked_date": "2026-12-27",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Bắc Ninh",
+  "address_full": "Thôn Quan 1, xã Đông Phú, Thành phố Bắc Ninh"
+ },
+ {
   "office_id": "07450-ubnd-1",
   "level": "xa",
   "province_code": "24",
@@ -48230,6 +48926,64 @@
   "address_full": "thôn Thanh Giã 2, xã Bảo Đài, Thành phố Bắc Ninh"
  },
  {
+  "office_id": "07462-hcc-1",
+  "level": "xa",
+  "province_code": "24",
+  "unit_code": "07462",
+  "unit_name": "Bảo Đài",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Quê, xã Bảo Đài",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "bn-tru-so-xa-2026",
+    "checked_date": "2026-12-27",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Bắc Ninh",
+  "address_full": "Thôn Quê, xã Bảo Đài, Thành phố Bắc Ninh"
+ },
+ {
+  "office_id": "07462-ubnd-1",
+  "level": "xa",
+  "province_code": "24",
+  "unit_code": "07462",
+  "unit_name": "Bảo Đài",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Thôn Quê, xã Bảo Đài",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "bn-tru-so-xa-2026",
+    "checked_date": "2026-12-27",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Bắc Ninh",
+  "address_full": "Thôn Quê, xã Bảo Đài, Thành phố Bắc Ninh"
+ },
+ {
   "office_id": "07486-cong_an-1",
   "level": "xa",
   "province_code": "24",
@@ -48257,6 +49011,35 @@
   },
   "province_name": "Bắc Ninh",
   "address_full": "thôn Đồng Man, xã Nghĩa Phương, Thành phố Bắc Ninh"
+ },
+ {
+  "office_id": "07486-hcc-1",
+  "level": "xa",
+  "province_code": "24",
+  "unit_code": "07486",
+  "unit_name": "Nghĩa Phương",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Đồng Man, xã Nghĩa Phương",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Nguồn ghi thêm cơ sở: Thôn Chùa, xã Nghĩa Phương, thành phố Bắc Ninh",
+  "provenance": {
+   "address": {
+    "source_id": "bn-tru-so-xa-2026",
+    "checked_date": "2026-12-27",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Bắc Ninh",
+  "address_full": "Thôn Đồng Man, xã Nghĩa Phương, Thành phố Bắc Ninh"
  },
  {
   "office_id": "07486-ubnd-1",
@@ -48320,6 +49103,35 @@
   },
   "province_name": "Bắc Ninh",
   "address_full": "thôn Cầu Gỗ, xã Trường Sơn, Thành phố Bắc Ninh"
+ },
+ {
+  "office_id": "07489-hcc-1",
+  "level": "xa",
+  "province_code": "24",
+  "unit_code": "07489",
+  "unit_name": "Trường Sơn",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Bãi Gạo, xã Trường Sơn",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "bn-tru-so-xa-2026",
+    "checked_date": "2026-12-27",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Bắc Ninh",
+  "address_full": "Thôn Bãi Gạo, xã Trường Sơn, Thành phố Bắc Ninh"
  },
  {
   "office_id": "07489-ubnd-1",
@@ -48390,6 +49202,35 @@
   "address_full": "thôn Xóm Làng, xã Lục Sơn, Thành phố Bắc Ninh"
  },
  {
+  "office_id": "07492-hcc-1",
+  "level": "xa",
+  "province_code": "24",
+  "unit_code": "07492",
+  "unit_name": "Lục Sơn",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Xóm Làng, xã Lục Sơn",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "bn-tru-so-xa-2026",
+    "checked_date": "2026-12-27",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Bắc Ninh",
+  "address_full": "Thôn Xóm Làng, xã Lục Sơn, Thành phố Bắc Ninh"
+ },
+ {
   "office_id": "07492-ubnd-1",
   "level": "xa",
   "province_code": "24",
@@ -48410,8 +49251,8 @@
   "notes": "",
   "provenance": {
    "address": {
-    "source_id": "trang-xa-24-2026",
-    "checked_date": "2026-12-23",
+    "source_id": "bn-tru-so-xa-2026",
+    "checked_date": "2026-12-27",
     "verification": "transcribed"
    },
    "website": {
@@ -48451,6 +49292,35 @@
   },
   "province_name": "Bắc Ninh",
   "address_full": "thôn Lưu, xã Bắc Lũng, Thành phố Bắc Ninh"
+ },
+ {
+  "office_id": "07498-hcc-1",
+  "level": "xa",
+  "province_code": "24",
+  "unit_code": "07498",
+  "unit_name": "Bắc Lũng",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Đống Vừng xã Bắc Lũng",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Nguồn ghi thêm cơ sở: Thôn Lưu, xã Bắc Lũng, thành phố Bắc Ninh",
+  "provenance": {
+   "address": {
+    "source_id": "bn-tru-so-xa-2026",
+    "checked_date": "2026-12-27",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Bắc Ninh",
+  "address_full": "Thôn Đống Vừng xã Bắc Lũng, Thành phố Bắc Ninh"
  },
  {
   "office_id": "07498-ubnd-1",
@@ -48516,6 +49386,64 @@
   "address_full": "thôn Dăm, xã Cẩm Lý, Thành phố Bắc Ninh"
  },
  {
+  "office_id": "07519-hcc-1",
+  "level": "xa",
+  "province_code": "24",
+  "unit_code": "07519",
+  "unit_name": "Cẩm Lý",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Lịch Sơn, xã Cẩm Lý",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "bn-tru-so-xa-2026",
+    "checked_date": "2026-12-27",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Bắc Ninh",
+  "address_full": "Thôn Lịch Sơn, xã Cẩm Lý, Thành phố Bắc Ninh"
+ },
+ {
+  "office_id": "07519-ubnd-1",
+  "level": "xa",
+  "province_code": "24",
+  "unit_code": "07519",
+  "unit_name": "Cẩm Lý",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Thôn Lịch Sơn, xã Cẩm Lý",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "bn-tru-so-xa-2026",
+    "checked_date": "2026-12-27",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Bắc Ninh",
+  "address_full": "Thôn Lịch Sơn, xã Cẩm Lý, Thành phố Bắc Ninh"
+ },
+ {
   "office_id": "07525-cong_an-1",
   "level": "xa",
   "province_code": "24",
@@ -48538,6 +49466,35 @@
    "address": {
     "source_id": "bn-ca-99-2025",
     "checked_date": "2026-12-23",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Bắc Ninh",
+  "address_full": "TDP Trần Phú, phường Chũ, Thành phố Bắc Ninh"
+ },
+ {
+  "office_id": "07525-hcc-1",
+  "level": "xa",
+  "province_code": "24",
+  "unit_code": "07525",
+  "unit_name": "Chũ",
+  "office_type": "hcc",
+  "name": "",
+  "address": "TDP Trần Phú, phường Chũ",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "bn-tru-so-xa-2026",
+    "checked_date": "2026-12-27",
     "verification": "transcribed"
    }
   },
@@ -48613,6 +49570,35 @@
   "address_full": "thôn phố Chợ, xã Tân Sơn, Thành phố Bắc Ninh"
  },
  {
+  "office_id": "07531-hcc-1",
+  "level": "xa",
+  "province_code": "24",
+  "unit_code": "07531",
+  "unit_name": "Tân Sơn",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Phố Chợ, xã Tân Sơn",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "bn-tru-so-xa-2026",
+    "checked_date": "2026-12-27",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Bắc Ninh",
+  "address_full": "Thôn Phố Chợ, xã Tân Sơn, Thành phố Bắc Ninh"
+ },
+ {
   "office_id": "07531-ubnd-1",
   "level": "xa",
   "province_code": "24",
@@ -48681,6 +49667,35 @@
   "address_full": "thôn Cả, xã Sa Lý, Thành phố Bắc Ninh"
  },
  {
+  "office_id": "07534-hcc-1",
+  "level": "xa",
+  "province_code": "24",
+  "unit_code": "07534",
+  "unit_name": "Sa Lý",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Cả, xã Sa Lý",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Nguồn ghi thêm cơ sở: Thôn Xé Mòng, xã Sa Lý, thành phố Bắc Ninh",
+  "provenance": {
+   "address": {
+    "source_id": "bn-tru-so-xa-2026",
+    "checked_date": "2026-12-27",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Bắc Ninh",
+  "address_full": "Thôn Cả, xã Sa Lý, Thành phố Bắc Ninh"
+ },
+ {
   "office_id": "07534-ubnd-1",
   "level": "xa",
   "province_code": "24",
@@ -48698,11 +49713,11 @@
   "zalo": "",
   "working_hours": "",
   "reception_schedule": "",
-  "notes": "",
+  "notes": "Nguồn ghi thêm cơ sở: Thôn Xé Mòng, xã Sa Lý, thành phố Bắc Ninh",
   "provenance": {
    "address": {
-    "source_id": "trang-xa-24-2026",
-    "checked_date": "2026-12-23",
+    "source_id": "bn-tru-so-xa-2026",
+    "checked_date": "2026-12-27",
     "verification": "transcribed"
    },
    "website": {
@@ -48744,6 +49759,35 @@
   "address_full": "thôn Cầu Nhạc, xã Biên Sơn, Thành phố Bắc Ninh"
  },
  {
+  "office_id": "07537-hcc-1",
+  "level": "xa",
+  "province_code": "24",
+  "unit_code": "07537",
+  "unit_name": "Biên Sơn",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Cầu Nhạc, xã Biên Sơn",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "bn-tru-so-xa-2026",
+    "checked_date": "2026-12-27",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Bắc Ninh",
+  "address_full": "Thôn Cầu Nhạc, xã Biên Sơn, Thành phố Bắc Ninh"
+ },
+ {
   "office_id": "07537-ubnd-1",
   "level": "xa",
   "province_code": "24",
@@ -48764,8 +49808,8 @@
   "notes": "",
   "provenance": {
    "address": {
-    "source_id": "trang-xa-24-2026",
-    "checked_date": "2026-12-23",
+    "source_id": "bn-tru-so-xa-2026",
+    "checked_date": "2026-12-27",
     "verification": "transcribed"
    },
    "website": {
@@ -48807,6 +49851,64 @@
   "address_full": "thôn Khuôn Trang, xã Sơn Hải, Thành phố Bắc Ninh"
  },
  {
+  "office_id": "07543-hcc-1",
+  "level": "xa",
+  "province_code": "24",
+  "unit_code": "07543",
+  "unit_name": "Sơn Hải",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Khuôn Trang, xã Sơn Hải",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "bn-tru-so-xa-2026",
+    "checked_date": "2026-12-27",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Bắc Ninh",
+  "address_full": "Thôn Khuôn Trang, xã Sơn Hải, Thành phố Bắc Ninh"
+ },
+ {
+  "office_id": "07543-ubnd-1",
+  "level": "xa",
+  "province_code": "24",
+  "unit_code": "07543",
+  "unit_name": "Sơn Hải",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Thôn Khuôn Trang, xã Sơn Hải",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "bn-tru-so-xa-2026",
+    "checked_date": "2026-12-27",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Bắc Ninh",
+  "address_full": "Thôn Khuôn Trang, xã Sơn Hải, Thành phố Bắc Ninh"
+ },
+ {
   "office_id": "07552-cong_an-1",
   "level": "xa",
   "province_code": "24",
@@ -48836,6 +49938,35 @@
   "address_full": "thôn Tân Thành, xã Kiên Lao, Thành phố Bắc Ninh"
  },
  {
+  "office_id": "07552-hcc-1",
+  "level": "xa",
+  "province_code": "24",
+  "unit_code": "07552",
+  "unit_name": "Kiên Lao",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Cống, xã Kiên Lao",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "bn-tru-so-xa-2026",
+    "checked_date": "2026-12-27",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Bắc Ninh",
+  "address_full": "Thôn Cống, xã Kiên Lao, Thành phố Bắc Ninh"
+ },
+ {
   "office_id": "07552-ubnd-1",
   "level": "xa",
   "province_code": "24",
@@ -48856,8 +49987,8 @@
   "notes": "",
   "provenance": {
    "address": {
-    "source_id": "trang-xa-24-2026",
-    "checked_date": "2026-12-23",
+    "source_id": "bn-tru-so-xa-2026",
+    "checked_date": "2026-12-27",
     "verification": "transcribed"
    },
    "email": {
@@ -48902,6 +50033,35 @@
   },
   "province_name": "Bắc Ninh",
   "address_full": "thôn Thuận A, xã Biển Động, Thành phố Bắc Ninh"
+ },
+ {
+  "office_id": "07573-hcc-1",
+  "level": "xa",
+  "province_code": "24",
+  "unit_code": "07573",
+  "unit_name": "Biển Động",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Phố Biển, xã Biển Động",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "bn-tru-so-xa-2026",
+    "checked_date": "2026-12-27",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Bắc Ninh",
+  "address_full": "Thôn Phố Biển, xã Biển Động, Thành phố Bắc Ninh"
  },
  {
   "office_id": "07573-ubnd-1",
@@ -48972,6 +50132,35 @@
   "address_full": "thôn Hạ Long, xã Lục Ngạn, Thành phố Bắc Ninh"
  },
  {
+  "office_id": "07582-hcc-1",
+  "level": "xa",
+  "province_code": "24",
+  "unit_code": "07582",
+  "unit_name": "Lục Ngạn",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Mai Tô, xã Lục Ngạn",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "bn-tru-so-xa-2026",
+    "checked_date": "2026-12-27",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Bắc Ninh",
+  "address_full": "Thôn Mai Tô, xã Lục Ngạn, Thành phố Bắc Ninh"
+ },
+ {
   "office_id": "07582-ubnd-1",
   "level": "xa",
   "province_code": "24",
@@ -48992,8 +50181,8 @@
   "notes": "",
   "provenance": {
    "address": {
-    "source_id": "trang-xa-24-2026",
-    "checked_date": "2026-12-23",
+    "source_id": "bn-tru-so-xa-2026",
+    "checked_date": "2026-12-27",
     "verification": "transcribed"
    },
    "email": {
@@ -49038,6 +50227,35 @@
   },
   "province_name": "Bắc Ninh",
   "address_full": "thôn Xạ To, xã Đèo Gia, Thành phố Bắc Ninh"
+ },
+ {
+  "office_id": "07594-hcc-1",
+  "level": "xa",
+  "province_code": "24",
+  "unit_code": "07594",
+  "unit_name": "Đèo Gia",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Đồng Con 1, xã Đèo Gia",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Nguồn ghi thêm cơ sở: Thôn Xạ To, xã Đèo Gia, thành phố Bắc Ninh",
+  "provenance": {
+   "address": {
+    "source_id": "bn-tru-so-xa-2026",
+    "checked_date": "2026-12-27",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Bắc Ninh",
+  "address_full": "Thôn Đồng Con 1, xã Đèo Gia, Thành phố Bắc Ninh"
  },
  {
   "office_id": "07594-ubnd-1",
@@ -49108,6 +50326,64 @@
   "address_full": "thôn Tân Thành, xã Nam Dương, Thành phố Bắc Ninh"
  },
  {
+  "office_id": "07603-hcc-1",
+  "level": "xa",
+  "province_code": "24",
+  "unit_code": "07603",
+  "unit_name": "Nam Dương",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Bến Huyện, xã Nam Dương",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "bn-tru-so-xa-2026",
+    "checked_date": "2026-12-27",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Bắc Ninh",
+  "address_full": "Thôn Bến Huyện, xã Nam Dương, Thành phố Bắc Ninh"
+ },
+ {
+  "office_id": "07603-ubnd-1",
+  "level": "xa",
+  "province_code": "24",
+  "unit_code": "07603",
+  "unit_name": "Nam Dương",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Thôn Bến Huyện, xã Nam Dương",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "bn-tru-so-xa-2026",
+    "checked_date": "2026-12-27",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Bắc Ninh",
+  "address_full": "Thôn Bến Huyện, xã Nam Dương, Thành phố Bắc Ninh"
+ },
+ {
   "office_id": "07612-cong_an-1",
   "level": "xa",
   "province_code": "24",
@@ -49137,6 +50413,64 @@
   "address_full": "TDP Ngọc Lương, phường Phượng Sơn, Thành phố Bắc Ninh"
  },
  {
+  "office_id": "07612-hcc-1",
+  "level": "xa",
+  "province_code": "24",
+  "unit_code": "07612",
+  "unit_name": "Phượng Sơn",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Số 96, TDP Kim 1, phường Phượng Sơn",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "bn-tru-so-xa-2026",
+    "checked_date": "2026-12-27",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Bắc Ninh",
+  "address_full": "Số 96, TDP Kim 1, phường Phượng Sơn, Thành phố Bắc Ninh"
+ },
+ {
+  "office_id": "07612-ubnd-1",
+  "level": "xa",
+  "province_code": "24",
+  "unit_code": "07612",
+  "unit_name": "Phượng Sơn",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Số 96, TDP Kim 1, phường Phượng Sơn",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "bn-tru-so-xa-2026",
+    "checked_date": "2026-12-27",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Bắc Ninh",
+  "address_full": "Số 96, TDP Kim 1, phường Phượng Sơn, Thành phố Bắc Ninh"
+ },
+ {
   "office_id": "07615-cong_an-1",
   "level": "xa",
   "province_code": "24",
@@ -49164,6 +50498,35 @@
   },
   "province_name": "Bắc Ninh",
   "address_full": "TDP 3, xã Sơn Động, Thành phố Bắc Ninh"
+ },
+ {
+  "office_id": "07615-hcc-1",
+  "level": "xa",
+  "province_code": "24",
+  "unit_code": "07615",
+  "unit_name": "Sơn Động",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn số 1, xã Sơn Động",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "bn-tru-so-xa-2026",
+    "checked_date": "2026-12-27",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Bắc Ninh",
+  "address_full": "Thôn số 1, xã Sơn Động, Thành phố Bắc Ninh"
  },
  {
   "office_id": "07615-ubnd-1",
@@ -49234,6 +50597,64 @@
   "address_full": "TDP Đoàn Kết, xã Tây Yên Tử, Thành phố Bắc Ninh"
  },
  {
+  "office_id": "07616-hcc-1",
+  "level": "xa",
+  "province_code": "24",
+  "unit_code": "07616",
+  "unit_name": "Tây Yên Tử",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Đoàn Kết, xã Tây Yên Tử",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "bn-tru-so-xa-2026",
+    "checked_date": "2026-12-27",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Bắc Ninh",
+  "address_full": "Thôn Đoàn Kết, xã Tây Yên Tử, Thành phố Bắc Ninh"
+ },
+ {
+  "office_id": "07616-ubnd-1",
+  "level": "xa",
+  "province_code": "24",
+  "unit_code": "07616",
+  "unit_name": "Tây Yên Tử",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Thôn Đoàn Kết, xã Tây Yên Tử",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "bn-tru-so-xa-2026",
+    "checked_date": "2026-12-27",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Bắc Ninh",
+  "address_full": "Thôn Đoàn Kết, xã Tây Yên Tử, Thành phố Bắc Ninh"
+ },
+ {
   "office_id": "07621-cong_an-1",
   "level": "xa",
   "province_code": "24",
@@ -49263,6 +50684,35 @@
   "address_full": "thôn Phe, xã Vân Sơn, Thành phố Bắc Ninh"
  },
  {
+  "office_id": "07621-hcc-1",
+  "level": "xa",
+  "province_code": "24",
+  "unit_code": "07621",
+  "unit_name": "Vân Sơn",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Phe, xã Vân Sơn",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "bn-tru-so-xa-2026",
+    "checked_date": "2026-12-27",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Bắc Ninh",
+  "address_full": "Thôn Phe, xã Vân Sơn, Thành phố Bắc Ninh"
+ },
+ {
   "office_id": "07621-ubnd-1",
   "level": "xa",
   "province_code": "24",
@@ -49283,8 +50733,8 @@
   "notes": "",
   "provenance": {
    "address": {
-    "source_id": "trang-xa-24-2026",
-    "checked_date": "2026-12-23",
+    "source_id": "bn-tru-so-xa-2026",
+    "checked_date": "2026-12-27",
     "verification": "transcribed"
    },
    "website": {
@@ -49326,6 +50776,35 @@
   "address_full": "thôn Mới, xã Đại Sơn, Thành phố Bắc Ninh"
  },
  {
+  "office_id": "07627-hcc-1",
+  "level": "xa",
+  "province_code": "24",
+  "unit_code": "07627",
+  "unit_name": "Đại Sơn",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Khuân Cầu, xã Đại Sơn",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "bn-tru-so-xa-2026",
+    "checked_date": "2026-12-27",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Bắc Ninh",
+  "address_full": "Thôn Khuân Cầu, xã Đại Sơn, Thành phố Bắc Ninh"
+ },
+ {
   "office_id": "07627-ubnd-1",
   "level": "xa",
   "province_code": "24",
@@ -49346,8 +50825,8 @@
   "notes": "",
   "provenance": {
    "address": {
-    "source_id": "trang-xa-24-2026",
-    "checked_date": "2026-12-23",
+    "source_id": "bn-tru-so-xa-2026",
+    "checked_date": "2026-12-27",
     "verification": "transcribed"
    },
    "website": {
@@ -49389,6 +50868,64 @@
   "address_full": "thôn Cẩm Đàn, xã Yên Định, Thành phố Bắc Ninh"
  },
  {
+  "office_id": "07642-hcc-1",
+  "level": "xa",
+  "province_code": "24",
+  "unit_code": "07642",
+  "unit_name": "Yên Định",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Cẩm Đàn, xã Yên Định",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "bn-tru-so-xa-2026",
+    "checked_date": "2026-12-27",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Bắc Ninh",
+  "address_full": "Thôn Cẩm Đàn, xã Yên Định, Thành phố Bắc Ninh"
+ },
+ {
+  "office_id": "07642-ubnd-1",
+  "level": "xa",
+  "province_code": "24",
+  "unit_code": "07642",
+  "unit_name": "Yên Định",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Thôn Cẩm Đàn, xã Yên Định",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "bn-tru-so-xa-2026",
+    "checked_date": "2026-12-27",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Bắc Ninh",
+  "address_full": "Thôn Cẩm Đàn, xã Yên Định, Thành phố Bắc Ninh"
+ },
+ {
   "office_id": "07654-cong_an-1",
   "level": "xa",
   "province_code": "24",
@@ -49418,6 +50955,35 @@
   "address_full": "thôn Biểng, xã An Lạc, Thành phố Bắc Ninh"
  },
  {
+  "office_id": "07654-hcc-1",
+  "level": "xa",
+  "province_code": "24",
+  "unit_code": "07654",
+  "unit_name": "An Lạc",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Chung Sơn, xã An Lạc",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "bn-tru-so-xa-2026",
+    "checked_date": "2026-12-27",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Bắc Ninh",
+  "address_full": "Thôn Chung Sơn, xã An Lạc, Thành phố Bắc Ninh"
+ },
+ {
   "office_id": "07654-ubnd-1",
   "level": "xa",
   "province_code": "24",
@@ -49438,8 +51004,8 @@
   "notes": "",
   "provenance": {
    "address": {
-    "source_id": "trang-xa-24-2026",
-    "checked_date": "2026-12-23",
+    "source_id": "bn-tru-so-xa-2026",
+    "checked_date": "2026-12-27",
     "verification": "transcribed"
    },
    "phone": {
@@ -49491,6 +51057,35 @@
   "address_full": "thôn Linh Phú, xã Tuấn Đạo, Thành phố Bắc Ninh"
  },
  {
+  "office_id": "07663-hcc-1",
+  "level": "xa",
+  "province_code": "24",
+  "unit_code": "07663",
+  "unit_name": "Tuấn Đạo",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Linh Phú, xã Tuấn Đạo",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "bn-tru-so-xa-2026",
+    "checked_date": "2026-12-27",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Bắc Ninh",
+  "address_full": "Thôn Linh Phú, xã Tuấn Đạo, Thành phố Bắc Ninh"
+ },
+ {
   "office_id": "07663-ubnd-1",
   "level": "xa",
   "province_code": "24",
@@ -49511,8 +51106,8 @@
   "notes": "",
   "provenance": {
    "address": {
-    "source_id": "trang-xa-24-2026",
-    "checked_date": "2026-12-23",
+    "source_id": "bn-tru-so-xa-2026",
+    "checked_date": "2026-12-27",
     "verification": "transcribed"
    },
    "email": {
@@ -49557,6 +51152,35 @@
   },
   "province_name": "Bắc Ninh",
   "address_full": "thôn Thanh Hương, xã Dương Hưu, Thành phố Bắc Ninh"
+ },
+ {
+  "office_id": "07672-hcc-1",
+  "level": "xa",
+  "province_code": "24",
+  "unit_code": "07672",
+  "unit_name": "Dương Hưu",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Thanh Hương, xã Dương Hưu",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "bn-tru-so-xa-2026",
+    "checked_date": "2026-12-27",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Bắc Ninh",
+  "address_full": "Thôn Thanh Hương, xã Dương Hưu, Thành phố Bắc Ninh"
  },
  {
   "office_id": "07672-ubnd-1",
@@ -49620,6 +51244,35 @@
   },
   "province_name": "Bắc Ninh",
   "address_full": "TDP 2, phường Yên Dũng, Thành phố Bắc Ninh"
+ },
+ {
+  "office_id": "07681-hcc-1",
+  "level": "xa",
+  "province_code": "24",
+  "unit_code": "07681",
+  "unit_name": "Yên Dũng",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Tổ dân phố 4, phường Yên Dũng",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "bn-tru-so-xa-2026",
+    "checked_date": "2026-12-27",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Bắc Ninh",
+  "address_full": "Tổ dân phố 4, phường Yên Dũng, Thành phố Bắc Ninh"
  },
  {
   "office_id": "07681-ubnd-1",
@@ -49690,6 +51343,35 @@
   "address_full": "TDP Hương, phường Tân An, Thành phố Bắc Ninh"
  },
  {
+  "office_id": "07682-hcc-1",
+  "level": "xa",
+  "province_code": "24",
+  "unit_code": "07682",
+  "unit_name": "Tân An",
+  "office_type": "hcc",
+  "name": "",
+  "address": "TDP Tân Sơn, phường Tân An",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "bn-tru-so-xa-2026",
+    "checked_date": "2026-12-27",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Bắc Ninh",
+  "address_full": "TDP Tân Sơn, phường Tân An, Thành phố Bắc Ninh"
+ },
+ {
   "office_id": "07682-ubnd-1",
   "level": "xa",
   "province_code": "24",
@@ -49756,6 +51438,35 @@
   },
   "province_name": "Bắc Ninh",
   "address_full": "TDP Liên Sơn, phường Tiền Phong, Thành phố Bắc Ninh"
+ },
+ {
+  "office_id": "07696-hcc-1",
+  "level": "xa",
+  "province_code": "24",
+  "unit_code": "07696",
+  "unit_name": "Tiền Phong",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Tổ dân phố Chùa, phường Tiền Phong",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "bn-tru-so-xa-2026",
+    "checked_date": "2026-12-27",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Bắc Ninh",
+  "address_full": "Tổ dân phố Chùa, phường Tiền Phong, Thành phố Bắc Ninh"
  },
  {
   "office_id": "07696-ubnd-1",
@@ -49826,6 +51537,64 @@
   "address_full": "TDP Hấn, phường Tân Tiến, Thành phố Bắc Ninh"
  },
  {
+  "office_id": "07699-hcc-1",
+  "level": "xa",
+  "province_code": "24",
+  "unit_code": "07699",
+  "unit_name": "Tân Tiến",
+  "office_type": "hcc",
+  "name": "",
+  "address": "TDP Văn Sơn, phường Tân Tiến",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "bn-tru-so-xa-2026",
+    "checked_date": "2026-12-27",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Bắc Ninh",
+  "address_full": "TDP Văn Sơn, phường Tân Tiến, Thành phố Bắc Ninh"
+ },
+ {
+  "office_id": "07699-ubnd-1",
+  "level": "xa",
+  "province_code": "24",
+  "unit_code": "07699",
+  "unit_name": "Tân Tiến",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "TDP Văn Sơn, phường Tân Tiến",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "bn-tru-so-xa-2026",
+    "checked_date": "2026-12-27",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Bắc Ninh",
+  "address_full": "TDP Văn Sơn, phường Tân Tiến, Thành phố Bắc Ninh"
+ },
+ {
   "office_id": "07735-cong_an-1",
   "level": "xa",
   "province_code": "24",
@@ -49855,6 +51624,64 @@
   "address_full": "thôn Việt Thắng Làng, xã Đồng Việt, Thành phố Bắc Ninh"
  },
  {
+  "office_id": "07735-hcc-1",
+  "level": "xa",
+  "province_code": "24",
+  "unit_code": "07735",
+  "unit_name": "Đồng Việt",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Đường, xã Đồng Việt",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "bn-tru-so-xa-2026",
+    "checked_date": "2026-12-27",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Bắc Ninh",
+  "address_full": "Thôn Đường, xã Đồng Việt, Thành phố Bắc Ninh"
+ },
+ {
+  "office_id": "07735-ubnd-1",
+  "level": "xa",
+  "province_code": "24",
+  "unit_code": "07735",
+  "unit_name": "Đồng Việt",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Thôn Đường, xã Đồng Việt",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "bn-tru-so-xa-2026",
+    "checked_date": "2026-12-27",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Bắc Ninh",
+  "address_full": "Thôn Đường, xã Đồng Việt, Thành phố Bắc Ninh"
+ },
+ {
   "office_id": "07738-cong_an-1",
   "level": "xa",
   "province_code": "24",
@@ -49882,6 +51709,35 @@
   },
   "province_name": "Bắc Ninh",
   "address_full": "TDP 7, phường Cảnh Thụy, Thành phố Bắc Ninh"
+ },
+ {
+  "office_id": "07738-hcc-1",
+  "level": "xa",
+  "province_code": "24",
+  "unit_code": "07738",
+  "unit_name": "Cảnh Thụy",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Tổ dân phố Bẩy, phường Cảnh Thụy",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "bn-tru-so-xa-2026",
+    "checked_date": "2026-12-27",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Bắc Ninh",
+  "address_full": "Tổ dân phố Bẩy, phường Cảnh Thụy, Thành phố Bắc Ninh"
  },
  {
   "office_id": "07738-ubnd-1",
@@ -49952,6 +51808,35 @@
   "address_full": "TDP Hà, phường Tự Lạn, Thành phố Bắc Ninh"
  },
  {
+  "office_id": "07774-hcc-1",
+  "level": "xa",
+  "province_code": "24",
+  "unit_code": "07774",
+  "unit_name": "Tự Lạn",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Xuân Lạn, phường Tự Lạn",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "bn-tru-so-xa-2026",
+    "checked_date": "2026-12-27",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Bắc Ninh",
+  "address_full": "Thôn Xuân Lạn, phường Tự Lạn, Thành phố Bắc Ninh"
+ },
+ {
   "office_id": "07774-ubnd-1",
   "level": "xa",
   "province_code": "24",
@@ -50020,6 +51905,35 @@
   "address_full": "số 437, TDP 2, phường Việt Yên, Thành phố Bắc Ninh"
  },
  {
+  "office_id": "07777-hcc-1",
+  "level": "xa",
+  "province_code": "24",
+  "unit_code": "07777",
+  "unit_name": "Việt Yên",
+  "office_type": "hcc",
+  "name": "",
+  "address": "TDP số I, phường Việt Yên",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "bn-tru-so-xa-2026",
+    "checked_date": "2026-12-27",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Bắc Ninh",
+  "address_full": "TDP số I, phường Việt Yên, Thành phố Bắc Ninh"
+ },
+ {
   "office_id": "07777-ubnd-1",
   "level": "xa",
   "province_code": "24",
@@ -50081,6 +51995,35 @@
   },
   "province_name": "Bắc Ninh",
   "address_full": "số 68, TDP Nam Ngạn, phường Nếnh, Thành phố Bắc Ninh"
+ },
+ {
+  "office_id": "07795-hcc-1",
+  "level": "xa",
+  "province_code": "24",
+  "unit_code": "07795",
+  "unit_name": "Nếnh",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Tổ dân phố Hoàng Mai 1, phường Nếnh",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Nguồn ghi thêm cơ sở: Tổ dân phố Trung Đồng, phường Nếnh, thành phố Bắc Ninh",
+  "provenance": {
+   "address": {
+    "source_id": "bn-tru-so-xa-2026",
+    "checked_date": "2026-12-27",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Bắc Ninh",
+  "address_full": "Tổ dân phố Hoàng Mai 1, phường Nếnh, Thành phố Bắc Ninh"
  },
  {
   "office_id": "07795-ubnd-1",
@@ -50151,6 +52094,35 @@
   "address_full": "TDP Nhẫm Chợ, phường Vân Hà, Thành phố Bắc Ninh"
  },
  {
+  "office_id": "07798-hcc-1",
+  "level": "xa",
+  "province_code": "24",
+  "unit_code": "07798",
+  "unit_name": "Vân Hà",
+  "office_type": "hcc",
+  "name": "",
+  "address": "TDP Mai Vũ, phường Vân Hà",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "bn-tru-so-xa-2026",
+    "checked_date": "2026-12-27",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Bắc Ninh",
+  "address_full": "TDP Mai Vũ, phường Vân Hà, Thành phố Bắc Ninh"
+ },
+ {
   "office_id": "07798-ubnd-1",
   "level": "xa",
   "province_code": "24",
@@ -50217,6 +52189,35 @@
   },
   "province_name": "Bắc Ninh",
   "address_full": "thôn Ngọc Thành 2, xã Hoàng Vân, Thành phố Bắc Ninh"
+ },
+ {
+  "office_id": "07822-hcc-1",
+  "level": "xa",
+  "province_code": "24",
+  "unit_code": "07822",
+  "unit_name": "Hoàng Vân",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Ngọc Thành 2, xã Hoàng Vân",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "bn-tru-so-xa-2026",
+    "checked_date": "2026-12-27",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Bắc Ninh",
+  "address_full": "Thôn Ngọc Thành 2, xã Hoàng Vân, Thành phố Bắc Ninh"
  },
  {
   "office_id": "07822-ubnd-1",
@@ -50287,6 +52288,35 @@
   "address_full": "thôn Đông Ngàn, xã Hiệp Hòa, Thành phố Bắc Ninh"
  },
  {
+  "office_id": "07840-hcc-1",
+  "level": "xa",
+  "province_code": "24",
+  "unit_code": "07840",
+  "unit_name": "Hiệp Hòa",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn số 1, phường Hiệp Hòa",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "bn-tru-so-xa-2026",
+    "checked_date": "2026-12-27",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Bắc Ninh",
+  "address_full": "Thôn số 1, phường Hiệp Hòa, Thành phố Bắc Ninh"
+ },
+ {
   "office_id": "07840-ubnd-1",
   "level": "xa",
   "province_code": "24",
@@ -50348,6 +52378,35 @@
   },
   "province_name": "Bắc Ninh",
   "address_full": "thôn Gò Pháo, xã Hợp Thịnh, Thành phố Bắc Ninh"
+ },
+ {
+  "office_id": "07864-hcc-1",
+  "level": "xa",
+  "province_code": "24",
+  "unit_code": "07864",
+  "unit_name": "Hợp Thịnh",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Hòa Tiến, xã Hợp Thịnh",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "bn-tru-so-xa-2026",
+    "checked_date": "2026-12-27",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Bắc Ninh",
+  "address_full": "Thôn Hòa Tiến, xã Hợp Thịnh, Thành phố Bắc Ninh"
  },
  {
   "office_id": "07864-ubnd-1",
@@ -50421,6 +52480,35 @@
   },
   "province_name": "Bắc Ninh",
   "address_full": "thôn Ngọ Xá, xã Xuân Cẩm, Thành phố Bắc Ninh"
+ },
+ {
+  "office_id": "07870-hcc-1",
+  "level": "xa",
+  "province_code": "24",
+  "unit_code": "07870",
+  "unit_name": "Xuân Cẩm",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Đông Lâm, xã Xuân Cẩm",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "bn-tru-so-xa-2026",
+    "checked_date": "2026-12-27",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Bắc Ninh",
+  "address_full": "Thôn Đông Lâm, xã Xuân Cẩm, Thành phố Bắc Ninh"
  },
  {
   "office_id": "07870-ubnd-1",
@@ -54932,6 +57020,35 @@
   "address_full": "số 628 Hoàng Quốc Việt, phường Vũ Ninh, Thành phố Bắc Ninh"
  },
  {
+  "office_id": "09169-hcc-1",
+  "level": "xa",
+  "province_code": "24",
+  "unit_code": "09169",
+  "unit_name": "Vũ Ninh",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Số 25, đường Kinh Dương Vương, phường Vũ Ninh",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "bn-tru-so-xa-2026",
+    "checked_date": "2026-12-27",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Bắc Ninh",
+  "address_full": "Số 25, đường Kinh Dương Vương, phường Vũ Ninh, Thành phố Bắc Ninh"
+ },
+ {
   "office_id": "09169-ubnd-1",
   "level": "xa",
   "province_code": "24",
@@ -54952,8 +57069,8 @@
   "notes": "",
   "provenance": {
    "address": {
-    "source_id": "trang-xa-24-2026",
-    "checked_date": "2026-12-23",
+    "source_id": "bn-tru-so-xa-2026",
+    "checked_date": "2026-12-27",
     "verification": "transcribed"
    },
    "email": {
@@ -54998,6 +57115,35 @@
   },
   "province_name": "Bắc Ninh",
   "address_full": "số 14 đường Lý Thái Tổ, phường Kinh Bắc, Thành phố Bắc Ninh"
+ },
+ {
+  "office_id": "09187-hcc-1",
+  "level": "xa",
+  "province_code": "24",
+  "unit_code": "09187",
+  "unit_name": "Kinh Bắc",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Đường Kinh Dương Vương, phường Kinh Bắc",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "bn-tru-so-xa-2026",
+    "checked_date": "2026-12-27",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Bắc Ninh",
+  "address_full": "Đường Kinh Dương Vương, phường Kinh Bắc, Thành phố Bắc Ninh"
  },
  {
   "office_id": "09187-ubnd-1",
@@ -55068,6 +57214,64 @@
   "address_full": "đường Nguyễn Văn Cừ, phường Võ Cường, Thành phố Bắc Ninh"
  },
  {
+  "office_id": "09190-hcc-1",
+  "level": "xa",
+  "province_code": "24",
+  "unit_code": "09190",
+  "unit_name": "Võ Cường",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Đường Lê Thái Tổ, phường Võ Cường",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "bn-tru-so-xa-2026",
+    "checked_date": "2026-12-27",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Bắc Ninh",
+  "address_full": "Đường Lê Thái Tổ, phường Võ Cường, Thành phố Bắc Ninh"
+ },
+ {
+  "office_id": "09190-ubnd-1",
+  "level": "xa",
+  "province_code": "24",
+  "unit_code": "09190",
+  "unit_name": "Võ Cường",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Đường Lê Thái Tổ, phường Võ Cường",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "bn-tru-so-xa-2026",
+    "checked_date": "2026-12-27",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Bắc Ninh",
+  "address_full": "Đường Lê Thái Tổ, phường Võ Cường, Thành phố Bắc Ninh"
+ },
+ {
   "office_id": "09193-cong_an-1",
   "level": "xa",
   "province_code": "24",
@@ -55095,6 +57299,64 @@
   },
   "province_name": "Bắc Ninh",
   "address_full": "đường Nguyễn Bỉnh Khiêm, xã Yên Phong, Thành phố Bắc Ninh"
+ },
+ {
+  "office_id": "09193-hcc-1",
+  "level": "xa",
+  "province_code": "24",
+  "unit_code": "09193",
+  "unit_name": "Yên Phong",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Khu đô thị mới, phường Yên Phong",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "bn-tru-so-xa-2026",
+    "checked_date": "2026-12-27",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Bắc Ninh",
+  "address_full": "Khu đô thị mới, phường Yên Phong, Thành phố Bắc Ninh"
+ },
+ {
+  "office_id": "09193-ubnd-1",
+  "level": "xa",
+  "province_code": "24",
+  "unit_code": "09193",
+  "unit_name": "Yên Phong",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Đường Nguyễn Bỉnh Khiêm, Khu đô thị mới phường Yên Phong",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "bn-tru-so-xa-2026",
+    "checked_date": "2026-12-27",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Bắc Ninh",
+  "address_full": "Đường Nguyễn Bỉnh Khiêm, Khu đô thị mới phường Yên Phong, Thành phố Bắc Ninh"
  },
  {
   "office_id": "09202-cong_an-1",
@@ -55126,6 +57388,64 @@
   "address_full": "thôn Yên Hậu, xã Tam Giang, Thành phố Bắc Ninh"
  },
  {
+  "office_id": "09202-hcc-1",
+  "level": "xa",
+  "province_code": "24",
+  "unit_code": "09202",
+  "unit_name": "Tam Giang",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Nguyệt Cầu, xã Tam Giang",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "bn-tru-so-xa-2026",
+    "checked_date": "2026-12-27",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Bắc Ninh",
+  "address_full": "Thôn Nguyệt Cầu, xã Tam Giang, Thành phố Bắc Ninh"
+ },
+ {
+  "office_id": "09202-ubnd-1",
+  "level": "xa",
+  "province_code": "24",
+  "unit_code": "09202",
+  "unit_name": "Tam Giang",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Thôn Nguyệt Cầu, xã Tam Giang",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "bn-tru-so-xa-2026",
+    "checked_date": "2026-12-27",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Bắc Ninh",
+  "address_full": "Thôn Nguyệt Cầu, xã Tam Giang, Thành phố Bắc Ninh"
+ },
+ {
   "office_id": "09205-cong_an-1",
   "level": "xa",
   "province_code": "24",
@@ -55155,6 +57475,35 @@
   "address_full": "thôn Chân Lạc, xã Yên Trung, Thành phố Bắc Ninh"
  },
  {
+  "office_id": "09205-hcc-1",
+  "level": "xa",
+  "province_code": "24",
+  "unit_code": "09205",
+  "unit_name": "Yên Trung",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Thân Thượng, xã Yên Trung",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "bn-tru-so-xa-2026",
+    "checked_date": "2026-12-27",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Bắc Ninh",
+  "address_full": "Thôn Thân Thượng, xã Yên Trung, Thành phố Bắc Ninh"
+ },
+ {
   "office_id": "09205-ubnd-1",
   "level": "xa",
   "province_code": "24",
@@ -55175,8 +57524,8 @@
   "notes": "",
   "provenance": {
    "address": {
-    "source_id": "trang-xa-24-2026",
-    "checked_date": "2026-12-23",
+    "source_id": "bn-tru-so-xa-2026",
+    "checked_date": "2026-12-27",
     "verification": "transcribed"
    },
    "phone": {
@@ -55226,6 +57575,35 @@
   },
   "province_name": "Bắc Ninh",
   "address_full": "thôn Phong Xá, xã Tam Đa, Thành phố Bắc Ninh"
+ },
+ {
+  "office_id": "09208-hcc-1",
+  "level": "xa",
+  "province_code": "24",
+  "unit_code": "09208",
+  "unit_name": "Tam Đa",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Thiểm Xuyên, xã Tam Đa",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "bn-tru-so-xa-2026",
+    "checked_date": "2026-12-27",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Bắc Ninh",
+  "address_full": "Thôn Thiểm Xuyên, xã Tam Đa, Thành phố Bắc Ninh"
  },
  {
   "office_id": "09208-ubnd-1",
@@ -55291,6 +57669,64 @@
   "address_full": "thôn Thọ Khê, xã Văn Môn, Thành phố Bắc Ninh"
  },
  {
+  "office_id": "09238-hcc-1",
+  "level": "xa",
+  "province_code": "24",
+  "unit_code": "09238",
+  "unit_name": "Văn Môn",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Quan Độ, xã Văn Môn",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "bn-tru-so-xa-2026",
+    "checked_date": "2026-12-27",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Bắc Ninh",
+  "address_full": "Thôn Quan Độ, xã Văn Môn, Thành phố Bắc Ninh"
+ },
+ {
+  "office_id": "09238-ubnd-1",
+  "level": "xa",
+  "province_code": "24",
+  "unit_code": "09238",
+  "unit_name": "Văn Môn",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Thôn Quan Độ, xã Văn Môn",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "bn-tru-so-xa-2026",
+    "checked_date": "2026-12-27",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Bắc Ninh",
+  "address_full": "Thôn Quan Độ, xã Văn Môn, Thành phố Bắc Ninh"
+ },
+ {
   "office_id": "09247-cong_an-1",
   "level": "xa",
   "province_code": "24",
@@ -55318,6 +57754,35 @@
   },
   "province_name": "Bắc Ninh",
   "address_full": "đường Trần Hưng Đạo, khu 3, phường Quế Võ, Thành phố Bắc Ninh"
+ },
+ {
+  "office_id": "09247-hcc-1",
+  "level": "xa",
+  "province_code": "24",
+  "unit_code": "09247",
+  "unit_name": "Quế Võ",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Đường Nguyễn Phong Sắc, phường Quế Võ",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "bn-tru-so-xa-2026",
+    "checked_date": "2026-12-27",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Bắc Ninh",
+  "address_full": "Đường Nguyễn Phong Sắc, phường Quế Võ, Thành phố Bắc Ninh"
  },
  {
   "office_id": "09247-ubnd-1",
@@ -55381,6 +57846,35 @@
   },
   "province_name": "Bắc Ninh",
   "address_full": "khu phố Bất Phí, phường Nhân Hòa, Thành phố Bắc Ninh"
+ },
+ {
+  "office_id": "09253-hcc-1",
+  "level": "xa",
+  "province_code": "24",
+  "unit_code": "09253",
+  "unit_name": "Nhân Hòa",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Khu phố Liễn Thượng, phường Nhân Hoà",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "bn-tru-so-xa-2026",
+    "checked_date": "2026-12-27",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Bắc Ninh",
+  "address_full": "Khu phố Liễn Thượng, phường Nhân Hoà, Thành phố Bắc Ninh"
  },
  {
   "office_id": "09253-ubnd-1",
@@ -55451,6 +57945,35 @@
   "address_full": "đường gom quốc lộ 18, khu phố Giang Liễu, phường Phương Liễu, Thành phố Bắc Ninh"
  },
  {
+  "office_id": "09265-hcc-1",
+  "level": "xa",
+  "province_code": "24",
+  "unit_code": "09265",
+  "unit_name": "Phương Liễu",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Khu phố Giang Liễu, phường Phương Liễu",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "bn-tru-so-xa-2026",
+    "checked_date": "2026-12-27",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Bắc Ninh",
+  "address_full": "Khu phố Giang Liễu, phường Phương Liễu, Thành phố Bắc Ninh"
+ },
+ {
   "office_id": "09265-ubnd-1",
   "level": "xa",
   "province_code": "24",
@@ -55519,6 +58042,35 @@
   "address_full": "đường Tam Giang, phường Nam Sơn, Thành phố Bắc Ninh"
  },
  {
+  "office_id": "09286-hcc-1",
+  "level": "xa",
+  "province_code": "24",
+  "unit_code": "09286",
+  "unit_name": "Nam Sơn",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Số 9, đường Hàm Long, khu Thái Bảo, phường Nam Sơn",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "bn-tru-so-xa-2026",
+    "checked_date": "2026-12-27",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Bắc Ninh",
+  "address_full": "Số 9, đường Hàm Long, khu Thái Bảo, phường Nam Sơn, Thành phố Bắc Ninh"
+ },
+ {
   "office_id": "09286-ubnd-1",
   "level": "xa",
   "province_code": "24",
@@ -55539,8 +58091,8 @@
   "notes": "",
   "provenance": {
    "address": {
-    "source_id": "trang-xa-24-2026",
-    "checked_date": "2026-12-23",
+    "source_id": "bn-tru-so-xa-2026",
+    "checked_date": "2026-12-27",
     "verification": "transcribed"
    },
    "email": {
@@ -55585,6 +58137,35 @@
   },
   "province_name": "Bắc Ninh",
   "address_full": "thôn Vệ Xá, xã Phù Lãng, Thành phố Bắc Ninh"
+ },
+ {
+  "office_id": "09292-hcc-1",
+  "level": "xa",
+  "province_code": "24",
+  "unit_code": "09292",
+  "unit_name": "Phù Lãng",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Thất Gian, phường Phù Lãng",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "bn-tru-so-xa-2026",
+    "checked_date": "2026-12-27",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Bắc Ninh",
+  "address_full": "Thôn Thất Gian, phường Phù Lãng, Thành phố Bắc Ninh"
  },
  {
   "office_id": "09292-ubnd-1",
@@ -55655,6 +58236,35 @@
   "address_full": "thôn Trạc Nhiệt, phường Bồng Lai, Thành phố Bắc Ninh"
  },
  {
+  "office_id": "09295-hcc-1",
+  "level": "xa",
+  "province_code": "24",
+  "unit_code": "09295",
+  "unit_name": "Bồng Lai",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Khu phố Vũ Dương, phường Bồng Lai",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "bn-tru-so-xa-2026",
+    "checked_date": "2026-12-27",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Bắc Ninh",
+  "address_full": "Khu phố Vũ Dương, phường Bồng Lai, Thành phố Bắc Ninh"
+ },
+ {
   "office_id": "09295-ubnd-1",
   "level": "xa",
   "province_code": "24",
@@ -55721,6 +58331,35 @@
   },
   "province_name": "Bắc Ninh",
   "address_full": "thôn Long Khê, phường Đào Viên, Thành phố Bắc Ninh"
+ },
+ {
+  "office_id": "09301-hcc-1",
+  "level": "xa",
+  "province_code": "24",
+  "unit_code": "09301",
+  "unit_name": "Đào Viên",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Tổ dân phố Lầy, phường Đào Viên",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "bn-tru-so-xa-2026",
+    "checked_date": "2026-12-27",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Bắc Ninh",
+  "address_full": "Tổ dân phố Lầy, phường Đào Viên, Thành phố Bắc Ninh"
  },
  {
   "office_id": "09301-ubnd-1",
@@ -55791,6 +58430,35 @@
   "address_full": "thôn Quảng Lãm, xã Chi Lăng, Thành phố Bắc Ninh"
  },
  {
+  "office_id": "09313-hcc-1",
+  "level": "xa",
+  "province_code": "24",
+  "unit_code": "09313",
+  "unit_name": "Chi Lăng",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Quế Ổ, phường Chi Lăng",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "bn-tru-so-xa-2026",
+    "checked_date": "2026-12-27",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Bắc Ninh",
+  "address_full": "Thôn Quế Ổ, phường Chi Lăng, Thành phố Bắc Ninh"
+ },
+ {
   "office_id": "09313-ubnd-1",
   "level": "xa",
   "province_code": "24",
@@ -55859,6 +58527,64 @@
   "address_full": "đường Hồng Ân, xã Tiên Du, Thành phố Bắc Ninh"
  },
  {
+  "office_id": "09319-hcc-1",
+  "level": "xa",
+  "province_code": "24",
+  "unit_code": "09319",
+  "unit_name": "Tiên Du",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Đường Nguyễn Thiên Tích, phường Tiên Du",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "bn-tru-so-xa-2026",
+    "checked_date": "2026-12-27",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Bắc Ninh",
+  "address_full": "Đường Nguyễn Thiên Tích, phường Tiên Du, Thành phố Bắc Ninh"
+ },
+ {
+  "office_id": "09319-ubnd-1",
+  "level": "xa",
+  "province_code": "24",
+  "unit_code": "09319",
+  "unit_name": "Tiên Du",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Đường Tiên Du, phường Tiên Du",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "bn-tru-so-xa-2026",
+    "checked_date": "2026-12-27",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Bắc Ninh",
+  "address_full": "Đường Tiên Du, phường Tiên Du, Thành phố Bắc Ninh"
+ },
+ {
   "office_id": "09325-cong_an-1",
   "level": "xa",
   "province_code": "24",
@@ -55886,6 +58612,35 @@
   },
   "province_name": "Bắc Ninh",
   "address_full": "số 2 Nguyễn Đoan Trung, phường Hạp Lĩnh, Thành phố Bắc Ninh"
+ },
+ {
+  "office_id": "09325-hcc-1",
+  "level": "xa",
+  "province_code": "24",
+  "unit_code": "09325",
+  "unit_name": "Hạp Lĩnh",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Số 39, đường Nguyễn Thủ Tiệp, khu Đoài, phường Hạp Lĩnh",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "bn-tru-so-xa-2026",
+    "checked_date": "2026-12-27",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Bắc Ninh",
+  "address_full": "Số 39, đường Nguyễn Thủ Tiệp, khu Đoài, phường Hạp Lĩnh, Thành phố Bắc Ninh"
  },
  {
   "office_id": "09325-ubnd-1",
@@ -55961,6 +58716,64 @@
   "address_full": "thôn Kiều, xã Liên Bão, Thành phố Bắc Ninh"
  },
  {
+  "office_id": "09334-hcc-1",
+  "level": "xa",
+  "province_code": "24",
+  "unit_code": "09334",
+  "unit_name": "Liên Bão",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Hoài thượng, xã Liên Bão",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "bn-tru-so-xa-2026",
+    "checked_date": "2026-12-27",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Bắc Ninh",
+  "address_full": "Thôn Hoài thượng, xã Liên Bão, Thành phố Bắc Ninh"
+ },
+ {
+  "office_id": "09334-ubnd-1",
+  "level": "xa",
+  "province_code": "24",
+  "unit_code": "09334",
+  "unit_name": "Liên Bão",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Thôn Hoài thượng, xã Liên Bão",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "bn-tru-so-xa-2026",
+    "checked_date": "2026-12-27",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Bắc Ninh",
+  "address_full": "Thôn Hoài thượng, xã Liên Bão, Thành phố Bắc Ninh"
+ },
+ {
   "office_id": "09340-cong_an-1",
   "level": "xa",
   "province_code": "24",
@@ -55990,6 +58803,64 @@
   "address_full": "thôn Đại Thượng, xã Đại Đồng, Thành phố Bắc Ninh"
  },
  {
+  "office_id": "09340-hcc-1",
+  "level": "xa",
+  "province_code": "24",
+  "unit_code": "09340",
+  "unit_name": "Đại Đồng",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Làng Bất Lự, xã Đại Đồng",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "bn-tru-so-xa-2026",
+    "checked_date": "2026-12-27",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Bắc Ninh",
+  "address_full": "Thôn Làng Bất Lự, xã Đại Đồng, Thành phố Bắc Ninh"
+ },
+ {
+  "office_id": "09340-ubnd-1",
+  "level": "xa",
+  "province_code": "24",
+  "unit_code": "09340",
+  "unit_name": "Đại Đồng",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Thôn Làng Bất Lự, xã Đại Đồng",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "bn-tru-so-xa-2026",
+    "checked_date": "2026-12-27",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Bắc Ninh",
+  "address_full": "Thôn Làng Bất Lự, xã Đại Đồng, Thành phố Bắc Ninh"
+ },
+ {
   "office_id": "09343-cong_an-1",
   "level": "xa",
   "province_code": "24",
@@ -56017,6 +58888,35 @@
   },
   "province_name": "Bắc Ninh",
   "address_full": "thôn Tư Chi, xã Tân Chi, Thành phố Bắc Ninh"
+ },
+ {
+  "office_id": "09343-hcc-1",
+  "level": "xa",
+  "province_code": "24",
+  "unit_code": "09343",
+  "unit_name": "Tân Chi",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Hộ vệ, xã Tân Chi",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "bn-tru-so-xa-2026",
+    "checked_date": "2026-12-27",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Bắc Ninh",
+  "address_full": "Thôn Hộ vệ, xã Tân Chi, Thành phố Bắc Ninh"
  },
  {
   "office_id": "09343-ubnd-1",
@@ -56087,6 +58987,64 @@
   "address_full": "thôn Thượng, xã Phật Tích, Thành phố Bắc Ninh"
  },
  {
+  "office_id": "09349-hcc-1",
+  "level": "xa",
+  "province_code": "24",
+  "unit_code": "09349",
+  "unit_name": "Phật Tích",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Ngô Xá, xã Phật Tích",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "bn-tru-so-xa-2026",
+    "checked_date": "2026-12-27",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Bắc Ninh",
+  "address_full": "Thôn Ngô Xá, xã Phật Tích, Thành phố Bắc Ninh"
+ },
+ {
+  "office_id": "09349-ubnd-1",
+  "level": "xa",
+  "province_code": "24",
+  "unit_code": "09349",
+  "unit_name": "Phật Tích",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Thôn Ngô Xá, xã Phật Tích",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "bn-tru-so-xa-2026",
+    "checked_date": "2026-12-27",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Bắc Ninh",
+  "address_full": "Thôn Ngô Xá, xã Phật Tích, Thành phố Bắc Ninh"
+ },
+ {
   "office_id": "09367-cong_an-1",
   "level": "xa",
   "province_code": "24",
@@ -56114,6 +59072,64 @@
   },
   "province_name": "Bắc Ninh",
   "address_full": "số 15 Lý Thái Tổ, phường Từ Sơn, Thành phố Bắc Ninh"
+ },
+ {
+  "office_id": "09367-hcc-1",
+  "level": "xa",
+  "province_code": "24",
+  "unit_code": "09367",
+  "unit_name": "Từ Sơn",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Đường Lý Thái Tổ, phường Từ Sơn",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "bn-tru-so-xa-2026",
+    "checked_date": "2026-12-27",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Bắc Ninh",
+  "address_full": "Đường Lý Thái Tổ, phường Từ Sơn, Thành phố Bắc Ninh"
+ },
+ {
+  "office_id": "09367-ubnd-1",
+  "level": "xa",
+  "province_code": "24",
+  "unit_code": "09367",
+  "unit_name": "Từ Sơn",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Số 10 đường Lý Thái Tổ, phường Từ Sơn",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "bn-tru-so-xa-2026",
+    "checked_date": "2026-12-27",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Bắc Ninh",
+  "address_full": "Số 10 đường Lý Thái Tổ, phường Từ Sơn, Thành phố Bắc Ninh"
  },
  {
   "office_id": "09370-cong_an-1",
@@ -56145,6 +59161,64 @@
   "address_full": "số 6, khu phố Tiêu Long, phường Tam Sơn, Thành phố Bắc Ninh"
  },
  {
+  "office_id": "09370-hcc-1",
+  "level": "xa",
+  "province_code": "24",
+  "unit_code": "09370",
+  "unit_name": "Tam Sơn",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Khu phố Tiêu Long, phường Tam Sơn",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "bn-tru-so-xa-2026",
+    "checked_date": "2026-12-27",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Bắc Ninh",
+  "address_full": "Khu phố Tiêu Long, phường Tam Sơn, Thành phố Bắc Ninh"
+ },
+ {
+  "office_id": "09370-ubnd-1",
+  "level": "xa",
+  "province_code": "24",
+  "unit_code": "09370",
+  "unit_name": "Tam Sơn",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Khu phố Tiêu Long, phường Tam Sơn",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "bn-tru-so-xa-2026",
+    "checked_date": "2026-12-27",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Bắc Ninh",
+  "address_full": "Khu phố Tiêu Long, phường Tam Sơn, Thành phố Bắc Ninh"
+ },
+ {
   "office_id": "09379-cong_an-1",
   "level": "xa",
   "province_code": "24",
@@ -56172,6 +59246,35 @@
   },
   "province_name": "Bắc Ninh",
   "address_full": "đường Lý Thường Kiệt, phường Phù Khê, Thành phố Bắc Ninh"
+ },
+ {
+  "office_id": "09379-hcc-1",
+  "level": "xa",
+  "province_code": "24",
+  "unit_code": "09379",
+  "unit_name": "Phù Khê",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Khu phố Hương Mạc, phường Phù Khê",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "bn-tru-so-xa-2026",
+    "checked_date": "2026-12-27",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Bắc Ninh",
+  "address_full": "Khu phố Hương Mạc, phường Phù Khê, Thành phố Bắc Ninh"
  },
  {
   "office_id": "09379-ubnd-1",
@@ -56235,6 +59338,35 @@
   },
   "province_name": "Bắc Ninh",
   "address_full": "khu phố Trang Liệt, phường Đồng Nguyên, Thành phố Bắc Ninh"
+ },
+ {
+  "office_id": "09385-hcc-1",
+  "level": "xa",
+  "province_code": "24",
+  "unit_code": "09385",
+  "unit_name": "Đồng Nguyên",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Tầng 1 trụ sở UBND phường Đồng Nguyên, đường Nguyễn Văn Cừ, khu phố Thanh Bình, phường Đồng Nguyên",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "bn-tru-so-xa-2026",
+    "checked_date": "2026-12-27",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Bắc Ninh",
+  "address_full": "Tầng 1 trụ sở UBND phường Đồng Nguyên, đường Nguyễn Văn Cừ, khu phố Thanh Bình, phường Đồng Nguyên, Thành phố Bắc Ninh"
  },
  {
   "office_id": "09385-ubnd-1",
@@ -56305,6 +59437,35 @@
   "address_full": "đường Siêu Loại, phường Thuận Thành, Thành phố Bắc Ninh"
  },
  {
+  "office_id": "09400-hcc-1",
+  "level": "xa",
+  "province_code": "24",
+  "unit_code": "09400",
+  "unit_name": "Thuận Thành",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Khu Trung tâm hành chính, phường Thuận Thành",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "bn-tru-so-xa-2026",
+    "checked_date": "2026-12-27",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Bắc Ninh",
+  "address_full": "Khu Trung tâm hành chính, phường Thuận Thành, Thành phố Bắc Ninh"
+ },
+ {
   "office_id": "09400-ubnd-1",
   "level": "xa",
   "province_code": "24",
@@ -56371,6 +59532,35 @@
   },
   "province_name": "Bắc Ninh",
   "address_full": "thôn Đại Mão, xã Mão Điền, Thành phố Bắc Ninh"
+ },
+ {
+  "office_id": "09409-hcc-1",
+  "level": "xa",
+  "province_code": "24",
+  "unit_code": "09409",
+  "unit_name": "Mão Điền",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Tổ dân phố Bàng Cả Đình Mận, phường Mão Điền",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "bn-tru-so-xa-2026",
+    "checked_date": "2026-12-27",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Bắc Ninh",
+  "address_full": "Tổ dân phố Bàng Cả Đình Mận, phường Mão Điền, Thành phố Bắc Ninh"
  },
  {
   "office_id": "09409-ubnd-1",
@@ -56441,6 +59631,35 @@
   "address_full": "khu phố Tư Thế, phường Trí Quả, Thành phố Bắc Ninh"
  },
  {
+  "office_id": "09427-hcc-1",
+  "level": "xa",
+  "province_code": "24",
+  "unit_code": "09427",
+  "unit_name": "Trí Quả",
+  "office_type": "hcc",
+  "name": "",
+  "address": "TDP Khương Tự, phường Trí Quả",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "bn-tru-so-xa-2026",
+    "checked_date": "2026-12-27",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Bắc Ninh",
+  "address_full": "TDP Khương Tự, phường Trí Quả, Thành phố Bắc Ninh"
+ },
+ {
   "office_id": "09427-ubnd-1",
   "level": "xa",
   "province_code": "24",
@@ -56507,6 +59726,35 @@
   },
   "province_name": "Bắc Ninh",
   "address_full": "thôn Nội Trung, phường Trạm Lộ, Thành phố Bắc Ninh"
+ },
+ {
+  "office_id": "09430-hcc-1",
+  "level": "xa",
+  "province_code": "24",
+  "unit_code": "09430",
+  "unit_name": "Trạm Lộ",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Khu phố Nội Trung, phường Trạm Lộ",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "bn-tru-so-xa-2026",
+    "checked_date": "2026-12-27",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Bắc Ninh",
+  "address_full": "Khu phố Nội Trung, phường Trạm Lộ, Thành phố Bắc Ninh"
  },
  {
   "office_id": "09430-ubnd-1",
@@ -56582,6 +59830,64 @@
   "address_full": "khu phố Mãn Xá Đông, phường Song Liễu, Thành phố Bắc Ninh"
  },
  {
+  "office_id": "09433-hcc-1",
+  "level": "xa",
+  "province_code": "24",
+  "unit_code": "09433",
+  "unit_name": "Song Liễu",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Khu phố Thanh Bình, phường Song Liễu",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "bn-tru-so-xa-2026",
+    "checked_date": "2026-12-27",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Bắc Ninh",
+  "address_full": "Khu phố Thanh Bình, phường Song Liễu, Thành phố Bắc Ninh"
+ },
+ {
+  "office_id": "09433-ubnd-1",
+  "level": "xa",
+  "province_code": "24",
+  "unit_code": "09433",
+  "unit_name": "Song Liễu",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Khu phố Thanh Bình, phường Song Liễu",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "bn-tru-so-xa-2026",
+    "checked_date": "2026-12-27",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Bắc Ninh",
+  "address_full": "Khu phố Thanh Bình, phường Song Liễu, Thành phố Bắc Ninh"
+ },
+ {
   "office_id": "09445-cong_an-1",
   "level": "xa",
   "province_code": "24",
@@ -56609,6 +59915,35 @@
   },
   "province_name": "Bắc Ninh",
   "address_full": "thôn Kim Tháp, phường Ninh Xá, Thành phố Bắc Ninh"
+ },
+ {
+  "office_id": "09445-hcc-1",
+  "level": "xa",
+  "province_code": "24",
+  "unit_code": "09445",
+  "unit_name": "Ninh Xá",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Tổ dân phố Phủ, phường Ninh Xá",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "bn-tru-so-xa-2026",
+    "checked_date": "2026-12-27",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Bắc Ninh",
+  "address_full": "Tổ dân phố Phủ, phường Ninh Xá, Thành phố Bắc Ninh"
  },
  {
   "office_id": "09445-ubnd-1",
@@ -56674,6 +60009,64 @@
   "address_full": "đường Nguyễn Văn Cừ, xã Gia Bình, Thành phố Bắc Ninh"
  },
  {
+  "office_id": "09454-hcc-1",
+  "level": "xa",
+  "province_code": "24",
+  "unit_code": "09454",
+  "unit_name": "Gia Bình",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Đường Ngô Gia Tự, phường Gia Bình, thành phố Bắc Ninh - SĐT: 0977633680",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "bn-tru-so-xa-2026",
+    "checked_date": "2026-12-27",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Bắc Ninh",
+  "address_full": "Đường Ngô Gia Tự, phường Gia Bình, thành phố Bắc Ninh - SĐT: 0977633680"
+ },
+ {
+  "office_id": "09454-ubnd-1",
+  "level": "xa",
+  "province_code": "24",
+  "unit_code": "09454",
+  "unit_name": "Gia Bình",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Số 10 đường Trần Hưng Đạo, phường Gia Bình",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "bn-tru-so-xa-2026",
+    "checked_date": "2026-12-27",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Bắc Ninh",
+  "address_full": "Số 10 đường Trần Hưng Đạo, phường Gia Bình, Thành phố Bắc Ninh"
+ },
+ {
   "office_id": "09466-cong_an-1",
   "level": "xa",
   "province_code": "24",
@@ -56701,6 +60094,35 @@
   },
   "province_name": "Bắc Ninh",
   "address_full": "thôn Xuân Dương, xã Cao Đức, Thành phố Bắc Ninh"
+ },
+ {
+  "office_id": "09466-hcc-1",
+  "level": "xa",
+  "province_code": "24",
+  "unit_code": "09466",
+  "unit_name": "Cao Đức",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Kênh Phố, xã Cao Đức",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "bn-tru-so-xa-2026",
+    "checked_date": "2026-12-27",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Bắc Ninh",
+  "address_full": "Thôn Kênh Phố, xã Cao Đức, Thành phố Bắc Ninh"
  },
  {
   "office_id": "09466-ubnd-1",
@@ -56771,6 +60193,64 @@
   "address_full": "thôn Chi Nhị, xã Đại Lai, Thành phố Bắc Ninh"
  },
  {
+  "office_id": "09469-hcc-1",
+  "level": "xa",
+  "province_code": "24",
+  "unit_code": "09469",
+  "unit_name": "Đại Lai",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Đại Lai, xã Đại Lai",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "bn-tru-so-xa-2026",
+    "checked_date": "2026-12-27",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Bắc Ninh",
+  "address_full": "Thôn Đại Lai, xã Đại Lai, Thành phố Bắc Ninh"
+ },
+ {
+  "office_id": "09469-ubnd-1",
+  "level": "xa",
+  "province_code": "24",
+  "unit_code": "09469",
+  "unit_name": "Đại Lai",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Thôn Đại Lai, xã Đại Lai",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "bn-tru-so-xa-2026",
+    "checked_date": "2026-12-27",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Bắc Ninh",
+  "address_full": "Thôn Đại Lai, xã Đại Lai, Thành phố Bắc Ninh"
+ },
+ {
   "office_id": "09475-cong_an-1",
   "level": "xa",
   "province_code": "24",
@@ -56798,6 +60278,64 @@
   },
   "province_name": "Bắc Ninh",
   "address_full": "phố Bùng, xã Nhân Thắng, Thành phố Bắc Ninh"
+ },
+ {
+  "office_id": "09475-hcc-1",
+  "level": "xa",
+  "province_code": "24",
+  "unit_code": "09475",
+  "unit_name": "Nhân Thắng",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Bùng, phường Nhân Thắng",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "bn-tru-so-xa-2026",
+    "checked_date": "2026-12-27",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Bắc Ninh",
+  "address_full": "Thôn Bùng, phường Nhân Thắng, Thành phố Bắc Ninh"
+ },
+ {
+  "office_id": "09475-ubnd-1",
+  "level": "xa",
+  "province_code": "24",
+  "unit_code": "09475",
+  "unit_name": "Nhân Thắng",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Thôn Bùng, phường Nhân Thắng",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "bn-tru-so-xa-2026",
+    "checked_date": "2026-12-27",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Bắc Ninh",
+  "address_full": "Thôn Bùng, phường Nhân Thắng, Thành phố Bắc Ninh"
  },
  {
   "office_id": "09487-cong_an-1",
@@ -56829,6 +60367,64 @@
   "address_full": "thôn Môn Quảng, xã Đông Cứu, Thành phố Bắc Ninh"
  },
  {
+  "office_id": "09487-hcc-1",
+  "level": "xa",
+  "province_code": "24",
+  "unit_code": "09487",
+  "unit_name": "Đông Cứu",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Yên Việt, xã Đông Cứu",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "bn-tru-so-xa-2026",
+    "checked_date": "2026-12-27",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Bắc Ninh",
+  "address_full": "Thôn Yên Việt, xã Đông Cứu, Thành phố Bắc Ninh"
+ },
+ {
+  "office_id": "09487-ubnd-1",
+  "level": "xa",
+  "province_code": "24",
+  "unit_code": "09487",
+  "unit_name": "Đông Cứu",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Thôn Yên Việt, xã Đông Cứu",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "bn-tru-so-xa-2026",
+    "checked_date": "2026-12-27",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Bắc Ninh",
+  "address_full": "Thôn Yên Việt, xã Đông Cứu, Thành phố Bắc Ninh"
+ },
+ {
   "office_id": "09496-cong_an-1",
   "level": "xa",
   "province_code": "24",
@@ -56856,6 +60452,64 @@
   },
   "province_name": "Bắc Ninh",
   "address_full": "số 24 Vũ Giới, xã Lương Tài, Thành phố Bắc Ninh"
+ },
+ {
+  "office_id": "09496-hcc-1",
+  "level": "xa",
+  "province_code": "24",
+  "unit_code": "09496",
+  "unit_name": "Lương Tài",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Đường Vũ Giới, phường Lương Tài",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "bn-tru-so-xa-2026",
+    "checked_date": "2026-12-27",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Bắc Ninh",
+  "address_full": "Đường Vũ Giới, phường Lương Tài, Thành phố Bắc Ninh"
+ },
+ {
+  "office_id": "09496-ubnd-1",
+  "level": "xa",
+  "province_code": "24",
+  "unit_code": "09496",
+  "unit_name": "Lương Tài",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Đường Lý Thái Tổ, phường Lương Tài, thành phố Bắc Ninh",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Văn bản ghi đặt tại Trụ sở HĐND - UBND huyện Lương Tài trước đây",
+  "provenance": {
+   "address": {
+    "source_id": "bn-tru-so-xa-2026",
+    "checked_date": "2026-12-27",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Bắc Ninh",
+  "address_full": "Đường Lý Thái Tổ, phường Lương Tài, thành phố Bắc Ninh"
  },
  {
   "office_id": "09499-cong_an-1",
@@ -56887,6 +60541,64 @@
   "address_full": "thôn Lai Hạ, xã Trung Kênh, Thành phố Bắc Ninh"
  },
  {
+  "office_id": "09499-hcc-1",
+  "level": "xa",
+  "province_code": "24",
+  "unit_code": "09499",
+  "unit_name": "Trung Kênh",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn An Trụ, xã Trung Kênh",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "bn-tru-so-xa-2026",
+    "checked_date": "2026-12-27",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Bắc Ninh",
+  "address_full": "Thôn An Trụ, xã Trung Kênh, Thành phố Bắc Ninh"
+ },
+ {
+  "office_id": "09499-ubnd-1",
+  "level": "xa",
+  "province_code": "24",
+  "unit_code": "09499",
+  "unit_name": "Trung Kênh",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Thôn An Trụ, xã Trung Kênh",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "bn-tru-so-xa-2026",
+    "checked_date": "2026-12-27",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Bắc Ninh",
+  "address_full": "Thôn An Trụ, xã Trung Kênh, Thành phố Bắc Ninh"
+ },
+ {
   "office_id": "09523-cong_an-1",
   "level": "xa",
   "province_code": "24",
@@ -56914,6 +60626,35 @@
   },
   "province_name": "Bắc Ninh",
   "address_full": "thôn Lương Xá, xã Trung Chính, Thành phố Bắc Ninh"
+ },
+ {
+  "office_id": "09523-hcc-1",
+  "level": "xa",
+  "province_code": "24",
+  "unit_code": "09523",
+  "unit_name": "Trung Chính",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Trung Chính, xã Trung Chính",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "",
+  "provenance": {
+   "address": {
+    "source_id": "bn-tru-so-xa-2026",
+    "checked_date": "2026-12-27",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Bắc Ninh",
+  "address_full": "Thôn Trung Chính, xã Trung Chính, Thành phố Bắc Ninh"
  },
  {
   "office_id": "09523-ubnd-1",
@@ -56977,6 +60718,64 @@
   },
   "province_name": "Bắc Ninh",
   "address_full": "thôn Lâm Thao, xã Lâm Thao, Thành phố Bắc Ninh"
+ },
+ {
+  "office_id": "09529-hcc-1",
+  "level": "xa",
+  "province_code": "24",
+  "unit_code": "09529",
+  "unit_name": "Lâm Thao",
+  "office_type": "hcc",
+  "name": "",
+  "address": "Thôn Ngô Phần, xã Lâm Thao",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Văn bản ghi đặt tại Trụ sở ĐU-HĐND-UBND xã Bình Định cũ",
+  "provenance": {
+   "address": {
+    "source_id": "bn-tru-so-xa-2026",
+    "checked_date": "2026-12-27",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Bắc Ninh",
+  "address_full": "Thôn Ngô Phần, xã Lâm Thao, Thành phố Bắc Ninh"
+ },
+ {
+  "office_id": "09529-ubnd-1",
+  "level": "xa",
+  "province_code": "24",
+  "unit_code": "09529",
+  "unit_name": "Lâm Thao",
+  "office_type": "ubnd",
+  "name": "",
+  "address": "Thôn Ngô Phần, xã Lâm Thao",
+  "latitude": "",
+  "longitude": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "zalo": "",
+  "working_hours": "",
+  "reception_schedule": "",
+  "notes": "Văn bản ghi đặt tại Trụ sở ĐU-HĐND-UBND xã Bình Định cũ",
+  "provenance": {
+   "address": {
+    "source_id": "bn-tru-so-xa-2026",
+    "checked_date": "2026-12-27",
+    "verification": "transcribed"
+   }
+  },
+  "province_name": "Bắc Ninh",
+  "address_full": "Thôn Ngô Phần, xã Lâm Thao, Thành phố Bắc Ninh"
  },
  {
   "office_id": "09552-hcc-1",

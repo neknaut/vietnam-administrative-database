@@ -48,6 +48,27 @@ Dữ liệu đang giữ địa chỉ theo văn bản; cần gọi điện hoặc
 | 17179 Quỳnh Lưu | Thôn 2 Quỳnh Hồng, xã Quỳnh Lưu (`trang-xa-40-2026`, trang của xã) | Khối 1, xã Quỳnh Lưu (`na-danhba-xa-2026`, nghean.gov.vn, 27/12/2026) |
 | 17212 Quỳnh Phú | Thôn Thuận Phú, xã Quỳnh Phú (`trang-xa-40-2026`, trang của xã) | Thôn 6, xã Quỳnh Phú (`na-danhba-xa-2026`, nghean.gov.vn, 27/12/2026) |
 | 17791 Kim Bảng | Thôn Võ Liệt, Xã Kim Bảng (`trang-xa-40-2026`, trang của xã) | Thôn Hà Lương, xã Kim Bảng (`na-danhba-xa-2026`, nghean.gov.vn, 27/12/2026) |
+| 07795 Nếnh | Tổ dân phố My Điền 1, phường Nếnh (`trang-xa-24-2026`, trang của xã) | KCN Đình Trám, phường Nếnh (`bn-tru-so-xa-2026`, bacninh.gov.vn, 27/12/2026) |
+| 07798 Vân Hà | Tổ dân phố Ninh Sơn, phường Vân Hà (`trang-xa-24-2026`, trang của xã) | TDP Mai Vũ, phường Vân Hà (`bn-tru-so-xa-2026`, bacninh.gov.vn, 27/12/2026) |
+| 07696 Tiền Phong | Tổ dân phố Đồng Sơn, phường Tiền Phong (`trang-xa-24-2026`, trang của xã) | Tổ dân phố Chùa, phường Tiền Phong (`bn-tru-so-xa-2026`, bacninh.gov.vn, 27/12/2026) |
+| 09400 Thuận Thành | UBND phường Thuận Thành, Phố Mới, Phường Thuận Thành (`trang-xa-24-2026`, trang của xã) | Khu Trung tâm hành chính, phường Thuận Thành (`bn-tru-so-xa-2026`, bacninh.gov.vn, 27/12/2026) |
+| 09427 Trí Quả | TDP Hạnh Phúc, phường Trí Quả (`trang-xa-24-2026`, trang của xã) | TDP Khương Tự, phường Trí Quả (`bn-tru-so-xa-2026`, bacninh.gov.vn, 27/12/2026) |
+| 07738 Cảnh Thụy | Tổ dân phố Cảnh Mỹ, phường Cảnh Thụy (`trang-xa-24-2026`, trang của xã) | Tổ dân phố Bẩy, phường Cảnh Thụy (`bn-tru-so-xa-2026`, bacninh.gov.vn, 27/12/2026) |
+| 09430 Trạm Lộ | Tổ dân phố Nghĩa Xá, phường Trạm Lộ (`trang-xa-24-2026`, trang của xã) | Khu phố Nội Trung, phường Trạm Lộ (`bn-tru-so-xa-2026`, bacninh.gov.vn, 27/12/2026) |
+| 09253 Nhân Hòa | Tổ dân phố Đại Liễn, phường Nhân Hoà (`trang-xa-24-2026`, trang của xã) | Khu phố Liễn Thượng, phường Nhân Hoà (`bn-tru-so-xa-2026`, bacninh.gov.vn, 27/12/2026) |
+| 09301 Đào Viên | Tổ dân phố Đào Phú, phường Đào Viên (`trang-xa-24-2026`, trang của xã) | Tổ dân phố Lầy, phường Đào Viên (`bn-tru-so-xa-2026`, bacninh.gov.vn, 27/12/2026) |
+| 07777 Việt Yên | Số 02, Hồ Công Dự, TDP Bích Động, phường Việt Yên (`trang-xa-24-2026`, trang của xã) | Số 02, đường Hồ Công Dự, TDP số I, phường Việt Yên (`bn-tru-so-xa-2026`, bacninh.gov.vn, 27/12/2026) |
+| 07399 Kép | TDP Phúc Thịnh, phường Kép (`trang-xa-24-2026`, trang của xã) | Thôn Thanh Bình, phường Kép (`bn-tru-so-xa-2026`, bacninh.gov.vn, 27/12/2026) |
+| 07282 Đồng Kỳ | thôn Trại Nhất, xã Đồng Kỳ (`trang-xa-24-2026`, trang của xã) | Thôn Đền Giếng, xã Đồng Kỳ (`bn-tru-so-xa-2026`, bacninh.gov.vn, 27/12/2026) |
+| 07450 Đông Phú | Thôn Đông Hưng, xã Đông Phú (`trang-xa-24-2026`, trang của xã) | Thôn Quan 1, xã Đông Phú (`bn-tru-so-xa-2026`, bacninh.gov.vn, 27/12/2026) |
+| 07870 Xuân Cẩm | Thôn Trung Tâm, xã Xuân Cẩm - Thành Phố Bắc Ninh (`trang-xa-24-2026`, trang của xã) | Thôn Đông Trong Đầm, xã Xuân Cẩm (`bn-tru-so-xa-2026`, bacninh.gov.vn, 27/12/2026) |
+| 07498 Bắc Lũng | Thôn Yên Thịnh, xã Bắc Lũng (`trang-xa-24-2026`, trang của xã) | Thôn Đống Vừng xã Bắc Lũng (`bn-tru-so-xa-2026`, bacninh.gov.vn, 27/12/2026) |
+| 07489 Trường Sơn | Thôn Gàng, xã Trường Sơn (`trang-xa-24-2026`, trang của xã) | Thôn Bãi Gạo, xã Trường Sơn (`bn-tru-so-xa-2026`, bacninh.gov.vn, 27/12/2026) |
+| 09208 Tam Đa | Thôn Thuỵ Hoà, xã Tam Đa (`trang-xa-24-2026`, trang của xã) | Thôn Thiểm Xuyên, xã Tam Đa (`bn-tru-so-xa-2026`, bacninh.gov.vn, 27/12/2026) |
+| 07864 Hợp Thịnh | thôn Hoà Tiến, xã Hợp Thịnh (`trang-xa-24-2026`, trang của xã) | Thôn Trung Hòa, xã Hợp Thịnh (`bn-tru-so-xa-2026`, bacninh.gov.vn, 27/12/2026) |
+| 07351 Ngọc Thiện | Thôn Ngọc Vân, Xã Ngọc Thiện (`trang-xa-24-2026`, trang của xã) | Thôn Đồng Khanh, xã Ngọc Thiện (`bn-tru-so-xa-2026`, bacninh.gov.vn, 27/12/2026) |
+| 07822 Hoàng Vân | thôn Thanh Vân, xã Hoàng Vân (`trang-xa-24-2026`, trang của xã) | Thôn Đồng Điểm, xã Hoàng Vân (`bn-tru-so-xa-2026`, bacninh.gov.vn, 27/12/2026) |
+| 07339 Tân Yên | thôn Cao Thượng, xã Tân Yên (`trang-xa-24-2026`, trang của xã) | TDP Đồi Đỏ, xã Tân Yên (`bn-tru-so-xa-2026`, bacninh.gov.vn, 27/12/2026) |
 
 ## Cổng dữ liệu mở, danh bạ và thông báo từng xã (rà 27/12/2026, lần 2)
 
