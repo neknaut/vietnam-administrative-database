@@ -69,9 +69,11 @@ Dữ liệu đang giữ địa chỉ theo văn bản; cần gọi điện hoặc
 ## Quảng Ngãi: Quyết định 439/QĐ-UBND, phụ lục trụ sở (rà 27/12/2026)
 
 Quyết định 439/QĐ-UBND ngày 23/6/2025 của UBND tỉnh phê duyệt trụ sở làm việc của cơ quan hành chính cấp tỉnh, cấp xã
-sau sắp xếp. Đọc được tại `quangngai.gov.vn/upload/2006516/20250624/439_QDUB_signed_d8c61.pdf` (6,4 MB, 24/6/2025),
-nhưng phụ lục là ảnh quét xoay ngang, lớp chữ hỏng nên không trích được bảng. Chưa nạp. Cần bản có chữ hoặc đọc
-bằng mắt từng trang; nên kiểm tra trước xem cột trụ sở có ghi tên trụ sở cũ (không nạp được theo quy tắc của repo).
+sau sắp xếp (`quangngai.gov.vn/upload/2006516/20250624/439_QDUB_signed_d8c61.pdf`, 21 trang, 6,4 MB). Phụ lục là ảnh
+quét xoay ngang, lớp chữ hỏng; đã dựng từng trang thành ảnh để đọc bằng mắt (23 và 27/12/2026). Không nạp được: phụ lục 1
+ghi trụ sở tỉnh theo "(thành phố Quảng Ngãi cũ)", phụ lục xã ghi từng trụ sở theo xã, phường, thị xã, huyện cũ, ví dụ
+"Thôn 2, xã Nghĩa Dũng (Trụ sở làm việc UBND xã Nghĩa Dũng cũ)", "Tổ dân phố 2, phường Nguyễn Nghiêm, thị xã Đức Phổ (Trụ sở
+UBND thị xã Đức Phổ cũ)". Không có địa chỉ theo địa giới mới nên không nạp theo quy tắc của repo.
 
 ## Địa chỉ ghi tên xã, phường cũ, đã bỏ (25/12/2026)
 
