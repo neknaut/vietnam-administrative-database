@@ -104,7 +104,7 @@ có nguồn**; dự án không điền giá trị đoán.
 | Đơn vị hải đảo (`is_island`) | ✅ 21 đơn vị (Công văn 10996/BNV-CQĐP) |
 | Ranh giới, diện tích | 🟡 34/34 tỉnh, 3.320/3.321 xã (có quần đảo Hoàng Sa, Trường Sa) từ OpenStreetMap; hình tỉnh ghép từ hình xã; diện tích tính từ hình, không phải số chính thức |
 | Tên thôn, tổ dân phố | 🟡 47.983 tên ở 3.318/3.321 đơn vị cấp xã. 18.203 dòng có nguồn ngoài bảng tổng hợp. Hà Tĩnh, Thanh Hóa và Hải Phòng không còn tên dùng nguồn tạm. Còn 29.780 dòng `compiled_list` ở 31 tỉnh, thành. Cồn Cỏ không tổ chức thôn, tổ dân phố theo Quyết định 3972/QĐ-UBND. Hoàng Sa và Trường Sa chưa có dòng tên trong repo. [Đối chiếu ngày 24/12/2026](docs/doi-chieu-thon-2026-12-24.md) |
-| Cơ quan cấp xã | 🟡 Trung tâm phục vụ hành chính công 2.191 xã; công an 1.963; UBND 2.280, trên 3.321 (chỉ tính địa chỉ có số nhà, đường, thôn, tổ hoặc khu) |
+| Cơ quan cấp xã | 🟡 Trung tâm phục vụ hành chính công 2.191 xã; công an 1.963; UBND 2.338, trên 3.321 (chỉ tính địa chỉ có số nhà, đường, thôn, tổ hoặc khu) |
 | Cơ quan cấp tỉnh | 🟡 Thuế tỉnh 31/34; Thuế cơ sở 210/350; trung tâm phục vụ hành chính công 30 tỉnh; Công an tỉnh 27; UBND tỉnh 31 |
 
 Chỉ nạp địa chỉ ghi theo địa giới sau 1/7/2025. Nguồn còn ghi quận, huyện, thị trấn thì dòng đó

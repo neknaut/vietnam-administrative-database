@@ -43,6 +43,18 @@ Dữ liệu đang giữ địa chỉ theo văn bản; cần gọi điện hoặc
 | 20965 Núi Thành | khối 3, xã Núi Thành (`dn-ubnd-94-2025`) | Số 184 Lê Thánh Tông, Thôn Thành Long, Xã Núi Thành (https://nuithanh.danang.gov.vn) |
 | 20977 Đức Phú | thôn Thuận Yên Đông, xã Đức Phú (`dn-ubnd-94-2025`) | Thôn Thuận Đông, Xã Đức Phú, TP Đà Nẵng (https://ducphu.danang.gov.vn) |
 | 20984 Tam Anh | thôn Nam Định, xã Tam Anh (`dn-ubnd-94-2025`) | Thôn Mỹ Sơn, Xã Tam Anh, Thành phố Đà Nẵng (https://tamanh.danang.gov.vn) |
+| 17380 Yên Xuân | Thôn Mỹ Xuân, xã Yên Xuân (`trang-xa-40-2026`, trang của xã) | Thôn Khai Sơn 4, xã Yên Xuân (`na-danhba-xa-2026`, nghean.gov.vn, 27/12/2026) |
+| 17662 Đô Lương | Xóm Yên Sơn 1, Xã Đô Lương (`trang-xa-40-2026`, trang của xã) | Xóm Minh Hòa Yên Sơn, xã Đô Lương (`na-danhba-xa-2026`, nghean.gov.vn, 27/12/2026) |
+| 17179 Quỳnh Lưu | Thôn 2 Quỳnh Hồng, xã Quỳnh Lưu (`trang-xa-40-2026`, trang của xã) | Khối 1, xã Quỳnh Lưu (`na-danhba-xa-2026`, nghean.gov.vn, 27/12/2026) |
+| 17212 Quỳnh Phú | Thôn Thuận Phú, xã Quỳnh Phú (`trang-xa-40-2026`, trang của xã) | Thôn 6, xã Quỳnh Phú (`na-danhba-xa-2026`, nghean.gov.vn, 27/12/2026) |
+| 17791 Kim Bảng | Thôn Võ Liệt, Xã Kim Bảng (`trang-xa-40-2026`, trang của xã) | Thôn Hà Lương, xã Kim Bảng (`na-danhba-xa-2026`, nghean.gov.vn, 27/12/2026) |
+
+## Quảng Ngãi: Quyết định 439/QĐ-UBND, phụ lục trụ sở (rà 27/12/2026)
+
+Quyết định 439/QĐ-UBND ngày 23/6/2025 của UBND tỉnh phê duyệt trụ sở làm việc của cơ quan hành chính cấp tỉnh, cấp xã
+sau sắp xếp. Đọc được tại `quangngai.gov.vn/upload/2006516/20250624/439_QDUB_signed_d8c61.pdf` (6,4 MB, 24/6/2025),
+nhưng phụ lục là ảnh quét xoay ngang, lớp chữ hỏng nên không trích được bảng. Chưa nạp. Cần bản có chữ hoặc đọc
+bằng mắt từng trang; nên kiểm tra trước xem cột trụ sở có ghi tên trụ sở cũ (không nạp được theo quy tắc của repo).
 
 ## Địa chỉ ghi tên xã, phường cũ, đã bỏ (25/12/2026)
 

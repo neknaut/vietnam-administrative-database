@@ -5,11 +5,11 @@ Chỉ nhận địa chỉ theo địa giới sau 1/7/2025 (xem [CONTRIBUTING.md]
 
 ## Độ phủ còn thiếu (rà 26/12/2026 UTC)
 
-Chưa đủ. Trên 3.321 xã, phường, đặc khu: UBND 2.280, Trung tâm Phục vụ hành chính công (TTPVHCC) 2.191, công an xã 1.963. Số liệu từng tỉnh ở [COVERAGE.md](../COVERAGE.md). Các ô thiếu nhiều nhất và lý do chưa nạp:
+Chưa đủ. Trên 3.321 xã, phường, đặc khu: UBND 2.338, Trung tâm Phục vụ hành chính công (TTPVHCC) 2.191, công an xã 1.963. Số liệu từng tỉnh ở [COVERAGE.md](../COVERAGE.md). Các ô thiếu nhiều nhất và lý do chưa nạp:
 
 | Loại | Tỉnh thiếu nhiều | Lý do chính |
 |---|---|---|
-| UBND | TP Hồ Chí Minh (109), Nghệ An (99), Phú Thọ (95), Thanh Hóa (83), Tuyên Quang (79), Lâm Đồng (63), Hải Phòng (62), Quảng Ngãi (60) | Danh sách báo chỉ tả tòa nhà cũ hoặc là ảnh; trang xã chỉ ghi tên xã, hoặc không mở được |
+| UBND | TP Hồ Chí Minh (109), Nghệ An (42), Phú Thọ (95), Thanh Hóa (83), Tuyên Quang (79), Lâm Đồng (63), Hải Phòng (62), Quảng Ngãi (60) | Danh sách báo chỉ tả tòa nhà cũ hoặc là ảnh; trang xã chỉ ghi tên xã, hoặc không mở được |
 | TTPVHCC | TP Hồ Chí Minh (102), Đắk Lắk (99), Bắc Ninh (98), Ninh Bình (128), Hưng Yên (103), Hà Tĩnh (69), Cao Bằng (55), Điện Biên (45), An Giang (81), Gia Lai (76), Quảng Trị (62) | HCM: Phụ lục II Thông báo 243 chỉ có trên `svhtt` (không mở được từ máy làm việc). Quảng Trị: văn bản chính thức chỉ ghi "Trụ sở UBND xã X" cho phần lớn xã. Các tỉnh khác chưa thấy danh sách toàn tỉnh trên trang nhà nước |
 | Công an xã | Gia Lai (134), Lâm Đồng (123), Phú Thọ (128), Quảng Trị (78), Quảng Ngãi (96), Đà Nẵng (94), Lào Cai (98), Thái Nguyên (91), Cao Bằng (55), Điện Biên (44), An Giang (85) | Chỉ thấy trang công ty luật, trang tổng hợp (không dùng); danh sách điểm căn cước không nói là trụ sở Công an |
 
