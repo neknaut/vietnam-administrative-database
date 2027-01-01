@@ -23,7 +23,7 @@ jobs:
           python scripts/audits/villages.py
           python scripts/build.py
           python scripts/build_api.py _api
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         with:
           name: data-quality
           path: |
@@ -49,7 +49,7 @@ jobs:
           key: sources-${{ github.run_id }}
           restore-keys: sources-
       - run: python scripts/audits/sources.py
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         with:
           name: review-sources
           path: review.json
